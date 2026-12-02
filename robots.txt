@@ -6,6 +6,8 @@ Disallow: /brasilia-2026
 Disallow: /convidadoblack43t62
 Disallow: /imprensav34b3
 Disallow: /goiania-vip
+Disallow: /obrigado
+Disallow: /api/
 
 # Agentes de IA: leitura liberada
 User-agent: GPTBot

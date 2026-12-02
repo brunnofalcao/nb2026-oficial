@@ -55,6 +55,21 @@
       "source": "/goiania-vip",
       "destination": "/goiania",
       "permanent": false
+    },
+    {
+      "source": "/2027",
+      "destination": "/#edicoes",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/lotezero",
+      "destination": "/"
+    },
+    {
+      "source": "/lotezero/obrigado",
+      "destination": "/obrigado"
     }
   ]
 }
