@@ -1,7 +1,5 @@
 // Lista de prioridade do Lote Zero 2027 · envia a conversao para o RD Station.
-// A chave fica no Vercel (Settings > Environment Variables), fora do codigo publico:
-//   RD_API_KEY_CONVERSAO = chave gerada em RD Station > Integracoes > Chaves de API
-// Se ela nao existir, tenta a RD_STATION_API_KEY que ja esta no projeto.
+// Usa o token publico da conta do RD. RD_STATION_API_KEY nao serve aqui (o RD responde 401).
 // As tags sao montadas aqui, a partir de estado, edicao e formacao: o navegador nao escolhe tag.
 const ORIGENS = ['https://www.nutricaobrasil.com.br', 'https://nutricaobrasil.com.br', 'https://bio.nutricaobrasil.com.br'];
 const IDENTS = { 'lz27-lista-prioridade': 'lz27_lista_prioridade', 'lz27-proximo-lote': 'lz27_proximo_lote' };
@@ -41,8 +39,8 @@ export default async function handler(req, res) {
   const consent = Array.isArray(p.legal_bases) && p.legal_bases.some((l) => l && l.category === 'communications' && l.status === 'granted');
   if (!consent) return res.status(400).json({ error: 'Consentimento obrigatorio' });
 
-  const apiKey = process.env.RD_API_KEY_CONVERSAO || process.env.RD_STATION_API_KEY;
-  if (!apiKey) return res.status(500).json({ error: 'Chave do RD ausente no Vercel' });
+  // Token publico da conta do RD (o mesmo do script do RD no site). Aceito pela API de conversoes.
+  const apiKey = process.env.RD_API_KEY_CONVERSAO || '0d0a7a2c54867e2123724757fbd2280d';
 
   const tags = [IDENTS[ident], TAG_ESTADO[uf] || 'lz27_nacional', 'lz27_uf_' + uf.toLowerCase(), 'lz27_ed_' + edicao];
   if (/^Estudante/.test(formacao)) tags.push('lz27_perfil_estudante');
