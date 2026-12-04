@@ -1,65 +1,67 @@
-# Site Lote Zero · Nutrição Brasil 2027
+# Site oficial de vendas · Lote Zero Nutrição Brasil 2027
 
-Nova home de conversão para a lista de prioridade, na identidade 2027 (Linhas de Vida). Nada do site atual foi apagado.
+Home de vendas do Lote Zero, na identidade 2027 (Linhas de Vida), com vídeo de fundo gerado no Higgsfield a partir do grafismo da marca. Nada do site atual foi apagado: as outras páginas continuam no ar e recebem link no rodapé.
 
-## Arquivos deste pacote (repo `nb2026-oficial`, raiz)
+## Arquivos (repo `nb2026-oficial`, raiz)
 
-| Arquivo | O que fazer | Observação |
-|---|---|---|
-| `index.html` | Substituir | Nova home. Rota `/` e também `/lotezero` |
-| `obrigado.html` | Criar | Página de obrigado, `noindex`, dispara o evento Lead (Meta e GA4) |
-| `api/lista.js` | Criar | Recebe o formulário e envia a conversão ao RD com a chave guardada no Vercel |
-| `vercel.json` | Substituir | Ganhou os rewrites `/lotezero` e `/lotezero/obrigado` e o redirecionamento de `/2027` para a home nova |
-| `sitemap.xml`, `robots.txt`, `llms.txt` | Substituir | Home com data nova, `/edicoes-2026` incluída, `/obrigado` bloqueada, calendário 2027 para IA |
+| Arquivo | O que mudou |
+|---|---|
+| `index.html` | Nova home de vendas. Rota `/` e também `/lotezero` (o link dos e-mails) |
+| `obrigado.html` | Texto novo (10h para a lista, meio-dia para todo mundo). Com o lote aberto, leva direto às edições |
+| `assets/lz27/` | Vídeo de fundo (desktop e celular), fotos otimizadas e imagem de compartilhamento |
+| `vercel.json` | Ganhou cache de 30 dias para `assets/lz27/` |
+| `llms.txt`, `sitemap.xml` | Locais das edições e nova regra de abertura |
+| `api/lista.js` | Sem mudança |
 
-Todas as outras páginas (cidades, notícias, o-que-e, hall-da-fama, expositores, 2027 etc.) continuam no ar e recebem link no rodapé da nova home.
+## O único bloco que precisa de edição
+
+Fica no topo do `index.html`, dentro do `<head>`, com o título `CONFIGURACAO DA CAMPANHA`:
+
+```js
+var LZ={
+  abre_lista:"2026-12-10T10:00:00-03:00",   // lista de prioridade
+  abre:"2026-12-10T12:00:00-03:00",         // todo mundo
+  fecha:"2026-12-21T23:59:59-03:00",
+  checkout:{bc:"",rj:"",bh:"",cwb:"",bel:"",poa:"",gyn:"",bsb_plenaria:"",bsb_esportiva:"",bsb_universitario:""},
+  preco:{imersao:"R$ 497",plenaria:"R$ 397",esportiva:"R$ 277",universitario:"R$ 97"}
+};
+```
+
+**Falta preencher `checkout`** com os 10 links da Hotmart (7 imersões e os 3 módulos de Brasília). Sem nenhum link, a página não entra em modo de venda: o formulário continua no ar.
+
+## Como a página muda de modo (sozinha, pelo horário de Brasília)
+
+| Quando | O que a página mostra |
+|---|---|
+| Até 10/12, 9h59 | Lista de prioridade (formulário) e contagem para a abertura. Sem valor na tela |
+| 10/12, das 10h ao meio-dia | Venda aberta para quem chega pelo link da lista (e-mail ou WhatsApp) ou já entrou na lista neste aparelho. Para os demais: formulário, e quem entra na lista tem a venda liberada na hora, sem sair da página |
+| 10/12, meio-dia, até 21/12, 23h59 | Venda para todo mundo: valor e botão em cada edição, barra com a contagem e os quatro valores |
+| A partir de 22/12, 0h | "O Lote Zero fechou" e lista do próximo lote (conversão `lz27-proximo-lote`) |
+
+Quem é "da lista": link com `utm_source=email` ou `utm_source=whatsapp` (ou `utm_medium=rdstation` / `crm`), link com `?lista=1`, ou quem já enviou o formulário neste aparelho. Os e-mails já agendados (que apontam para `/lotezero` com `utm_source=email`) funcionam sem alteração.
+
+Edição sem link de pagamento, com o lote aberto: o botão vira "Quero o link desta edição" e leva ao formulário, com a edição marcada.
+
+Para conferir cada modo antes da hora: `/?modo=breve`, `/?modo=janela`, `/?modo=aberto`, `/?modo=fim`.
+Para pré-selecionar a edição no formulário: `/?edicao=bc`, `rj`, `bh`, `cwb`, `bsb`, `bel`, `poa`, `gyn`.
+
+## Links de compra e origem da venda
+
+Cada botão envia à Hotmart as UTMs com que a pessoa chegou (e-mail, WhatsApp, Instagram), para a venda poder ser lida por origem. Quem chega sem UTM vai como `utm_source=site`, `utm_medium=lotezero`, `utm_campaign=lz27`. A edição clicada segue em `sck=site_<edicao>`.
 
 ## Formulário e RD Station
 
-O formulário usa a integração do RD que o site já tem (o script do RD carregado em todas as páginas, com o token público da conta). Não precisa de chave nova.
+Sem mudança no envio: conversão `lz27-lista-prioridade` (depois de 22/12: `lz27-proximo-lote`), campos, tags por estado, edição e perfil de estudante, UTMs e aceite de comunicação. Com o lote aberto, o formulário desce para a seção "Prefere decidir com calma?" e continua convertendo em `lz27-lista-prioridade`.
 
-Cada inscrição envia ao RD:
+## Vídeo de fundo
 
-- Conversão `lz27-lista-prioridade` (depois de 22/12: `lz27-proximo-lote`).
-- Campos: nome, e-mail, celular em +55, estado, `cf_cidade_interesse` (o mesmo campo de hoje), `cf_lz27_edicao`, `cf_lz27_formacao`.
-- Tags: `lz27_lista_prioridade` + tag do segmento do estado (ou `lz27_nacional`) + `lz27_uf_xx` + `lz27_ed_<edicao>` + `lz27_perfil_estudante` para estudantes.
-- Origem: utm_source, utm_medium, utm_campaign, utm_content. Aceite de comunicação obrigatório.
-- O evento Lead (Meta) e generate_lead (GA4) dispara na página de obrigado.
+- `assets/lz27/linhas-d.mp4` (desktop, 1920×1080, 1,7 MB) e `linhas-m.mp4` (celular, 720×1280, 1 MB), em laço de 7 segundos, sem som.
+- Só as linhas da identidade, sem pessoas e sem texto. As fotos do evento são todas reais.
+- Quem pede menos movimento no aparelho vê a imagem parada das linhas. Em economia de dados ou modo de pouca energia, entram as linhas animadas em código (as mesmas do site anterior).
+- Original em alta no Cloudinary: `nutricao-brasil-2027/site/lz27-hero-linhas-raw`.
 
-Reserva: se o script do RD não carregar no navegador da pessoa (bloqueador de anúncio), o formulário envia pela `/api/lista`, que precisa da variável `RD_API_KEY_CONVERSAO` no Vercel. É opcional, mas evita perder esses leads.
+## Pontos para confirmar
 
-## Antes de divulgar (obrigatório)
-
-1. **Envio de teste** com o seu e-mail, no site e na bio. Conferir no RD: a conversão `lz27-lista-prioridade`, os campos e as tags. Se as tags não entrarem por esse caminho, criar no RD uma automação que aplica `lz27_lista_prioridade` a quem converter.
-2. **Campos personalizados no RD**, tipo texto: `cf_lz27_edicao` e `cf_lz27_formacao`.
-3. **Automação do E0** com gatilho na conversão `lz27-lista-prioridade`.
-4. **Link da bio.** Se o domínio não for `bio.nutricaobrasil.com.br`, incluir o domínio certo na lista `ORIGENS` de `api/lista.js`.
-
-A página de obrigado responde em `/obrigado` e em `/lotezero/obrigado`.
-
-## Mudança de modo (automática, pelo horário de Brasília)
-
-O bloco `LZ`, no fim do `index.html`, é o único ponto de edição.
-
-| Quando | O que a página faz |
-|---|---|
-| Até 10/12, 9h59 | Lista de prioridade, contador para a abertura |
-| 10/12, 10h | Se os 10 links da Hotmart estiverem em `LZ.checkout`: formulário sai, cada edição mostra o valor do Lote Zero e o botão de compra. Se faltar link: o formulário continua e a faixa passa a contar o fechamento |
-| 22/12, 0h | "O Lote Zero fechou" + lista do próximo lote (conversão `lz27-proximo-lote`) |
-
-Para ver cada modo antes da hora: `/?modo=aberto` e `/?modo=fim`.
-Para pré-selecionar a edição no formulário (e-mails por cidade): `/?edicao=bc`, `rj`, `bh`, `cwb`, `bsb`, `bel`, `poa`, `gyn`.
-
-## Decisões que tomei e você pode reverter
-
-- **Home em `/`, não redirecionada para `/lotezero`.** O handoff pedia a home redirecionando. Mantive o conteúdo na raiz e fiz `/lotezero` abrir a mesma página, porque redirecionar a home derruba a força de indexação dela.
-- **Rodapé com links discretos** para as páginas que já estão no ar. A regra "sem saídas" do handoff ficou no topo (não há menu); os links do rodapé seguram a indexação do que já está no ar.
-- **Gold só na faixa do prazo e no prazo do passo 4. Verde só no botão. Nenhum vermelho.**
-- **Sem local em nenhuma edição e sem preço no modo lista**, como manda a seção 10.
-
-## Pendências
-
-- A home que está no ar hoje (lista de espera 2027) não veio no ZIP do GitHub que recebi; o ZIP tinha uma home mais antiga. A nova home substitui a que está no ar. Antes de subir, vale guardar uma cópia do `index.html` atual do repositório.
-- `/2027` passa a redirecionar para a home nova, que traz as 8 datas corretas (Balneário Camboriú em 10/04).
-- Fotos: usei as que já estão em `/assets`. O sistema 2027 pede o retrato "Protagonista" (profissional real em Brasília 2026) no hero. Quando houver a foto, basta trocar `plenaria-bemvindo.jpg`.
-- Imagem de compartilhamento (OG) ainda é a genérica do site. Vale uma arte 1200×630 do Lote Zero.
+1. **NB Run "com inscrição à parte"**: escrevi assim no card de Brasília e nos formatos, por ser o padrão de 2026. Se em 2027 a corrida entrar no ingresso, é só apagar o trecho.
+2. **Certificado**: escrevi "Certificado de participação", sem carga horária.
+3. **Locais**: só os já divulgados. Rio de Janeiro, Belo Horizonte e Belém aparecem como "Local a definir".

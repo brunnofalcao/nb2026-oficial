@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-lz="breve">
+<html lang="pt-BR" data-lz="breve" data-jan="antes">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nutrição Brasil 2027 · Lote Zero: 8 edições pelo valor de 2026</title>
-<meta name="description" content="O Lote Zero do Nutrição Brasil 2027 abre em 10/12, às 10h. Entre na lista de prioridade e garanta qualquer uma das 8 edições de 2027 pelo valor de 2026. Datas de todas as cidades.">
+<meta name="description" content="Nutrição Brasil 2027: 8 edições em 8 cidades. No Lote Zero, de 10 a 21/12, qualquer edição sai pelo valor de 2026. Datas, locais e inscrições. O maior evento de nutrição do Brasil.">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <link rel="canonical" href="https://www.nutricaobrasil.com.br/">
 <meta name="theme-color" content="#0d0618">
@@ -12,15 +12,16 @@
 <meta property="og:site_name" content="Nutrição Brasil">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Nutrição Brasil 2027 pelo valor de 2026 · Lote Zero">
-<meta property="og:description" content="De 10 a 21 de dezembro, qualquer edição de 2027 pelo valor de 2026. Entre na lista de prioridade e receba o link três horas antes.">
+<meta property="og:description" content="8 edições em 2027. De 10 a 21 de dezembro, qualquer uma delas pelo valor de 2026.">
 <meta property="og:url" content="https://www.nutricaobrasil.com.br/">
-<meta property="og:image" content="https://res.cloudinary.com/dlzrfhwin/image/upload/v1782001371/Logo_Site_-_Social_Share_zlc4mz.png">
+<meta property="og:image" content="https://www.nutricaobrasil.com.br/assets/lz27/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Nutrição Brasil 2027 pelo valor de 2026 · Lote Zero">
-<meta name="twitter:description" content="8 edições em 2027. O Lote Zero abre em 10/12, às 10h. Entre na lista de prioridade.">
-<meta name="twitter:image" content="https://res.cloudinary.com/dlzrfhwin/image/upload/v1782001371/Logo_Site_-_Social_Share_zlc4mz.png">
+<meta name="twitter:description" content="8 edições em 2027. De 10 a 21 de dezembro, qualquer uma delas pelo valor de 2026.">
+<meta name="twitter:image" content="https://www.nutricaobrasil.com.br/assets/lz27/og.jpg">
 <link rel="icon" href="https://res.cloudinary.com/dlzrfhwin/image/upload/w_64,h_64,c_pad,b_rgb:0d0618,f_png/v1775583223/nb_Logotipo_05_c3tejv.png">
-<link rel="preload" as="image" href="/assets/plenaria-bemvindo.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>:root{
 --bg:#0d0618;--bg2:#1a0f2e;--bg3:#241540;--bd:#3a2a52;
@@ -68,73 +69,143 @@ h1,h2,h3,p{text-wrap:pretty}
 .fm .ck.bad span{color:var(--nude)}
 
 /* ===== estados da campanha ===== */
-.so-aberto,.so-fim{display:none!important}
-html[data-lz=aberto] .so-aberto{display:revert!important}
-html[data-lz=aberto] .so-breve,html[data-lz=aberto] .so-naoaberto{display:none!important}
-html[data-lz=fim] .so-fim{display:revert!important}
-html[data-lz=fim] .so-breve{display:none!important}
-html[data-lz=aberto] a.so-aberto{display:inline-flex!important}
-html[data-lz=aberto] .btn.so-aberto,html[data-lz=aberto] .ed-buy.so-aberto,html[data-lz=fim] .btn.so-fim{display:flex!important}
+html:not([data-lz=aberto]) .so-aberto,html:not([data-lz=breve]) .so-breve,html:not([data-lz=fim]) .so-fim,html[data-lz=aberto] .so-naoaberto,html[data-lz=fim] .so-naofim{display:none!important}
 
-.wrap{width:100%;max-width:1264px;margin:0 auto;padding:0 24px}
-section{position:relative;z-index:1}
+.wrap{width:100%;max-width:1296px;margin:0 auto;padding:0 32px}
+main,footer{position:relative;z-index:1}
+section{position:relative}
+[id]{scroll-margin-top:84px}
 .k{display:inline-flex;align-items:center;gap:10px;font:600 12px/1 var(--txt);letter-spacing:.2em;text-transform:uppercase;color:var(--info)}
 .k::before{content:"";width:28px;height:1px;background:currentColor;opacity:.7}
-h2{font:800 clamp(30px,4.4vw,56px)/1.02 var(--disp);letter-spacing:-.035em;color:#fff;margin:18px 0 16px}
-.lead{max-width:620px;font-size:clamp(16px,1.35vw,18.5px);line-height:1.65;color:var(--t2)}
-.sec{padding:clamp(72px,10vw,136px) 0}
+h2{font:800 clamp(32px,4.6vw,62px)/1 var(--disp);letter-spacing:-.04em;color:#fff;margin:18px 0 18px;text-wrap:balance}
+.lead{max-width:620px;font-size:clamp(16px,1.3vw,18.5px);line-height:1.65;color:var(--t2)}
+.sec{padding:clamp(64px,8vw,116px) 0;background:rgba(13,6,24,.84)}
+.sec.jan{background:linear-gradient(180deg,rgba(13,6,24,.84),rgba(13,6,24,.34) 24%,rgba(13,6,24,.34) 76%,rgba(13,6,24,.84))}
+.sec.t0{padding-top:0}
 
-/* ===== linhas de vida (fundo vivo) ===== */
-#linhas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.9}
+/* ===== fundo vivo: video das Linhas de Vida ===== */
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;background:#0d0618 url(/assets/lz27/linhas-d.jpg) center/cover no-repeat}
+.bg video,.bg canvas{position:absolute;inset:0;width:100%;height:100%}
+.bg video{object-fit:cover;opacity:0;transition:opacity 1.4s ease}
+.bg video.on{opacity:1}
+.bg canvas{display:none}
+.bg.cv{background-image:none}
+.bg.cv canvas{display:block}
+.bg::after{content:"";position:absolute;inset:0;background:radial-gradient(100% 80% at 26% 30%,rgba(13,6,24,.34),rgba(13,6,24,.12) 46%,rgba(13,6,24,.46) 100%)}
+@media(max-aspect-ratio:4/5){.bg{background-image:url(/assets/lz27/linhas-m.jpg)}}
 
-/* ===== faixa do prazo ===== */
-.fx{position:fixed;top:0;left:0;right:0;z-index:80;background:var(--gold);color:#1a0f2e;font:700 13px/1.2 var(--txt);letter-spacing:.01em}
-.fx a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:40px;padding:8px 14px;text-decoration:none;text-align:center;flex-wrap:wrap}
-.fx b{font:800 13.5px/1 var(--disp);letter-spacing:.02em;font-variant-numeric:tabular-nums;background:#1a0f2e;color:var(--gold);padding:5px 9px;border-radius:6px;white-space:nowrap}
-.fx .o{opacity:.72;font-weight:600}
-html[data-lz=fim] .fx{background:var(--bg3);color:var(--t2)}
-@media(max-width:560px){.fx .o{display:none}.fx{font-size:12.5px}}
+/* ===== navegacao ===== */
+.nav{position:fixed;top:0;left:0;right:0;z-index:90;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+.nav.s{background:rgba(13,6,24,.8);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border-bottom-color:rgba(58,42,82,.7)}
+.nav-in{display:flex;align-items:center;gap:30px;height:70px}
+.nav-logo{display:flex;align-items:center;flex:0 0 auto}
+.nav-logo img{height:44px;width:auto}
+.nav-l{display:flex;gap:26px;margin-left:auto;font:500 14px/1 var(--txt);color:var(--luz)}
+.nav-l a{text-decoration:none;opacity:.76;padding:8px 0;transition:opacity .2s}
+.nav-l a:hover{opacity:1}
+.nav-r{display:flex;align-items:center;gap:16px}
+.nav-cd{font:600 12.5px/1 var(--txt);color:var(--t2);white-space:nowrap}
+.nav-cd b{margin-left:7px;font:800 13.5px/1 var(--disp);letter-spacing:.01em;color:var(--gold);font-variant-numeric:tabular-nums}
+html[data-lz=fim] .nav-cd{display:none}
+.nav-b{display:inline-flex;align-items:center;height:42px;padding:0 18px;border-radius:100px;background:var(--cta);color:#07130d;font:800 12.5px/1 var(--disp);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s}
+.nav-b:hover{background:var(--cta-h);transform:translateY(-1px)}
+.nav-p{position:absolute;left:0;right:0;bottom:-2px;height:2px;background:linear-gradient(90deg,var(--ambar),var(--jade),var(--magenta));transform:scaleX(var(--sp,0));transform-origin:left;opacity:.9}
 
 /* ===== hero ===== */
-.hero{min-height:max(100svh,880px);padding:76px 0 56px;display:flex;align-items:center}
-.hero-ph{position:absolute;top:0;left:0;right:0;height:max(100svh,880px);z-index:0;overflow:hidden}
-.hero-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;animation:kb 26s ease-out both}
-.hero-ph::after{content:"";position:absolute;inset:0;background:
- linear-gradient(90deg,rgba(13,6,24,.94) 0%,rgba(13,6,24,.78) 42%,rgba(13,6,24,.56) 100%),
- linear-gradient(180deg,rgba(13,6,24,.55) 0%,rgba(13,6,24,.18) 34%,rgba(13,6,24,.72) 82%,#0d0618 100%)}
-@keyframes kb{from{transform:scale(1.09)}to{transform:scale(1)}}
-.hero-g{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,460px);gap:clamp(32px,5vw,80px);align-items:center}
-.logo{height:74px;width:auto;margin-bottom:clamp(28px,4vw,48px)}
-h1{font:800 clamp(38px,5.4vw,76px)/.96 var(--disp);letter-spacing:-.045em;color:#fff}
-h1 .k{display:flex;margin-bottom:22px;letter-spacing:.2em;font-family:var(--txt)}
-h1 .l2{display:block;color:var(--luz)}
-h1 .l2 u{text-decoration:none;position:relative;white-space:nowrap}
-h1 .l2 u svg{position:absolute;left:-2%;bottom:-.16em;width:104%;height:.3em;overflow:visible}
-h1 .l2 u path{fill:none;stroke:var(--jade);stroke-width:2;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:traco 1.5s .9s cubic-bezier(.6,0,.2,1) forwards}
+.hero{min-height:100svh;display:flex;flex-direction:column;padding:118px 0 0;overflow:hidden}
+.hero-ph{position:absolute;top:0;right:0;bottom:0;left:26%;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 56%,transparent 96%);mask-image:linear-gradient(180deg,#000 0,#000 56%,transparent 96%)}
+.hero-ph2{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.36) 20%,rgba(0,0,0,.9) 46%,#000 60%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.36) 20%,rgba(0,0,0,.9) 46%,#000 60%)}
+.hero-ph picture{display:block;width:100%;height:100%}
+.hero-ph img{width:100%;height:100%;object-fit:cover;object-position:100% 42%;animation:kb 30s ease-out both}
+.hero-ph2::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,6,24,.7) 0,rgba(13,6,24,.1) 22%,rgba(13,6,24,.1) 100%),linear-gradient(90deg,rgba(13,6,24,.5),rgba(13,6,24,0) 58%)}
+@keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:210px;background:linear-gradient(180deg,rgba(13,6,24,0),rgba(13,6,24,.84));z-index:1;pointer-events:none}
+.hero-g{position:relative;z-index:2;flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,432px);gap:clamp(32px,5vw,92px);align-items:center;padding-bottom:52px}
+.hero-t{position:relative}
+html[data-lz=aberto] .hero-g{grid-template-columns:minmax(0,760px);padding-bottom:40px}
+html[data-lz=aberto] .hero-side{display:none}
+.hero-cap{position:absolute;right:max(32px,calc(50vw - 616px));top:96px;z-index:2;display:flex;align-items:center;gap:10px;font:600 10.5px/1 var(--txt);letter-spacing:.2em;text-transform:uppercase;color:rgba(244,240,250,.72)}
+.hero-cap::before{content:"";width:22px;height:1px;background:currentColor;opacity:.6}
+.hero-t::before{content:"";position:absolute;inset:-70px -90px -60px -120px;z-index:-1;background:radial-gradient(closest-side,rgba(13,6,24,.74),rgba(13,6,24,.44) 62%,rgba(13,6,24,0))}
+h1{font:800 clamp(42px,5.7vw,88px)/.94 var(--disp);letter-spacing:-.05em;color:#fff;margin-top:22px;text-wrap:balance}
+h1 .l2{color:var(--luz)}
+h1 .au{color:var(--gold)}
+h1 u{text-decoration:none;position:relative;white-space:nowrap}
+h1 u svg{position:absolute;left:-2%;bottom:-.16em;width:104%;height:.3em;overflow:visible}
+h1 u path{fill:none;stroke:var(--jade);stroke-width:2;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:traco 1.5s .9s cubic-bezier(.6,0,.2,1) forwards}
 @keyframes traco{to{stroke-dashoffset:0}}
-.hero .lead{margin-top:26px;max-width:560px;color:var(--luz);opacity:.9}
+.claim{display:flex;align-items:center;gap:14px;margin-top:28px;font:800 clamp(17px,1.5vw,22px)/1.2 var(--disp);letter-spacing:-.01em;color:#fff}
+.claim::before{content:"";flex:0 0 46px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--ambar),var(--jade),var(--magenta))}
+.hero .lead{margin-top:16px;max-width:570px;color:var(--luz)}
 .hero .lead strong{color:#fff;font-weight:600}
-.dts{display:flex;flex-wrap:wrap;gap:8px 8px;margin-top:30px;list-style:none;max-width:600px}
-.dts a{display:inline-flex;align-items:baseline;gap:7px;padding:8px 12px;border:1px solid rgba(244,240,250,.2);border-radius:100px;font-size:12.5px;font-weight:500;color:var(--luz);text-decoration:none;background:rgba(13,6,24,.38);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:border-color .2s,background .2s}
-.dts a:hover{border-color:var(--luz);background:rgba(36,21,64,.7)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn.a{width:auto;padding-left:28px;padding-right:28px}
+.btn-g{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border-radius:12px;border:1px solid rgba(244,240,250,.3);background:rgba(13,6,24,.42);color:#fff;font:700 14px/1 var(--txt);text-decoration:none;transition:border-color .2s,background .2s}
+.btn-g:hover{border-color:#fff;background:rgba(36,21,64,.7)}
+.dts{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px;list-style:none;max-width:620px}
+.dts a{display:inline-flex;align-items:baseline;gap:7px;padding:8px 12px;border:1px solid rgba(244,240,250,.2);border-radius:100px;font-size:12.5px;font-weight:500;color:var(--luz);text-decoration:none;background:rgba(13,6,24,.46);transition:border-color .2s,background .2s}
+.dts a:hover{border-color:var(--luz);background:rgba(36,21,64,.78)}
 .dts b{font:800 13px/1 var(--disp);color:#fff;font-variant-numeric:tabular-nums}
-.cardf{position:relative;background:rgba(26,15,46,.84);border:1px solid var(--bd);border-radius:20px;padding:26px 24px 22px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
-.cardf::before{content:"";position:absolute;inset:-1px;border-radius:20px;padding:1px;background:linear-gradient(140deg,rgba(255,176,123,.7),rgba(77,223,184,.15) 34%,rgba(255,79,163,.6) 70%,rgba(77,223,184,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.75}
+
+/* cartao do formulario */
+.cardf{position:relative;background:rgba(26,15,46,.86);border:1px solid var(--bd);border-radius:22px;padding:26px 24px 22px;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
+.cardf::before,.tk::before{content:"";position:absolute;inset:-1px;border-radius:22px;padding:1px;background:linear-gradient(140deg,rgba(255,176,123,.7),rgba(77,223,184,.15) 34%,rgba(255,79,163,.6) 70%,rgba(77,223,184,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.75}
 .cardf h2{font:800 23px/1.12 var(--disp);letter-spacing:-.02em;margin:0 0 6px}
 .cardf .sb{font-size:14px;line-height:1.5;color:var(--t2);margin-bottom:16px}
-.rol{position:absolute;left:50%;bottom:18px;width:1px;height:38px;background:linear-gradient(var(--luz),transparent);opacity:.5;animation:rol 2.2s ease-in-out infinite}
-@keyframes rol{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-.hero-buy{margin-top:30px;max-width:420px}
+.cardf .mc{margin-top:10px;font-size:12.5px;line-height:1.5;color:var(--t3);text-align:center}
+
+/* barra do Lote Zero aberto: contagem e valores */
+.bk{position:relative;z-index:2;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px 30px;align-items:center;margin-bottom:26px;padding:18px 20px 18px 24px;border-radius:22px;border:1px solid var(--bd);background:rgba(20,11,36,.86);box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
+.bk::before{content:"";position:absolute;inset:-1px;border-radius:22px;padding:1px;background:linear-gradient(140deg,rgba(255,176,123,.7),rgba(77,223,184,.15) 34%,rgba(255,79,163,.6) 70%,rgba(77,223,184,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.75}
+.tk-k{display:flex;align-items:center;gap:9px;font:700 11px/1 var(--txt);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+.tk-k i{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulso 2s ease-out infinite}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(255,200,0,.55)}100%{box-shadow:0 0 0 10px rgba(255,200,0,0)}}
+.cdc{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cdc div{border:1px solid var(--bd);border-radius:12px;background:rgba(13,6,24,.72);padding:13px 4px 10px;text-align:center}
+.cdc b{display:block;font:800 clamp(28px,2.6vw,38px)/1 var(--disp);letter-spacing:-.03em;color:var(--gold);font-variant-numeric:tabular-nums}
+.cdc span{display:block;margin-top:7px;font:600 10px/1 var(--txt);letter-spacing:.14em;text-transform:uppercase;color:var(--t3)}
+.bk .cdc{margin-top:10px;gap:6px}
+.bk .cdc div{min-width:58px;padding:9px 6px 8px;border-radius:10px}
+.bk .cdc b{font-size:24px}
+.bk .cdc span{margin-top:5px;font-size:9px}
+.bk-v{list-style:none;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:0 8px}
+.bk-v li{padding-left:20px;border-left:1px solid var(--bd)}
+.bk-v span{display:block;font:600 13.5px/1.25 var(--txt);color:#fff;white-space:nowrap}
+.bk-v small{display:block;margin-top:3px;font-size:11.5px;font-weight:400;color:var(--t2)}
+.bk-v b{display:block;margin-top:9px;font:800 23px/1 var(--disp);letter-spacing:-.02em;color:var(--gold);white-space:nowrap}
+.bk .btn{width:auto;min-height:54px;padding-left:22px;padding-right:22px;white-space:nowrap}
+
+/* numeros do hero */
+.hs{position:relative;z-index:2;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(244,240,250,.16)}
+.hs li{padding:22px 20px 28px 22px;border-left:1px solid rgba(244,240,250,.12)}
+.hs li:first-child{padding-left:0;border-left:0}
+.hs b{display:block;font:800 clamp(21px,2.1vw,31px)/1 var(--disp);letter-spacing:-.03em;color:#fff;font-variant-numeric:tabular-nums}
+.hs span{display:block;margin-top:8px;font-size:13px;line-height:1.35;color:var(--t2)}
+
+/* ===== faixa das cidades ===== */
+.mq{position:relative;z-index:1;overflow:hidden;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);background:rgba(13,6,24,.84);padding:22px 0}
+.mq-t{display:flex;align-items:center;width:max-content;animation:mq 52s linear infinite}
+.mq-i{display:inline-flex;align-items:baseline;gap:16px;margin-right:40px;font:800 clamp(26px,3.4vw,50px)/1 var(--disp);letter-spacing:-.03em;text-transform:uppercase;color:transparent;-webkit-text-stroke:1px rgba(244,240,250,.62);white-space:nowrap}
+.mq-i b{color:var(--ambar);-webkit-text-stroke:0;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.mq-s{flex:0 0 auto;width:10px;height:10px;margin-right:40px;border-radius:50%;border:1px solid var(--nude)}
+@keyframes mq{to{transform:translateX(-50%)}}
 
 /* ===== como funciona ===== */
-.cf{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;position:relative}
-.cf::before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:linear-gradient(90deg,var(--ambar),var(--jade) 50%,var(--magenta));opacity:.55;transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.6,0,.2,1) .2s}
-.cf.in::before{transform:scaleX(1)}
-.cf li{list-style:none;padding:0 26px 0 0;position:relative}
-.cf .n{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1px solid var(--bd);background:var(--bg);font:800 17px/1 var(--disp);color:#fff;margin-bottom:22px;position:relative}
-.cf h3{font:800 20px/1.15 var(--disp);letter-spacing:-.02em;color:#fff;margin-bottom:8px}
-.cf p{font-size:15px;line-height:1.6;color:var(--t2);max-width:250px}
-.cf .pz{color:var(--gold);font-weight:600}
+.lz{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,6vw,104px);align-items:start}
+.lz-t{position:sticky;top:112px}
+.pz{display:inline-flex;align-items:stretch;margin-top:28px;border:1px solid var(--gold);border-radius:100px;overflow:hidden;font:800 13px/1 var(--disp);letter-spacing:.02em}
+.pz b{background:var(--gold);color:#1a0f2e;padding:10px 13px 10px 15px}
+.pz span{color:var(--gold);padding:10px 15px 10px 12px}
+.ps{list-style:none;position:relative}
+.ps::before{content:"";position:absolute;left:27.5px;top:30px;bottom:60px;width:1px;background:linear-gradient(180deg,var(--ambar),var(--jade),var(--magenta));opacity:.6;transform:scaleY(0);transform-origin:top;transition:transform 1.8s cubic-bezier(.6,0,.2,1) .2s}
+.ps.in::before{transform:scaleY(1)}
+.ps li{position:relative;display:grid;grid-template-columns:56px 1fr;gap:0 24px;padding-bottom:38px}
+.ps li:last-child{padding-bottom:0}
+.ps .n{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;border:1px solid var(--bd);background:var(--bg);font:800 18px/1 var(--disp);color:#fff}
+.ps h3{font:800 clamp(20px,2vw,27px)/1.15 var(--disp);letter-spacing:-.02em;color:#fff;margin:5px 0 7px}
+.ps p{font-size:15.5px;line-height:1.6;color:var(--t2);max-width:450px}
+.ps .pzt{color:var(--gold);font-weight:600}
+.lz-fim{font-size:17px;line-height:1.7;color:var(--luz);max-width:520px}
 
 /* ===== edicoes ===== */
 .ano{position:relative;height:104px;margin:56px 0 18px}
@@ -150,9 +221,11 @@ h1 .l2 u path{fill:none;stroke:var(--jade);stroke-width:2;stroke-linecap:round;s
 .ano-p.up span{top:auto;bottom:18px}
 .ano-p:hover i,.ano-p.on i{transform:scale(1.5)}
 .eds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
-.ed{position:relative;border:1px solid var(--bd);border-radius:18px;background:rgba(26,15,46,.9);overflow:hidden;min-height:330px;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .35s;scroll-margin-top:70px}
+.ed{position:relative;border:1px solid var(--bd);border-radius:20px;background:linear-gradient(180deg,rgba(28,16,49,.96),rgba(18,9,33,.97));overflow:hidden;min-height:392px;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .35s}
+.ed::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),rgba(244,240,250,.09),transparent 62%);opacity:0;transition:opacity .35s}
+.ed:hover::before{opacity:1}
 .ed:hover,.ed.on{transform:translateY(-4px);border-color:rgba(244,240,250,.42);box-shadow:0 30px 70px -34px rgba(0,0,0,.9)}
-.ed-in{position:relative;display:flex;flex-direction:column;height:100%;padding:22px 22px 20px}
+.ed-in{position:relative;z-index:2;display:flex;flex-direction:column;height:100%;padding:22px 22px 20px}
 .ed-g{position:absolute;right:-64px;top:-58px;width:250px;height:250px;opacity:.5;transition:opacity .4s,transform 1.4s cubic-bezier(.2,.7,.2,1)}
 .ed-g svg{width:100%;height:100%;animation:gira 90s linear infinite}
 .ed:hover .ed-g{opacity:.95;transform:scale(1.14) rotate(8deg)}
@@ -165,67 +238,109 @@ h1 .l2 u path{fill:none;stroke:var(--jade);stroke-width:2;stroke-linecap:round;s
 .ed-d b{font:800 clamp(64px,7vw,92px)/.8 var(--disp);letter-spacing:-.06em;font-variant-numeric:tabular-nums}
 .ed-d b i{font-style:normal;color:var(--nude);padding:0 .04em;font-weight:600}
 .ed-d span{font:700 13px/1.2 var(--txt);letter-spacing:.14em;text-transform:uppercase;color:var(--t2);padding-bottom:5px}
-.ed h3{font:800 25px/1.08 var(--disp);letter-spacing:-.025em;color:#fff}
+.ed h3{font:800 26px/1.08 var(--disp);letter-spacing:-.025em;color:#fff}
 .ed h3 em{font:600 13px/1 var(--txt);font-style:normal;letter-spacing:.12em;color:var(--t3);margin-left:4px;vertical-align:3px}
 .ed-w{font-size:13.5px;color:var(--t2);margin-top:6px}
-.ed-h{font:italic 400 16px/1.4 var(--serif);color:var(--luz);margin-top:12px;opacity:.86}
-.ed-p{display:flex!important;align-items:baseline;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px solid var(--bd);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--t3)}
-html:not([data-lz=aberto]) .ed-p{display:none!important}
-html[data-lz=aberto] .ed-p{display:flex!important}
-.ed-p b{font:800 24px/1 var(--disp);letter-spacing:-.02em;color:var(--gold);text-transform:none}
-.ed-a{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:18px;font:700 13px/1 var(--txt);letter-spacing:.04em;color:#fff;text-decoration:none}
-.ed-a svg{transition:transform .25s}
-.ed-a:hover svg{transform:translateX(4px)}
-.ed-buy{margin-top:16px;padding:15px 16px;border-radius:12px;background:var(--cta);color:#07130d;justify-content:center;text-transform:uppercase;font-family:var(--disp);font-weight:800}
-.ed-bsb{grid-column:span 2;min-height:400px;border-color:rgba(224,179,161,.45)}
-.ed-ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 60%;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
-.ed-bsb:hover .ed-ph{transform:scale(1.05)}
-.ed-bsb::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(95deg,rgba(13,6,24,.95) 0%,rgba(13,6,24,.8) 46%,rgba(13,6,24,.42) 100%)}
-.ed-bsb .ed-g{right:-40px;top:-70px;width:380px;height:380px;opacity:.6}
-.ed-bsb .ed-in{padding:26px 28px 24px}
+.ed-loc{display:flex;align-items:center;gap:7px;margin-top:8px;font-size:13.5px;font-weight:500;color:var(--luz)}
+.ed-loc svg{flex:0 0 auto;color:var(--info)}
+.ed-loc.nd{color:var(--t3);font-weight:400}
+.ed-loc.nd svg{color:var(--t3)}
+.ed-h{font:italic 400 16px/1.4 var(--serif);color:var(--luz);margin-top:12px;opacity:.88}
+.ed-f{margin-top:auto;padding-top:16px}
+.ed-p{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding-top:13px;border-top:1px solid var(--bd);font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--t3)}
+.ed-p b{font:800 25px/1 var(--disp);letter-spacing:-.02em;color:var(--gold);text-transform:none}
+.ed-a{display:inline-flex;align-items:center;gap:8px;font:700 13px/1 var(--txt);letter-spacing:.04em;color:#fff;text-decoration:none}
+.ed-a svg,.ed-buy svg{transition:transform .25s}
+.ed-a:hover svg,.ed-buy:hover svg{transform:translateX(4px)}
+.ed-buy{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:14px;min-height:50px;padding:0 16px;border-radius:12px;background:var(--cta);color:#07130d;font:800 13px/1.15 var(--disp);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;text-align:center;transition:background .2s,transform .2s;box-shadow:0 10px 30px -12px rgba(90,183,142,.7)}
+.ed-buy:hover{background:var(--cta-h);transform:translateY(-1px)}
+.ed-bsb{grid-column:span 2;border-color:rgba(224,179,161,.45)}
+.ed-ph{position:absolute;inset:0;z-index:0}
+.ed-ph picture{display:block;width:100%;height:100%}
+.ed-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.ed-bsb:hover .ed-ph img{transform:scale(1.05)}
+.ed-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(13,6,24,.97) 0%,rgba(13,6,24,.9) 34%,rgba(26,12,52,.46) 74%,rgba(26,12,52,.4) 100%),linear-gradient(180deg,rgba(13,6,24,0) 0,rgba(13,6,24,.18) 38%,rgba(13,6,24,.74) 100%)}
+.ed-bsb .ed-g{right:-40px;top:-90px;width:380px;height:380px;opacity:.55;z-index:1}
+.ed-bsb .ed-in{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:18px 28px;align-items:end;padding:26px 28px 24px}
+.ed-bsb .ed-d b{font-size:clamp(56px,5.3vw,74px)}
 .ed-bsb h3{font-size:34px}
-.ed-l{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.ed-l li{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:#fff;padding:8px 13px;border-radius:100px;border:1px solid rgba(244,240,250,.24);background:rgba(13,6,24,.5)}
-.ed-l b{font:800 14px/1 var(--disp);color:var(--gold)}
-.ed-l .mini{font:800 11px/1 var(--disp);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:#07130d;background:var(--cta);padding:7px 10px;border-radius:100px}
-.ed-run{font-size:13.5px;color:var(--luz);margin-top:14px;opacity:.9}
+.bsb-b{display:flex;flex-direction:column;height:100%;justify-content:flex-end}
+.ed-l{list-style:none;display:grid;gap:8px}
+.ed-l li{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 15px;border-radius:14px;border:1px solid rgba(244,240,250,.2);background:rgba(13,6,24,.62)}
+.ed-l li>span{flex:1;min-width:0}
+.ed-l li b{display:block;font:700 14.5px/1.2 var(--txt);color:#fff}
+.ed-l small{display:block;margin-top:2px;font-size:12.5px;line-height:1.3;color:var(--t2)}
+.ed-l em{font:800 18px/1 var(--disp);font-style:normal;color:var(--gold);white-space:nowrap}
+.ed-l .mini{font:800 11.5px/1 var(--disp);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:#07130d;background:var(--cta);padding:11px 13px;border-radius:100px;white-space:nowrap;transition:background .2s}
+.ed-l .mini:hover{background:var(--cta-h)}
+.ed-run{font-size:13px;line-height:1.5;color:var(--luz);margin-top:14px;opacity:.92}
 .ed-run time{font-weight:700;color:#fff}
+.ed-bsb .ed-a{margin-top:16px}
 .nota{margin-top:22px;font-size:13.5px;color:var(--t3)}
 
+/* ===== formatos ===== */
+.fmts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:52px}
+.fmt{position:relative;display:flex;flex-direction:column;border:1px solid var(--bd);border-radius:22px;background:#170d2a;overflow:hidden;transition:border-color .3s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.fmt:hover{border-color:rgba(244,240,250,.38);transform:translateY(-4px)}
+.fmt-ph{position:relative;aspect-ratio:16/9;overflow:hidden}
+.fmt-ph picture{display:block;width:100%;height:100%}
+.fmt-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.fmt:hover .fmt-ph img{transform:scale(1.05)}
+.fmt-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,13,42,.1) 30%,#170d2a 100%)}
+.fmt-in{position:relative;margin-top:-58px;padding:0 30px 30px;display:flex;flex-direction:column;flex:1}
+.fmt h3{font:800 clamp(26px,2.7vw,38px)/1.04 var(--disp);letter-spacing:-.035em;color:#fff;margin:16px 0 18px;text-wrap:balance}
+.fmt ul{list-style:none;display:grid;gap:11px}
+.fmt li{position:relative;padding-left:24px;font-size:15.5px;line-height:1.5;color:var(--luz)}
+.fmt li::before{content:"";position:absolute;left:0;top:.72em;width:13px;height:1px;background:var(--jade)}
+.fmt.c li::before{background:var(--nude)}
+.fmt-f{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px;margin-top:auto;padding-top:24px}
+.fmt-f p{font-size:13px;line-height:1.5;color:var(--t2);max-width:340px}
+.fmt-f p b{font:800 17px/1 var(--disp);color:var(--gold);white-space:nowrap}
+
 /* ===== tema ===== */
-.tema{border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);background:rgba(13,6,24,.74)}
 .tema h2{font-size:clamp(40px,7.4vw,112px);line-height:.92;letter-spacing:-.05em;text-transform:uppercase;margin:22px 0 22px}
 .sis{font:800 clamp(19px,2.5vw,34px)/1.15 var(--disp);letter-spacing:-.02em}
 .sis .a{color:var(--ambar)}.sis .j{color:var(--jade)}.sis .m{color:var(--magenta)}.sis i{font-style:normal;color:var(--t3);padding:0 .28em}
-.tema .it{font:italic 400 clamp(19px,2vw,27px)/1.35 var(--serif);color:var(--t2);margin-top:16px;max-width:680px}
+.tema .it{font:italic 400 clamp(19px,2vw,27px)/1.35 var(--serif);color:var(--luz);margin-top:16px;max-width:680px}
 .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
-.tr{position:relative;border:1px solid var(--bd);border-radius:18px;padding:26px 24px 24px;background:var(--bg2);overflow:hidden;min-height:250px}
+.tr{position:relative;border:1px solid var(--bd);border-radius:20px;padding:26px 24px 24px;background:rgba(23,13,42,.9);overflow:hidden;min-height:250px}
 .tr .ed-g{right:-70px;top:auto;bottom:-90px;width:270px;height:270px;opacity:.55}
 .tr:hover .ed-g{opacity:1;transform:scale(1.1) rotate(-8deg)}
 .tr h3{position:relative;font:800 30px/1 var(--disp);letter-spacing:-.03em}
-.tr ul{position:relative;list-style:none;margin-top:18px;display:grid;gap:9px;max-width:280px}
+.tr ul{position:relative;list-style:none;margin-top:18px;display:grid;gap:9px;max-width:290px}
 .tr li{font-size:15px;line-height:1.45;color:var(--luz);padding-left:16px;position:relative}
 .tr li::before{content:"";position:absolute;left:0;top:.72em;width:8px;height:1px;background:currentColor;opacity:.6}
-.pautas{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px;font-size:14px;color:var(--t3)}
-.pautas b{font-weight:600;color:var(--luz);padding:8px 14px;border:1px solid var(--bd);border-radius:100px}
+.pautas{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px;font-size:14px;color:var(--t2)}
+.pautas b{font-weight:600;color:var(--luz);padding:8px 14px;border:1px solid var(--bd);border-radius:100px;background:rgba(13,6,24,.5)}
 
 /* ===== prova ===== */
-.nums{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:54px;border-top:1px solid var(--bd)}
-.nm{padding:28px 18px 6px 0;border-right:1px solid var(--bd);padding-left:22px}
+.nums{display:grid;grid-template-columns:repeat(5,1fr);margin-top:54px;border-top:1px solid var(--bd)}
+.nm{padding:28px 18px 6px 22px;border-right:1px solid var(--bd)}
 .nm:first-child{padding-left:0}.nm:last-child{border-right:0}
 .nm b{display:block;font:800 clamp(40px,5.2vw,74px)/.9 var(--disp);letter-spacing:-.05em;color:#fff;font-variant-numeric:tabular-nums}
 .nm span{display:block;margin-top:12px;font-size:14px;line-height:1.4;color:var(--t2)}
-.fita{margin-top:64px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-.fita-t{display:flex;gap:16px;width:max-content;animation:fita 64s linear infinite}
+.cine{position:relative;margin:64px auto 0;width:min(100% - 64px,1232px);aspect-ratio:21/9;border-radius:calc(30px - 12px*var(--p,1));overflow:hidden;border:1px solid var(--bd);transform:scale(calc(.86 + .14*var(--p,1)));transform-origin:50% 100%;will-change:transform}
+.cine picture{display:block;width:100%;height:100%}
+.cine img{width:100%;height:100%;object-fit:cover;object-position:50% 56%;transform:scale(calc(1.16 - .16*var(--p,1)))}
+.cine::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,6,24,.05) 40%,rgba(13,6,24,.78) 100%)}
+.cine figcaption{position:absolute;left:28px;right:28px;bottom:24px;z-index:1;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;color:#fff}
+.cine figcaption b{font:800 clamp(20px,2.4vw,34px)/1.1 var(--disp);letter-spacing:-.03em}
+.cine figcaption span{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--luz)}
+.fita{margin-top:18px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.fita-t{display:flex;width:max-content;animation:fita 70s linear infinite}
 .fita:hover .fita-t{animation-play-state:paused}
-.fita figure{position:relative;flex:0 0 auto;width:min(74vw,520px);aspect-ratio:3/2;border-radius:16px;overflow:hidden;border:1px solid var(--bd)}
+.fita figure{position:relative;flex:0 0 auto;width:min(74vw,480px);margin-right:16px;aspect-ratio:3/2;border-radius:16px;overflow:hidden;border:1px solid var(--bd)}
 .fita img{width:100%;height:100%;object-fit:cover}
-.fita figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,6,24,.12),rgba(13,6,24,.5))}
+.fita figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,6,24,.1),rgba(13,6,24,.55))}
 .fita figcaption{position:absolute;left:16px;bottom:13px;z-index:1;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#fff}
 @keyframes fita{to{transform:translateX(-50%)}}
 
-/* ===== faq ===== */
-.fqs{max-width:860px;margin-top:40px;border-top:1px solid var(--bd)}
+/* ===== perguntas ===== */
+.fqg{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
+.fqg-t{position:sticky;top:112px}
+.fqg-t .lead{margin-top:6px;font-size:15.5px}
+.fqg-t .lead a{color:#fff}
+.fqs{border-top:1px solid var(--bd)}
 .fq{border-bottom:1px solid var(--bd)}
 .fq summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;cursor:pointer;list-style:none}
 .fq summary::-webkit-details-marker{display:none}
@@ -236,15 +351,22 @@ html[data-lz=aberto] .ed-p{display:flex!important}
 .fq[open] i::after{transform:rotate(0)}
 .fq p{padding:0 40px 24px 0;font-size:16px;line-height:1.7;color:var(--t2);max-width:720px}
 
+/* ===== lista (com o lote aberto) ===== */
+.lst{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:clamp(32px,6vw,96px);align-items:center}
+
 /* ===== fecho ===== */
-.fim{text-align:center;padding:clamp(88px,12vw,160px) 0}
-.fim h2{font-size:clamp(36px,6.2vw,92px);line-height:.96;letter-spacing:-.045em;max-width:980px;margin:22px auto 22px}
-.fim .lead{margin:0 auto 34px}
-.fim .btn{max-width:420px;margin:0 auto}
-footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var(--bg);padding:44px 0 110px}
+.fim{text-align:center;padding:clamp(96px,12vw,160px) 0}
+.fim h2{font-size:clamp(38px,6.4vw,96px);line-height:.95;letter-spacing:-.045em;max-width:1000px;margin:22px auto 22px}
+.fim .lead{margin:0 auto 30px}
+.fim .cdc{max-width:440px;margin:0 auto 12px}
+.fim .cdq{font-size:13.5px;color:var(--t2);margin-bottom:30px}
+.fim .btn{max-width:440px;margin:0 auto}
+footer{border-top:1px solid var(--bd);background:var(--bg);padding:44px 0 56px}
 .ft{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px}
-.ft .claim{font:800 clamp(19px,2vw,25px)/1.2 var(--disp);letter-spacing:-.02em;color:#fff}
-.ft .claim span{display:block;font:500 14px/1.5 var(--txt);letter-spacing:0;color:var(--t3);margin-top:6px}
+.ft-l{display:flex;align-items:center;gap:22px}
+.ft-l img{height:58px;width:auto}
+.ft .claim2{font:800 clamp(19px,2vw,25px)/1.2 var(--disp);letter-spacing:-.02em;color:#fff}
+.ft .claim2 span{display:block;font:500 14px/1.5 var(--txt);letter-spacing:0;color:var(--t3);margin-top:6px}
 .ft .ct{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14.5px;color:var(--luz)}
 .ft .ct a{text-decoration:none;border-bottom:1px solid var(--bd);padding-bottom:2px}
 .ft .ct a:hover{border-color:var(--luz)}
@@ -253,58 +375,135 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 .mapa a:hover{color:var(--t2)}
 .mapa strong{font-weight:600;color:var(--t3);letter-spacing:.14em;text-transform:uppercase;font-size:10.5px;width:100%}
 
-/* ===== barra fixa mobile ===== */
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(13,6,24,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--bd);transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.7,.2,1);display:none}
+/* ===== barra fixa mobile e aviso ===== */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(13,6,24,.94);border-top:1px solid var(--bd);transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.7,.2,1);display:none}
 .bar.on{transform:none}
 .bar .btn{min-height:52px;font-size:13.5px}
+.toast{position:fixed;left:50%;bottom:28px;z-index:95;transform:translate(-50%,30px);opacity:0;pointer-events:none;width:max-content;max-width:min(92vw,520px);padding:13px 18px;border-radius:12px;background:#fff;color:#1a0f2e;font:600 14px/1.4 var(--txt);text-align:center;box-shadow:0 20px 50px -10px rgba(0,0,0,.6);transition:opacity .3s,transform .3s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+.pv{position:fixed;left:50%;top:78px;z-index:96;transform:translateX(-50%);display:flex;align-items:center;gap:4px;padding:5px 6px 5px 12px;border-radius:100px;background:rgba(255,255,255,.96);box-shadow:0 12px 34px -10px rgba(0,0,0,.7);font:700 11px/1 var(--txt);color:#1a0f2e;white-space:nowrap}
+.pv b{letter-spacing:.12em;text-transform:uppercase;margin-right:4px;color:#6b5a86}
+.pv a{padding:7px 10px;border-radius:100px;text-decoration:none;color:#1a0f2e}
+.pv a.on{background:#1a0f2e;color:#fff}
+.pv button{border:0;background:none;padding:6px 8px;font:700 14px/1 var(--txt);color:#6b5a86;cursor:pointer}
+@media(max-width:860px){.pv{top:66px}}
 
 /* ===== entrada ao rolar ===== */
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*70ms)}
 .js .rv.in{opacity:1;transform:none}
+.js .ed.rv.in:hover,.js .ed.rv.in.on{transform:translateY(-4px)}
 .js .hero .h{opacity:0;transform:translateY(22px);animation:sobe .9s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*110ms + .15s)}
 @keyframes sobe{to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.js .rv,.js .hero .h{opacity:1;transform:none}.cf::before,.ano-l::after{transform:none}.ano-p{opacity:1}h1 .l2 u path{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.js .rv,.js .hero .h{opacity:1;transform:none}.ps::before,.ano-l::after{transform:none}.ano-p{opacity:1}h1 u path{stroke-dashoffset:0}.mq-t,.fita-t{animation:none}}
 
 /* ===== responsivo ===== */
-@media(max-width:1020px){
- .hero-g{grid-template-columns:1fr;gap:28px}.hero{padding-top:64px;align-items:flex-start;min-height:0}
- .cardf{max-width:560px}.rol{display:none}
+@media(max-width:1100px){
+ .nav-l{display:none}.nav-r{margin-left:auto}
+ .hero-g{grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:36px}
+ .bk{grid-template-columns:auto minmax(0,1fr)}.bk .btn{grid-column:1/-1;width:100%}
+ .hero-cap{display:none}
  .eds{grid-template-columns:repeat(2,1fr)}
+ .ed-bsb .ed-in{grid-template-columns:1fr}
  .nums{grid-template-columns:repeat(3,1fr)}.nm:nth-child(3){border-right:0}.nm:nth-child(4){padding-left:0}.nm{border-bottom:1px solid var(--bd);padding-bottom:26px}
- .cf{grid-template-columns:repeat(2,1fr);gap:36px 0}.cf::before{display:none}
 }
-@media(max-width:720px){
- .wrap{padding:0 18px}
- .hero{padding:58px 0 40px;min-height:0}
- .hero-ph{height:640px}
- .hero-ph img{object-position:50% 30%}
- .hero-ph::after{background:linear-gradient(180deg,rgba(13,6,24,.66) 0%,rgba(13,6,24,.84) 34%,#0d0618 78%)}
- .logo{height:64px;margin-bottom:18px}
- h1{font-size:clamp(34px,10.6vw,48px);line-height:.98}
- h1 .k{margin-bottom:14px;font-size:10.5px;letter-spacing:.16em}
- .hero .lead{margin-top:14px;font-size:15px;line-height:1.5}
+@media(max-width:860px){
+ .wrap{padding:0 20px}
+ .nav-in{height:60px;gap:14px}.nav-logo img{height:38px}.nav-b{display:none}
+ .nav-cd{font-size:12px}
+ .hero{min-height:0;padding:min(40svh,330px) 0 0}
+ .hero-ph{left:0;bottom:auto;height:min(60svh,500px);-webkit-mask-image:linear-gradient(180deg,#000 0,#000 34%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 34%,transparent 100%)}
+ .hero-ph2{-webkit-mask-image:none;mask-image:none}
+ .hero-ph img{object-position:50% 50%}.hero-ph .pa img{object-position:86% 50%}
+ .hero-ph2::after{background:linear-gradient(180deg,rgba(13,6,24,.6) 0,rgba(13,6,24,.06) 26%,rgba(13,6,24,.2) 100%)}
+ .hero-t::before{inset:-40px -30px}
+ .hero .k{font-size:10.5px;letter-spacing:.16em}
+ h1{font-size:clamp(38px,11.4vw,56px);line-height:.96;margin-top:16px}
+ .claim{margin-top:20px;font-size:16.5px;gap:11px}.claim::before{flex-basis:30px}
+ .hero .lead{margin-top:12px;font-size:15.5px;line-height:1.55}
+ .hero-cta{margin-top:22px}.hero-cta .btn.a{width:100%;padding-left:14px;padding-right:14px;font-size:13.5px}.hero-cta .btn-g{flex:1;min-height:52px}
  .dts{display:none}
- .cardf{padding:18px 16px 16px;border-radius:18px}
- .cardf h2{font-size:19px}.cardf .sb{font-size:13px;margin-bottom:12px}
+ .cardf{padding:20px 16px 16px;border-radius:20px;background:rgba(26,15,46,.96);-webkit-backdrop-filter:none;backdrop-filter:none}
+ .cardf h2{font-size:20px}.cardf .sb{font-size:13.5px;margin-bottom:12px}
  .fm{gap:8px}.fm .l{display:none}.fm input,.fm select{height:48px}
  .fm .r2{grid-template-columns:84px 1fr;gap:8px}
+ .hero-g,html[data-lz=aberto] .hero-g{grid-template-columns:1fr;gap:30px;padding-bottom:30px}
+ .bk{grid-template-columns:1fr;gap:16px;padding:18px 16px 16px;border-radius:20px;background:rgba(20,11,36,.96);margin-bottom:22px}
+ .bk .cdc div{min-width:0}.bk .cdc b{font-size:28px}
+ .bk-v{grid-template-columns:1fr 1fr;gap:14px 0;justify-content:stretch;padding-top:16px;border-top:1px solid var(--bd)}
+ .bk-v li{padding-left:14px}.bk-v li:nth-child(odd){padding-left:0;border-left:0}
+ .hs{grid-template-columns:1fr 1fr}
+ .hs li{padding:16px 10px 18px 16px}.hs li:nth-child(odd){padding-left:0;border-left:0}.hs li:nth-child(n+3){border-top:1px solid rgba(244,240,250,.12)}
+ .mq{padding:16px 0}.mq-i{margin-right:26px;gap:10px}.mq-s{margin-right:26px;width:8px;height:8px}
+ .lz,.fqg,.lst{grid-template-columns:1fr;gap:34px}.lz-t,.fqg-t{position:static}
+ .ps li{grid-template-columns:48px 1fr;gap:0 16px;padding-bottom:28px}.ps .n{width:48px;height:48px;font-size:16px}.ps::before{left:23.5px}
  .eds{grid-template-columns:1fr;gap:12px}
- .ed{min-height:0}.ed-bsb{grid-column:auto;min-height:0}.ed-bsb::before{background:linear-gradient(180deg,rgba(13,6,24,.8),rgba(13,6,24,.9))}.ed-bsb h3{font-size:28px}
- .ed-in{padding:18px 18px 18px}.ed-bsb .ed-in{padding:20px 18px}
+ .ed{min-height:0}.ed-bsb{grid-column:auto}
+ .ed-in{padding:18px 18px 18px}.ed-bsb .ed-in{padding:20px 18px 18px}
  .ed-d{margin:18px 0 12px}.ed-d b{font-size:68px}
- .ed-bsb .ed-d b{font-size:clamp(50px,15.5vw,66px)}
- .ed-a{padding-top:16px}
+ .ed-bsb .ed-d b{font-size:clamp(50px,15.5vw,66px)}.ed-bsb h3{font-size:28px}
+ .ed-ph::after{background:linear-gradient(180deg,rgba(13,6,24,.78),rgba(13,6,24,.93))}
+ .ed-l li{padding:10px 10px 10px 13px;gap:9px}.ed-l em{font-size:16.5px}
  .ano{display:none}
+ .fmts{grid-template-columns:1fr;margin-top:36px}.fmt-in{padding:0 20px 22px;margin-top:-44px}
  .tri{grid-template-columns:1fr}.tr{min-height:0}
  .nums{grid-template-columns:repeat(2,1fr)}.nm{padding-left:16px!important;border-right:0}.nm:nth-child(odd){padding-left:0!important;border-right:1px solid var(--bd)}.nm:last-child{grid-column:span 2;border-right:0}
- .cf{grid-template-columns:1fr;gap:26px}.cf li{display:grid;grid-template-columns:54px 1fr;gap:0 16px;padding:0}.cf .n{grid-row:span 2;margin:0}.cf p{max-width:none}
- .bar{display:block}
+ .cine{width:calc(100% - 40px);aspect-ratio:4/3;margin-top:44px}.cine figcaption{left:18px;right:18px;bottom:16px}
  .fq p{padding-right:0}
- footer{padding-bottom:120px}
+ .bar{display:block}
+ .toast{bottom:84px}
+ footer{padding-bottom:120px}.ft-l img{height:48px}
 }
 </style>
-<script>document.documentElement.className='js';</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nutricaobrasil.com.br/#org","name":"Nutrição Brasil","url":"https://www.nutricaobrasil.com.br/","logo":"https://res.cloudinary.com/dlzrfhwin/image/upload/v1775583229/nb_logotipo_hor_01_oet53j.png","description":"O maior evento de nutrição do Brasil, realizado desde 2014. Um evento Science Play.","foundingDate":"2014","parentOrganization":{"@type":"Organization","name":"Science Play"},"sameAs":["https://www.instagram.com/nutricaobrasiloficial"],"contactPoint":{"@type":"ContactPoint","telephone":"+55-61-99831-8817","contactType":"customer service","availableLanguage":"Portuguese"}},{"@type":"WebSite","@id":"https://www.nutricaobrasil.com.br/#site","url":"https://www.nutricaobrasil.com.br/","name":"Nutrição Brasil","inLanguage":"pt-BR","publisher":{"@id":"https://www.nutricaobrasil.com.br/#org"}},{"@type":"WebPage","@id":"https://www.nutricaobrasil.com.br/#page","url":"https://www.nutricaobrasil.com.br/","name":"Nutrição Brasil 2027 · Lote Zero e calendário das 8 edições","isPartOf":{"@id":"https://www.nutricaobrasil.com.br/#site"},"about":{"@id":"https://www.nutricaobrasil.com.br/#org"},"inLanguage":"pt-BR","primaryImageOfPage":"https://www.nutricaobrasil.com.br/assets/plenaria-bemvindo.jpg","dateModified":"2026-12-02"},{"@type":"ItemList","name":"Calendário Nutrição Brasil 2027","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bc"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-rj"}},{"@type":"ListItem","position":3,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bh"}},{"@type":"ListItem","position":4,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-cwb"}},{"@type":"ListItem","position":5,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bsb"}},{"@type":"ListItem","position":6,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bel"}},{"@type":"ListItem","position":7,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-poa"}},{"@type":"ListItem","position":8,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-gyn"}}]},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bc","name":"Nutrição Brasil 2027 · Imersão Balneário Camboriú","description":"Imersão de um dia do Nutrição Brasil em Balneário Camboriú, SC, no sábado, 10 de abril de 2027. Tema: O corpo que vive mais.","startDate":"2027-04-10","endDate":"2027-04-10","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Balneário Camboriú, SC","address":{"@type":"PostalAddress","addressLocality":"Balneário Camboriú","addressRegion":"SC","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/plenaria-bemvindo.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bc","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-rj","name":"Nutrição Brasil 2027 · Imersão Rio de Janeiro","description":"Imersão de um dia do Nutrição Brasil em Rio de Janeiro, RJ, no sábado, 17 de abril de 2027. Tema: O corpo que vive mais.","startDate":"2027-04-17","endDate":"2027-04-17","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Rio de Janeiro, RJ","address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/plenaria-bemvindo.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-rj","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bh","name":"Nutrição Brasil 2027 · Imersão Belo Horizonte","description":"Imersão de um dia do Nutrição Brasil em Belo Horizonte, MG, no sábado, 15 de maio de 2027. Tema: O corpo que vive mais.","startDate":"2027-05-15","endDate":"2027-05-15","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Belo Horizonte, MG","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/plenaria-bemvindo.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bh","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-cwb","name":"Nutrição Brasil 2027 · Imersão Curitiba","description":"Imersão de um dia do Nutrição Brasil em Curitiba, PR, no sábado, 19 de junho de 2027. Tema: O corpo que vive mais.","startDate":"2027-06-19","endDate":"2027-06-19","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Curitiba, PR","address":{"@type":"PostalAddress","addressLocality":"Curitiba","addressRegion":"PR","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/plenaria-bemvindo.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-cwb","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bsb","name":"Nutrição Brasil 2027 · Congresso Nacional em Brasília","description":"Congresso Nacional do Nutrição Brasil, de 26 a 28 de agosto de 2027, em Brasília, com Plenária Principal, Nutrição Esportiva, NB Universitário, exposição e Hall da Fama. Tema: O corpo que vive mais.","startDate":"2027-08-26","endDate":"2027-08-28","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Brasília, DF","address":{"@type":"PostalAddress","addressLocality":"Brasília","addressRegion":"DF","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/plenaria-bemvindo.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bsb","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bel","name":"Nutrição Brasil 2027 · Imersão Belém","description":"Imersão de um dia do Nutrição Brasil em Belém, PA, no sábado, 18 de setembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-09-18","endDate":"2027-09-18","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Belém, PA","address":{"@type":"PostalAddress","addressLocality":"Belém","addressRegion":"PA","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/plenaria-bemvindo.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bel","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-poa","name":"Nutrição Brasil 2027 · Imersão Porto Alegre","description":"Imersão de um dia do Nutrição Brasil em Porto Alegre, RS, no sábado, 6 de novembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-11-06","endDate":"2027-11-06","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Porto Alegre, RS","address":{"@type":"PostalAddress","addressLocality":"Porto Alegre","addressRegion":"RS","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/plenaria-bemvindo.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-poa","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-gyn","name":"Nutrição Brasil 2027 · Imersão Goiânia","description":"Imersão de um dia do Nutrição Brasil em Goiânia, GO, no sábado, 20 de novembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-11-20","endDate":"2027-11-20","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Goiânia, GO","address":{"@type":"PostalAddress","addressLocality":"Goiânia","addressRegion":"GO","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/plenaria-bemvindo.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-gyn","inLanguage":"pt-BR"},{"@type":"FAQPage","@id":"https://www.nutricaobrasil.com.br/#faq","mainEntity":[{"@type":"Question","name":"O que é o Lote Zero do Nutrição Brasil 2027?","acceptedAnswer":{"@type":"Answer","text":"É a janela de 10 a 21 de dezembro de 2026 em que qualquer edição de 2027 pode ser garantida pelo valor de 2026. É o menor valor que o Nutrição Brasil 2027 vai ter. Depois dele, o valor só sobe."}},{"@type":"Question","name":"Quando o Lote Zero abre?","acceptedAnswer":{"@type":"Answer","text":"Na quinta-feira, 10 de dezembro de 2026, às 10h, horário de Brasília. Quem está na lista de prioridade recebe o link por e-mail e WhatsApp três horas antes da abertura geral."}},{"@type":"Question","name":"Até quando vale o valor de 2026?","acceptedAnswer":{"@type":"Answer","text":"Até segunda-feira, 21 de dezembro de 2026, às 23h59. Não existe prorrogação: o Lote Zero não vira, ele fecha e não volta."}},{"@type":"Question","name":"Quais são as cidades e datas do Nutrição Brasil em 2027?","acceptedAnswer":{"@type":"Answer","text":"São 8 edições. Imersões aos sábados: Balneário Camboriú (10/04), Rio de Janeiro (17/04), Belo Horizonte (15/05), Curitiba (19/06), Belém (18/09), Porto Alegre (06/11) e Goiânia (20/11). O Congresso Nacional acontece em Brasília, de 26 a 28 de agosto, e a NB Run no domingo, 29 de agosto."}},{"@type":"Question","name":"Entrar na lista de prioridade tem custo?","acceptedAnswer":{"@type":"Answer","text":"Não. A lista é gratuita e não compromete você a nada. Ela garante que o link do Lote Zero chegue primeiro para você."}},{"@type":"Question","name":"Qual é o tema do Nutrição Brasil 2027?","acceptedAnswer":{"@type":"Answer","text":"O corpo que vive mais: hormonal, intestinal e muscular. Uma abordagem integrada sobre saúde da mulher, longevidade e saúde mental."}}]}]}</script>
+<script>
+/* =====================================================================
+   CONFIGURACAO DA CAMPANHA  ·  e o unico bloco que precisa de edicao
+   ---------------------------------------------------------------------
+   A pagina muda de modo sozinha, pelo relogio de Brasilia:
+   - antes de "abre_lista"          -> lista de prioridade (formulario)
+   - entre "abre_lista" e "abre"    -> venda so para quem e da lista (chega pelo e-mail,
+                                       pelo WhatsApp ou ja entrou na lista neste aparelho);
+                                       para os demais, formulario com acesso liberado na hora
+   - entre "abre" e "fecha"         -> venda para todo mundo
+   - depois de "fecha"              -> "O Lote Zero fechou" + lista do proximo lote
+   A venda so entra no ar se houver ao menos um link em "checkout". Edicao sem link
+   mostra o botao "Quero o link desta edicao", que leva ao formulario.
+   Para conferir cada modo antes da hora: ?modo=breve, ?modo=janela, ?modo=aberto, ?modo=fim
+   ===================================================================== */
+var LZ={
+  abre_lista:"2026-12-10T10:00:00-03:00",
+  abre:"2026-12-10T12:00:00-03:00",
+  fecha:"2026-12-21T23:59:59-03:00",
+  checkout:{bc:"",rj:"",bh:"",cwb:"",bel:"",poa:"",gyn:"",bsb_plenaria:"",bsb_esportiva:"",bsb_universitario:""},
+  preco:{imersao:"R$ 497",plenaria:"R$ 397",esportiva:"R$ 277",universitario:"R$ 97"}
+};
+(function(){
+  var q=new URLSearchParams(location.search),f=q.get('modo'),h=document.documentElement;
+  var tL=+new Date(LZ.abre_lista),tG=+new Date(LZ.abre),tF=+new Date(LZ.fecha);
+  LZ.n=Object.keys(LZ.checkout).filter(function(k){return !!LZ.checkout[k];}).length;
+  LZ.forcado=(f==='breve'||f==='janela'||f==='aberto'||f==='fim')?f:'';
+  LZ.naLista=function(){
+    var ok=q.get('lista')==='1'||/^(email|whatsapp)$/i.test(q.get('utm_source')||'')||/^(rdstation|crm)$/i.test(q.get('utm_medium')||'');
+    try{if(ok)localStorage.setItem('lz27_lista','1');else ok=localStorage.getItem('lz27_lista')==='1';}catch(e){}
+    return ok;};
+  LZ.estado=function(){
+    if(f==='aberto'||f==='fim')return [f,''];
+    if(f==='breve')return ['breve','antes'];
+    if(f==='janela')return ['breve','lista'];
+    var n=Date.now();
+    if(n>tF)return ['fim',''];
+    if(n<tL)return ['breve','antes'];
+    if(!LZ.n)return ['breve','semlink'];
+    if(n>=tG||LZ.naLista())return ['aberto',''];
+    return ['breve','lista'];};
+  var e=LZ.estado();h.className='js';h.setAttribute('data-lz',e[0]);h.setAttribute('data-jan',e[1]);
+  /* a foto do hero depende do modo: carrega cedo so a que vai aparecer */
+  var n=e[0]==='aberto'?'palco':'plenaria',l=document.createElement('link');l.rel='preload';l.as='image';l.type='image/webp';
+  l.setAttribute('imagesrcset','/assets/lz27/'+n+'-900.webp 900w, /assets/lz27/'+n+'.webp '+(n==='palco'?1650:1600)+'w');
+  l.setAttribute('imagesizes','(max-width:860px) 100vw, 74vw');l.setAttribute('fetchpriority','high');document.head.appendChild(l);
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nutricaobrasil.com.br/#org","name":"Nutrição Brasil","url":"https://www.nutricaobrasil.com.br/","logo":"https://res.cloudinary.com/dlzrfhwin/image/upload/v1775583229/nb_logotipo_hor_01_oet53j.png","description":"O maior evento de nutrição do Brasil, realizado desde 2014. Um evento Science Play.","foundingDate":"2014","parentOrganization":{"@type":"Organization","name":"Science Play"},"sameAs":["https://www.instagram.com/nutricaobrasiloficial"],"contactPoint":{"@type":"ContactPoint","telephone":"+55-61-99831-8817","contactType":"customer service","availableLanguage":"Portuguese"}},{"@type":"WebSite","@id":"https://www.nutricaobrasil.com.br/#site","url":"https://www.nutricaobrasil.com.br/","name":"Nutrição Brasil","inLanguage":"pt-BR","publisher":{"@id":"https://www.nutricaobrasil.com.br/#org"}},{"@type":"WebPage","@id":"https://www.nutricaobrasil.com.br/#page","url":"https://www.nutricaobrasil.com.br/","name":"Nutrição Brasil 2027 · Lote Zero: 8 edições pelo valor de 2026","isPartOf":{"@id":"https://www.nutricaobrasil.com.br/#site"},"about":{"@id":"https://www.nutricaobrasil.com.br/#org"},"inLanguage":"pt-BR","primaryImageOfPage":"https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg","dateModified":"2026-12-04"},{"@type":"ItemList","name":"Calendário Nutrição Brasil 2027","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bc"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-rj"}},{"@type":"ListItem","position":3,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bh"}},{"@type":"ListItem","position":4,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-cwb"}},{"@type":"ListItem","position":5,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bsb"}},{"@type":"ListItem","position":6,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bel"}},{"@type":"ListItem","position":7,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-poa"}},{"@type":"ListItem","position":8,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-gyn"}}]},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bc","name":"Nutrição Brasil 2027 · Imersão Balneário Camboriú","description":"Imersão de um dia do Nutrição Brasil em Balneário Camboriú, SC, no sábado, 10 de abril de 2027. Tema: O corpo que vive mais.","startDate":"2027-04-10","endDate":"2027-04-10","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Riviera Convention Center","address":{"@type":"PostalAddress","addressLocality":"Balneário Camboriú","addressRegion":"SC","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bc","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-rj","name":"Nutrição Brasil 2027 · Imersão Rio de Janeiro","description":"Imersão de um dia do Nutrição Brasil em Rio de Janeiro, RJ, no sábado, 17 de abril de 2027. Tema: O corpo que vive mais.","startDate":"2027-04-17","endDate":"2027-04-17","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Rio de Janeiro, RJ","address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-rj","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bh","name":"Nutrição Brasil 2027 · Imersão Belo Horizonte","description":"Imersão de um dia do Nutrição Brasil em Belo Horizonte, MG, no sábado, 15 de maio de 2027. Tema: O corpo que vive mais.","startDate":"2027-05-15","endDate":"2027-05-15","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Belo Horizonte, MG","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bh","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-cwb","name":"Nutrição Brasil 2027 · Imersão Curitiba","description":"Imersão de um dia do Nutrição Brasil em Curitiba, PR, no sábado, 19 de junho de 2027. Tema: O corpo que vive mais.","startDate":"2027-06-19","endDate":"2027-06-19","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museu Oscar Niemeyer","address":{"@type":"PostalAddress","addressLocality":"Curitiba","addressRegion":"PR","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-cwb","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bsb","name":"Nutrição Brasil 2027 · Congresso Nacional em Brasília","description":"Congresso Nacional do Nutrição Brasil, de 26 a 28 de agosto de 2027, no Centro de Convenções Ulysses Guimarães, em Brasília, com Plenária Principal, Nutrição Esportiva, NB Universitário, exposição e Hall da Fama. Tema: O corpo que vive mais.","startDate":"2027-08-26","endDate":"2027-08-28","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro de Convenções Ulysses Guimarães","address":{"@type":"PostalAddress","addressLocality":"Brasília","addressRegion":"DF","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bsb","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bel","name":"Nutrição Brasil 2027 · Imersão Belém","description":"Imersão de um dia do Nutrição Brasil em Belém, PA, no sábado, 18 de setembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-09-18","endDate":"2027-09-18","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Belém, PA","address":{"@type":"PostalAddress","addressLocality":"Belém","addressRegion":"PA","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bel","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-poa","name":"Nutrição Brasil 2027 · Imersão Porto Alegre","description":"Imersão de um dia do Nutrição Brasil em Porto Alegre, RS, no sábado, 6 de novembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-11-06","endDate":"2027-11-06","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Hotel Deville Prime","address":{"@type":"PostalAddress","addressLocality":"Porto Alegre","addressRegion":"RS","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-poa","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-gyn","name":"Nutrição Brasil 2027 · Imersão Goiânia","description":"Imersão de um dia do Nutrição Brasil em Goiânia, GO, no sábado, 20 de novembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-11-20","endDate":"2027-11-20","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Castro's Park Hotel","address":{"@type":"PostalAddress","addressLocality":"Goiânia","addressRegion":"GO","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-gyn","inLanguage":"pt-BR"},{"@type":"FAQPage","@id":"https://www.nutricaobrasil.com.br/#faq","mainEntity":[{"@type":"Question","name":"O que é o Lote Zero do Nutrição Brasil 2027?","acceptedAnswer":{"@type":"Answer","text":"É a janela de 10 a 21 de dezembro de 2026 em que qualquer edição de 2027 pode ser garantida pelo valor de 2026. É o menor valor que o Nutrição Brasil 2027 vai ter. Depois dele, o valor só sobe."}},{"@type":"Question","name":"Quando o Lote Zero abre?","acceptedAnswer":{"@type":"Answer","text":"Na quinta-feira, 10 de dezembro de 2026, no horário de Brasília: às 10h para quem está na lista de prioridade e ao meio-dia para todo mundo."}},{"@type":"Question","name":"Até quando vale o valor de 2026?","acceptedAnswer":{"@type":"Answer","text":"Até segunda-feira, 21 de dezembro de 2026, às 23h59. Não existe prorrogação: o Lote Zero não vira, ele fecha e não volta."}},{"@type":"Question","name":"Quais são as cidades, as datas e os locais em 2027?","acceptedAnswer":{"@type":"Answer","text":"São 8 edições. Imersões aos sábados: Balneário Camboriú (10/04, Riviera Convention Center), Rio de Janeiro (17/04), Belo Horizonte (15/05), Curitiba (19/06, Museu Oscar Niemeyer), Belém (18/09), Porto Alegre (06/11, Hotel Deville Prime) e Goiânia (20/11, Castro's Park Hotel). O Congresso Nacional acontece em Brasília, de 26 a 28 de agosto, no Centro de Convenções Ulysses Guimarães, com a NB Run no domingo, 29 de agosto. Os locais de Rio de Janeiro, Belo Horizonte e Belém serão anunciados assim que confirmados."}},{"@type":"Question","name":"Qual é a diferença entre a Imersão e o Congresso Nacional?","acceptedAnswer":{"@type":"Answer","text":"A Imersão é um sábado inteiro, das 9h às 21h, em plenária única, com Bag Experience e certificado de participação. O Congresso Nacional, em Brasília, tem três dias, três módulos (Plenária Principal, Nutrição Esportiva e NB Universitário), exposição e Hall da Fama."}},{"@type":"Question","name":"Como faço a minha inscrição?","acceptedAnswer":{"@type":"Answer","text":"A partir da abertura do Lote Zero, cada edição tem um botão de inscrição nesta página. O pagamento é feito pela Hotmart, e a confirmação chega no seu e-mail."}},{"@type":"Question","name":"Entrar na lista de prioridade tem custo?","acceptedAnswer":{"@type":"Answer","text":"Não. A lista é gratuita e não compromete você a nada. Ela garante que o link do Lote Zero chegue primeiro para você."}},{"@type":"Question","name":"Qual é o tema do Nutrição Brasil 2027?","acceptedAnswer":{"@type":"Answer","text":"O corpo que vive mais: hormonal, intestinal e muscular. Uma abordagem integrada sobre saúde da mulher, longevidade e saúde mental."}}]}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8Y2HLCV0V0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-8Y2HLCV0V0');</script>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','460696430970324');fbq('track','PageView');</script>
@@ -313,27 +512,47 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <script async src="https://d335luupugsy2.cloudfront.net/js/loader-scripts/02414940-c939-4c7b-8397-f531c8640a72-loader.js"></script>
 </head>
 <body>
-<div class="hero-ph"><img src="/assets/plenaria-bemvindo.jpg" alt="Plenária do Nutrição Brasil em Brasília com a plateia completa diante do palco" width="1600" height="1068" fetchpriority="high" decoding="async"></div>
-<canvas id="linhas" aria-hidden="true"></canvas>
+<div class="bg" id="bg" aria-hidden="true"><video id="bgv" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture tabindex="-1"></video><canvas id="linhas"></canvas></div>
 
-<div class="fx" role="status"><a href="#lista" data-ev="faixa">
-<span class="so-breve">Lote Zero 2027 · abre em</span><span class="so-aberto">Lote Zero 2027 aberto · fecha em</span>
-<b id="cd" class="so-breve" aria-live="off">00d 00h 00m 00s</b><b id="cd2" class="so-aberto">00d 00h 00m 00s</b>
-<span class="o so-breve">· quinta, 10/12, às 10h</span><span class="o so-aberto">· segunda, 21/12, às 23h59</span>
-<span class="so-fim">O Lote Zero 2027 fechou em 21/12, às 23h59. Entre na lista do próximo lote.</span>
-</a></div>
+<header class="nav" id="nav">
+<div class="wrap nav-in">
+<a class="nav-logo" href="#topo" aria-label="Nutrição Brasil, início"><img src="https://res.cloudinary.com/dlzrfhwin/image/upload/f_auto,q_auto,h_220/v1775583223/nb_Logotipo_05_c3tejv.png" alt="Nutrição Brasil" width="89" height="44"></a>
+<nav class="nav-l" aria-label="Seções">
+<a href="#edicoes">Edições</a>
+<a href="#edicao-bsb">Brasília</a>
+<a href="#lote-zero">Lote Zero</a>
+<a href="#tema">Tema</a>
+<a href="#perguntas">Dúvidas</a>
+</nav>
+<div class="nav-r">
+<span class="nav-cd" aria-live="off"><span data-tx="cdn">Abre em</span><b data-cd>00d 00h 00m 00s</b></span>
+<a class="nav-b so-breve" href="#lista" data-ev="nav_lista">Entrar na lista</a>
+<a class="nav-b so-aberto" href="#edicoes" data-ev="nav_comprar">Garantir valor de 2026</a>
+<a class="nav-b so-fim" href="#lista" data-ev="nav_proximo">Próximo lote</a>
+</div>
+</div>
+<i class="nav-p" aria-hidden="true"></i>
+</header>
 
 <main>
 <section class="hero" id="topo">
+<div class="hero-ph"><div class="hero-ph2"><picture class="pa so-aberto"><source type="image/webp" srcset="/assets/lz27/palco-900.webp 900w, /assets/lz27/palco.webp 1650w" sizes="(max-width:860px) 100vw, 74vw"><img src="/assets/lz27/palco.jpg" srcset="/assets/lz27/palco-900.jpg 900w, /assets/lz27/palco.jpg 1650w" sizes="(max-width:860px) 100vw, 74vw" alt="Plateia diante do palco e do telão de boas-vindas do Nutrição Brasil 2026, em Brasília" width="1650" height="1101" loading="lazy" decoding="async" fetchpriority="high"></picture><picture class="pl so-naoaberto"><source type="image/webp" srcset="/assets/lz27/plenaria-900.webp 900w, /assets/lz27/plenaria.webp 1600w" sizes="(max-width:860px) 100vw, 74vw"><img src="/assets/lz27/plenaria.jpg" srcset="/assets/lz27/plenaria-900.jpg 900w, /assets/lz27/plenaria.jpg 1600w" sizes="(max-width:860px) 100vw, 74vw" alt="Vista geral da plenária lotada do Nutrição Brasil 2026, em Brasília, com o palco iluminado ao fundo" width="1600" height="1068" loading="lazy" decoding="async" fetchpriority="high"></picture></div></div>
 <div class="wrap hero-g">
-<div>
-<img class="logo h" style="--i:0" src="https://res.cloudinary.com/dlzrfhwin/image/upload/f_auto,q_auto,h_220/v1775583223/nb_Logotipo_05_c3tejv.png" alt="Nutrição Brasil" width="150" height="74">
-<h1 class="h" style="--i:1"><span class="k">Lote Zero · Nutrição Brasil 2027</span>2027 vai custar mais. <span class="l2">Você ainda pode pagar <u>2026.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 13C46 3 92 17 140 9s104-6 157 3"/></svg></u></span></h1>
-<p class="lead h so-breve" style="--i:2">De 10 a 21 de dezembro, qualquer edição de 2027 pelo valor de 2026. <strong>Quem está na lista de prioridade recebe o link três horas antes.</strong></p>
-<p class="lead h so-aberto" style="--i:2">Até segunda, 21/12, às 23h59, qualquer edição de 2027 pelo valor de 2026. <strong>O Lote Zero não vira. Ele fecha e não volta.</strong></p>
-<p class="lead h so-fim" style="--i:2">O Lote Zero fechou em 21/12, como avisamos. <strong>Entre na lista e seja avisada primeiro quando o próximo lote abrir.</strong></p>
-<a class="btn hero-buy h so-aberto" style="--i:3" href="#edicoes" data-ev="hero_comprar">Garantir meu valor de 2026</a>
-<ul class="dts h" style="--i:3" aria-label="Datas das 8 edições de 2027">
+<div class="hero-t">
+<p class="k h" style="--i:0">Lote Zero · Nutrição Brasil 2027</p>
+<h1 class="h" style="--i:1"><span class="vh">Nutrição Brasil 2027 · Lote Zero: </span><span class="so-breve">2027 vai custar mais. <span class="l2">Você ainda pode pagar <u>2026.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 13C46 3 92 17 140 9s104-6 157 3"/></svg></u></span></span><span class="so-aberto">Abriu. 2027 pelo valor de <span class="au">2026.</span></span><span class="so-fim">O Lote Zero fechou.</span></h1>
+<p class="claim h" style="--i:2">O maior evento de nutrição do Brasil.</p>
+<p class="lead h so-breve" style="--i:3">Em 2027, o Nutrição Brasil passa por 8 cidades. De 10 a 21 de dezembro, qualquer edição sai pelo valor de 2026. <strong>Quinta, 10/12: às 10h para a lista de prioridade, ao meio-dia para todo mundo.</strong></p>
+<p class="lead h so-aberto" style="--i:3">Em 2027, o Nutrição Brasil passa por 8 cidades, e qualquer edição sai pelo valor de 2026 até segunda, 21/12, às 23h59. <strong>O Lote Zero não vira. Ele fecha e não volta.</strong></p>
+<p class="lead h so-fim" style="--i:3">O Lote Zero fechou em 21/12, como avisamos. <strong>Entre na lista e seja avisada primeiro quando o próximo lote abrir.</strong></p>
+<div class="hero-cta h" style="--i:4">
+<a class="btn a so-breve" href="#lista" data-ev="hero_lista">Entrar na lista de prioridade <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+<a class="btn a so-aberto" href="#edicoes" data-ev="hero_comprar">Garantir meu valor de 2026 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+<a class="btn a so-fim" href="#lista" data-ev="hero_proximo">Quero ser avisada do próximo lote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+<a class="btn-g so-naoaberto" href="#edicoes" data-ev="hero_edicoes">Ver as 8 edições</a>
+<a class="btn-g so-aberto" href="#lote-zero" data-ev="hero_como">Como funciona</a>
+</div>
+<ul class="dts h so-naoaberto" style="--i:5" aria-label="Datas das 8 edições de 2027">
 <li><a href="#edicao-bc"><b>10/04</b>Balneário Camboriú</a></li>
 <li><a href="#edicao-rj"><b>17/04</b>Rio de Janeiro</a></li>
 <li><a href="#edicao-bh"><b>15/05</b>Belo Horizonte</a></li>
@@ -344,9 +563,11 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <li><a href="#edicao-gyn"><b>20/11</b>Goiânia</a></li>
 </ul>
 </div>
-<div class="cardf h so-naoaberto" style="--i:2" id="lista">
-<h2><span class="so-breve">Entre na lista de prioridade</span><span class="so-fim">Seja avisada do próximo lote</span></h2>
-<p class="sb"><span class="so-breve">O link do Lote Zero chega para você às 10h do dia 10/12, antes da abertura geral.</span><span class="so-fim">O valor de 2026 acabou. O próximo lote abre em 2027, e a lista sabe primeiro.</span></p>
+<div class="hero-side h" style="--i:3">
+<div id="slot-hero">
+<div class="cardf" id="lista">
+<h2 data-tx="fh">Entre na lista de prioridade</h2>
+<p class="sb" data-tx="fs">O link chega para você às 10h do dia 10/12. Para todo mundo, o Lote Zero abre ao meio-dia.</p>
 <form class="fm" id="lz27-lista-prioridade" name="lz27-lista-prioridade" novalidate data-lz-form data-fid="f-lista">
 <label><span class="l">Nome completo</span><input name="nome" type="text" autocomplete="name" placeholder="Seu nome completo" required></label>
 <label><span class="l">E-mail</span><input name="email" type="email" autocomplete="email" inputmode="email" placeholder="voce@email.com" required></label>
@@ -358,30 +579,70 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <label><span class="l">Qual edição te interessa?</span><select name="cf_lz27_edicao" required><option value="" disabled selected>Qual edição te interessa?</option><option value="Balneário Camboriú" data-id="bc">Balneário Camboriú · 10/04</option><option value="Rio de Janeiro" data-id="rj">Rio de Janeiro · 17/04</option><option value="Belo Horizonte" data-id="bh">Belo Horizonte · 15/05</option><option value="Curitiba" data-id="cwb">Curitiba · 19/06</option><option value="Brasília" data-id="bsb">Brasília · Congresso Nacional · 26 a 28/08</option><option value="Belém" data-id="bel">Belém · 18/09</option><option value="Porto Alegre" data-id="poa">Porto Alegre · 06/11</option><option value="Goiânia" data-id="gyn">Goiânia · 20/11</option><option value="Ainda não sei" data-id="indefinida">Ainda não sei</option></select></label>
 <input class="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label class="ck"><input type="checkbox" data-lgpd required><span>Aceito receber comunicações do Nutrição Brasil e da Science Play por e-mail e WhatsApp. Posso cancelar quando quiser. <a href="https://www.nutricaobrasil.com.br/privacidade">Privacidade</a></span></label>
-<button class="btn" type="submit"><span data-lz-btn>Quero entrar na lista de prioridade</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></button>
+<button class="btn" type="submit"><span data-lz-btn data-tx="fb">Quero entrar na lista de prioridade</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></button>
 <p class="msg" role="alert" aria-live="polite"></p>
-<p class="mc">Sem custo. O link chega por e-mail e WhatsApp no dia 10/12, às 10h.</p>
+
 </form>
+<p class="mc" data-tx="fm">Sem custo. O link chega por e-mail e WhatsApp no dia 10/12, às 10h.</p>
 </div>
 </div>
-<span class="rol" aria-hidden="true"></span>
-</section>
-
-<section class="sec" id="como-funciona">
+</div>
+</div>
+<p class="hero-cap so-aberto h" style="--i:6">Brasília 2026 · Plenária Principal</p>
+<div class="wrap so-aberto">
+<div class="bk h" style="--i:5">
+<div class="bk-a">
+<p class="tk-k"><i></i>Lote Zero aberto · fecha em</p>
+<div class="cdc" data-cdc aria-hidden="true"><div><b data-u="d">00</b><span>dias</span></div><div><b data-u="h">00</b><span>horas</span></div><div><b data-u="m">00</b><span>min</span></div><div><b data-u="s">00</b><span>seg</span></div></div>
+</div>
+<ul class="bk-v" aria-label="Valores do Lote Zero">
+<li><span>Imersões<small>7 cidades</small></span><b data-preco="imersao"></b></li>
+<li><span>Plenária Principal<small>Brasília</small></span><b data-preco="plenaria"></b></li>
+<li><span>Nutrição Esportiva<small>Brasília</small></span><b data-preco="esportiva"></b></li>
+<li><span>NB Universitário<small>Brasília</small></span><b data-preco="universitario"></b></li>
+</ul>
+<a class="btn" href="#edicoes" data-ev="bk_comprar">Escolher minha edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+</div>
+</div>
 <div class="wrap">
-<span class="k rv">Como funciona</span>
-<h2 class="rv">O Lote Zero congela<br>o valor de 2026.</h2>
-<p class="lead rv">Não é promoção. É o menor valor que o Nutrição Brasil 2027 vai ter. Depois dele, o valor só sobe.</p>
-<ol class="cf" data-rv>
-<li class="rv" style="--i:0"><span class="n">1</span><h3>Entre na lista</h3><p>Leva menos de um minuto e não tem custo.</p></li>
-<li class="rv" style="--i:1"><span class="n">2</span><h3>Receba o link</h3><p>Às 10h do dia 10/12, por e-mail e WhatsApp, três horas antes da abertura geral.</p></li>
-<li class="rv" style="--i:2"><span class="n">3</span><h3>Escolha a edição</h3><p>Qualquer uma das 8 edições de 2027, pagando o valor de 2026.</p></li>
-<li class="rv" style="--i:3"><span class="n">4</span><h3>O lote fecha</h3><p><span class="pz">Segunda, 21/12, às 23h59.</span> O Lote Zero não vira. Ele fecha e não volta.</p></li>
-</ol>
+<ul class="hs h" style="--i:6">
+<li><b>8 cidades</b><span>no calendário de 2027</span></li>
+<li><b>3 dias</b><span>de Congresso Nacional em Brasília</span></li>
+<li><b>5.805 visitantes</b><span>em Brasília, em 2026</span></li>
+<li><b>Desde 2014</b><span>Um evento Science Play</span></li>
+</ul>
 </div>
 </section>
 
-<section class="sec" id="edicoes" style="padding-top:0">
+<div class="mq" aria-hidden="true"><div class="mq-t"><span class="mq-i"><b>10/04</b>Balneário Camboriú</span><i class="mq-s"></i><span class="mq-i"><b>17/04</b>Rio de Janeiro</span><i class="mq-s"></i><span class="mq-i"><b>15/05</b>Belo Horizonte</span><i class="mq-s"></i><span class="mq-i"><b>19/06</b>Curitiba</span><i class="mq-s"></i><span class="mq-i"><b>26 a 28/08</b>Brasília</span><i class="mq-s"></i><span class="mq-i"><b>18/09</b>Belém</span><i class="mq-s"></i><span class="mq-i"><b>06/11</b>Porto Alegre</span><i class="mq-s"></i><span class="mq-i"><b>20/11</b>Goiânia</span><i class="mq-s"></i><span class="mq-i"><b>10/04</b>Balneário Camboriú</span><i class="mq-s"></i><span class="mq-i"><b>17/04</b>Rio de Janeiro</span><i class="mq-s"></i><span class="mq-i"><b>15/05</b>Belo Horizonte</span><i class="mq-s"></i><span class="mq-i"><b>19/06</b>Curitiba</span><i class="mq-s"></i><span class="mq-i"><b>26 a 28/08</b>Brasília</span><i class="mq-s"></i><span class="mq-i"><b>18/09</b>Belém</span><i class="mq-s"></i><span class="mq-i"><b>06/11</b>Porto Alegre</span><i class="mq-s"></i><span class="mq-i"><b>20/11</b>Goiânia</span><i class="mq-s"></i></div></div>
+
+<section class="sec" id="lote-zero">
+<div class="wrap lz">
+<div class="lz-t">
+<span class="k rv">Como funciona</span>
+<h2 class="rv">O Lote Zero congela o valor de 2026.</h2>
+<p class="lead rv">Não é promoção. É o menor valor que o Nutrição Brasil 2027 vai ter. Depois dele, o valor só sobe.</p>
+<p class="pz rv"><b>Lote Zero</b><span>10 a 21/12</span></p>
+</div>
+<div>
+<ol class="ps so-breve">
+<li class="rv" style="--i:0"><span class="n">1</span><div><h3>Entre na lista</h3><p>Leva menos de um minuto e não tem custo.</p></div></li>
+<li class="rv" style="--i:1"><span class="n">2</span><div><h3>Receba o link</h3><p>Quinta, 10/12: às 10h para a lista de prioridade, ao meio-dia para todo mundo.</p></div></li>
+<li class="rv" style="--i:2"><span class="n">3</span><div><h3>Escolha a edição</h3><p>Qualquer uma das 8 edições de 2027, pagando o valor de 2026.</p></div></li>
+<li class="rv" style="--i:3"><span class="n">4</span><div><h3>O lote fecha</h3><p><span class="pzt">Segunda, 21/12, às 23h59.</span> O Lote Zero não vira. Ele fecha e não volta.</p></div></li>
+</ol>
+<ol class="ps so-aberto">
+<li class="rv" style="--i:0"><span class="n">1</span><div><h3>Escolha a edição</h3><p>Sete imersões aos sábados ou o Congresso Nacional em Brasília. São 8 datas em 2027.</p></div></li>
+<li class="rv" style="--i:1"><span class="n">2</span><div><h3>Garanta o valor de 2026</h3><p>A inscrição é feita pela Hotmart, no botão da edição que você escolher.</p></div></li>
+<li class="rv" style="--i:2"><span class="n">3</span><div><h3>Receba a confirmação</h3><p>Ela chega no seu e-mail, e o seu lugar em 2027 fica garantido.</p></div></li>
+<li class="rv" style="--i:3"><span class="n">4</span><div><h3>O lote fecha</h3><p><span class="pzt">Segunda, 21/12, às 23h59.</span> O Lote Zero não vira. Ele fecha e não volta.</p></div></li>
+</ol>
+<p class="lz-fim so-fim rv">O Lote Zero ficou aberto de 10 a 21 de dezembro de 2026 e fechou no prazo. O próximo lote abre em 2027, com o novo valor. Quem está na lista é avisada primeiro.</p>
+</div>
+</div>
+</section>
+
+<section class="sec t0" id="edicoes">
 <div class="wrap">
 <span class="k rv">Calendário 2027</span>
 <h2 class="rv">8 edições.<br>Escolha a sua data.</h2>
@@ -395,10 +656,13 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <time class="ed-d" datetime="2027-04-10"><b>10</b><span>abr<br>2027</span></time>
 <h3>Balneário Camboriú <em>SC</em></h3>
 <p class="ed-w">Sábado · imersão de um dia</p>
+<p class="ed-loc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Riviera Convention Center</span></p>
 <p class="ed-h">A primeira imersão do ano abre 2027.</p>
-<p class="ed-p so-aberto"><span>Lote Zero</span><b data-preco="imersao"></b></p>
+<div class="ed-f">
+<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="bc">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
-<a class="ed-a ed-buy so-aberto" data-ck="bc" href="#">Garantir meu valor de 2026 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+<a class="ed-buy so-aberto" data-ck="bc" data-pick="bc" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+</div>
 </div></article>
 <article class="ed rv" data-ed="rj" id="edicao-rj">
 <div class="ed-g" data-seed="29" data-cor="#ffb07b"></div>
@@ -407,10 +671,13 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <time class="ed-d" datetime="2027-04-17"><b>17</b><span>abr<br>2027</span></time>
 <h3>Rio de Janeiro <em>RJ</em></h3>
 <p class="ed-w">Sábado · imersão de um dia</p>
+<p class="ed-loc nd"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Local a definir</span></p>
 <p class="ed-h">A primeira turma carioca.</p>
-<p class="ed-p so-aberto"><span>Lote Zero</span><b data-preco="imersao"></b></p>
+<div class="ed-f">
+<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="rj">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
-<a class="ed-a ed-buy so-aberto" data-ck="rj" href="#">Garantir meu valor de 2026 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+<a class="ed-buy so-aberto" data-ck="rj" data-pick="rj" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+</div>
 </div></article>
 <article class="ed rv" data-ed="bh" id="edicao-bh">
 <div class="ed-g" data-seed="47" data-cor="#ff4fa3"></div>
@@ -419,10 +686,13 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <time class="ed-d" datetime="2027-05-15"><b>15</b><span>mai<br>2027</span></time>
 <h3>Belo Horizonte <em>MG</em></h3>
 <p class="ed-w">Sábado · imersão de um dia</p>
+<p class="ed-loc nd"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Local a definir</span></p>
 <p class="ed-h">A volta a Minas depois da edição de 2026.</p>
-<p class="ed-p so-aberto"><span>Lote Zero</span><b data-preco="imersao"></b></p>
+<div class="ed-f">
+<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="bh">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
-<a class="ed-a ed-buy so-aberto" data-ck="bh" href="#">Garantir meu valor de 2026 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+<a class="ed-buy so-aberto" data-ck="bh" data-pick="bh" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+</div>
 </div></article>
 <article class="ed rv" data-ed="cwb" id="edicao-cwb">
 <div class="ed-g" data-seed="63" data-cor="#4ddfb8"></div>
@@ -431,26 +701,35 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <time class="ed-d" datetime="2027-06-19"><b>19</b><span>jun<br>2027</span></time>
 <h3>Curitiba <em>PR</em></h3>
 <p class="ed-w">Sábado · imersão de um dia</p>
+<p class="ed-loc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Museu Oscar Niemeyer · Museu do Olho</span></p>
 <p class="ed-h">A estreia do Nutrição Brasil no Paraná.</p>
-<p class="ed-p so-aberto"><span>Lote Zero</span><b data-preco="imersao"></b></p>
+<div class="ed-f">
+<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="cwb">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
-<a class="ed-a ed-buy so-aberto" data-ck="cwb" href="#">Garantir meu valor de 2026 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+<a class="ed-buy so-aberto" data-ck="cwb" data-pick="cwb" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+</div>
 </div></article>
 <article class="ed ed-bsb rv" data-ed="bsb" id="edicao-bsb">
-<img class="ed-ph" src="/assets/plenaria-wide.jpg" alt="Plenária lotada do Nutrição Brasil em Brasília, com o palco iluminado ao fundo" width="1650" height="1101" loading="lazy" decoding="async">
+<div class="ed-ph"><picture><source type="image/webp" srcset="/assets/lz27/ulysses.webp"><img src="/assets/lz27/ulysses.jpg" alt="Fachada do Centro de Convenções Ulysses Guimarães, em Brasília, com o pórtico do Nutrição Brasil" width="1500" height="1001" loading="lazy" decoding="async"></picture></div>
 <div class="ed-g" data-seed="5" data-cor="#e0b3a1" data-n="9"></div>
 <div class="ed-in">
+<div class="bsb-a">
 <div class="ed-top"><span class="tag tg-c">Congresso Nacional</span><span class="tag">3 dias</span></div>
 <time class="ed-d" datetime="2027-08-26"><b>26<i>·</i>27<i>·</i>28</b><span>ago<br>2027</span></time>
 <h3>Brasília <em>DF</em></h3>
 <p class="ed-w">Quinta a sábado · congresso, exposição e Hall da Fama</p>
+<p class="ed-loc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Centro de Convenções Ulysses Guimarães</span></p>
+<p class="ed-h">Três dias. O Congresso Nacional.</p>
+</div>
+<div class="bsb-b">
 <ul class="ed-l">
-<li><span>Plenária Principal</span><b class="so-aberto" data-preco="plenaria"></b><a class="so-aberto mini" data-ck="bsb_plenaria" href="#">Garantir</a></li>
-<li><span>Nutrição Esportiva</span><b class="so-aberto" data-preco="esportiva"></b><a class="so-aberto mini" data-ck="bsb_esportiva" href="#">Garantir</a></li>
-<li><span>NB Universitário</span><b class="so-aberto" data-preco="universitario"></b><a class="so-aberto mini" data-ck="bsb_universitario" href="#">Garantir</a></li>
+<li><span><b>Plenária Principal</b><small>O palco central do Congresso Nacional</small></span><em class="so-aberto" data-preco="plenaria"></em><a class="mini so-aberto" data-ck="bsb_plenaria" data-pick="bsb" href="#lista"><span>Garantir</span></a></li>
+<li><span><b>Nutrição Esportiva</b><small>A plenária de nutrição esportiva e performance</small></span><em class="so-aberto" data-preco="esportiva"></em><a class="mini so-aberto" data-ck="bsb_esportiva" data-pick="bsb" href="#lista"><span>Garantir</span></a></li>
+<li><span><b>NB Universitário</b><small>A plenária exclusiva para estudantes</small></span><em class="so-aberto" data-preco="universitario"></em><a class="mini so-aberto" data-ck="bsb_universitario" data-pick="bsb" href="#lista"><span>Garantir</span></a></li>
 </ul>
-<p class="ed-run"><time datetime="2027-08-29">Domingo, 29/08</time> · NB Run, a corrida de rua do Nutrição Brasil</p>
+<p class="ed-run"><time datetime="2027-08-29">Domingo, 29/08</time> · NB Run, a corrida de rua do Nutrição Brasil, com inscrição à parte</p>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="bsb">Quero Brasília 2027 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+</div>
 </div></article>
 <article class="ed rv" data-ed="bel" id="edicao-bel">
 <div class="ed-g" data-seed="83" data-cor="#ffb07b"></div>
@@ -459,10 +738,13 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <time class="ed-d" datetime="2027-09-18"><b>18</b><span>set<br>2027</span></time>
 <h3>Belém <em>PA</em></h3>
 <p class="ed-w">Sábado · imersão de um dia</p>
+<p class="ed-loc nd"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Local a definir</span></p>
 <p class="ed-h">A Amazônia no calendário nacional da nutrição.</p>
-<p class="ed-p so-aberto"><span>Lote Zero</span><b data-preco="imersao"></b></p>
+<div class="ed-f">
+<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="bel">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
-<a class="ed-a ed-buy so-aberto" data-ck="bel" href="#">Garantir meu valor de 2026 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+<a class="ed-buy so-aberto" data-ck="bel" data-pick="bel" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+</div>
 </div></article>
 <article class="ed rv" data-ed="poa" id="edicao-poa">
 <div class="ed-g" data-seed="97" data-cor="#ff4fa3"></div>
@@ -471,10 +753,13 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <time class="ed-d" datetime="2027-11-06"><b>06</b><span>nov<br>2027</span></time>
 <h3>Porto Alegre <em>RS</em></h3>
 <p class="ed-w">Sábado · imersão de um dia</p>
+<p class="ed-loc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Hotel Deville Prime</span></p>
 <p class="ed-h">Uma história que vem desde 2014.</p>
-<p class="ed-p so-aberto"><span>Lote Zero</span><b data-preco="imersao"></b></p>
+<div class="ed-f">
+<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="poa">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
-<a class="ed-a ed-buy so-aberto" data-ck="poa" href="#">Garantir meu valor de 2026 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+<a class="ed-buy so-aberto" data-ck="poa" data-pick="poa" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+</div>
 </div></article>
 <article class="ed rv" data-ed="gyn" id="edicao-gyn">
 <div class="ed-g" data-seed="113" data-cor="#4ddfb8"></div>
@@ -483,17 +768,63 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <time class="ed-d" datetime="2027-11-20"><b>20</b><span>nov<br>2027</span></time>
 <h3>Goiânia <em>GO</em></h3>
 <p class="ed-w">Sábado · imersão de um dia</p>
+<p class="ed-loc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Castro's Park Hotel</span></p>
 <p class="ed-h">A imersão que fecha o ano.</p>
-<p class="ed-p so-aberto"><span>Lote Zero</span><b data-preco="imersao"></b></p>
+<div class="ed-f">
+<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="gyn">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
-<a class="ed-a ed-buy so-aberto" data-ck="gyn" href="#">Garantir meu valor de 2026 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+<a class="ed-buy so-aberto" data-ck="gyn" data-pick="gyn" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+</div>
 </div></article>
 </div>
-<p class="nota rv">Os locais de cada edição serão anunciados assim que confirmados.</p>
+<p class="nota rv">Rio de Janeiro, Belo Horizonte e Belém terão o local anunciado assim que confirmado.</p>
 </div>
 </section>
 
-<section class="sec tema" id="tema">
+<section class="sec t0" id="formatos">
+<div class="wrap">
+<span class="k rv">Dois formatos</span>
+<h2 class="rv">Uma imersão perto de você.<br>Um congresso para o Brasil inteiro.</h2>
+<div class="fmts">
+<article class="fmt rv" style="--i:0">
+<div class="fmt-ph"><picture><source type="image/webp" srcset="/assets/lz27/imersao.webp"><img src="/assets/lz27/imersao.jpg" alt="Profissionais acompanhando uma palestra em uma imersão do Nutrição Brasil" width="1400" height="933" loading="lazy" decoding="async"></picture></div>
+<div class="fmt-in">
+<div class="ed-top"><span class="tag">Imersão Nutrição Brasil</span><span class="tag">7 cidades</span></div>
+<h3>Um sábado inteiro de atualização.</h3>
+<ul>
+<li>Das 9h às 21h, em um único dia</li>
+<li>Plenária única: todas as palestras no mesmo palco</li>
+<li>Bag Experience com as marcas parceiras</li>
+<li>Certificado de participação</li>
+</ul>
+<div class="fmt-f">
+<p>Balneário Camboriú, Rio de Janeiro, Belo Horizonte, Curitiba, Belém, Porto Alegre e Goiânia.<span class="so-aberto"> No Lote Zero: <b data-preco="imersao"></b></span></p>
+<a class="ed-a" href="#edicoes" data-ev="fmt_imersao">Ver as datas <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+</div>
+</div>
+</article>
+<article class="fmt c rv" style="--i:1">
+<div class="fmt-ph"><picture><source type="image/webp" srcset="/assets/lz27/expo.webp"><img src="/assets/lz27/expo.jpg" alt="Público entre os estandes da exposição do Nutrição Brasil, em Brasília" width="1400" height="934" loading="lazy" decoding="async"></picture></div>
+<div class="fmt-in">
+<div class="ed-top"><span class="tag tg-c">Congresso Nacional</span><span class="tag">Brasília</span></div>
+<h3>Três dias. O Congresso Nacional.</h3>
+<ul>
+<li>De quinta a sábado, 26 a 28 de agosto</li>
+<li>Três módulos: Plenária Principal, Nutrição Esportiva e NB Universitário</li>
+<li>Exposição com as marcas do setor e Hall da Fama</li>
+<li>NB Run no domingo, 29/08, com inscrição à parte</li>
+</ul>
+<div class="fmt-f">
+<p>Centro de Convenções Ulysses Guimarães.<span class="so-aberto"> No Lote Zero, a partir de <b data-preco="universitario"></b></span></p>
+<a class="ed-a" href="#edicao-bsb" data-ev="fmt_congresso">Ver Brasília <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="sec jan tema" id="tema">
 <div class="wrap">
 <span class="k rv">Tema central 2027</span>
 <h2 class="rv">O corpo que<br>vive mais</h2>
@@ -520,33 +851,52 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <div class="nm rv" style="--i:4"><b data-n="25">25</b><span>estados e o DF</span></div>
 </div>
 </div>
+<figure class="cine" id="cine"><picture class="so-aberto"><source type="image/webp" srcset="/assets/lz27/plenaria-900.webp 900w, /assets/lz27/plenaria.webp 1600w" sizes="(max-width:860px) 100vw, 1232px"><img src="/assets/lz27/plenaria.jpg" srcset="/assets/lz27/plenaria-900.jpg 900w, /assets/lz27/plenaria.jpg 1600w" sizes="(max-width:860px) 100vw, 1232px" alt="Vista geral da plenária lotada do Nutrição Brasil 2026, em Brasília, com o palco iluminado ao fundo" width="1600" height="1068" loading="lazy" decoding="async"></picture><picture class="so-naoaberto"><source type="image/webp" srcset="/assets/lz27/palco-900.webp 900w, /assets/lz27/palco.webp 1650w" sizes="(max-width:860px) 100vw, 1232px"><img src="/assets/lz27/palco.jpg" srcset="/assets/lz27/palco-900.jpg 900w, /assets/lz27/palco.jpg 1650w" sizes="(max-width:860px) 100vw, 1232px" alt="Plateia diante do palco e do telão de boas-vindas do Nutrição Brasil 2026, em Brasília" width="1650" height="1101" loading="lazy" decoding="async"></picture><figcaption><b>Brasília 2026 · Plenária Principal</b><span>Centro de Convenções Ulysses Guimarães</span></figcaption></figure>
 <div class="fita rv" aria-label="Fotos oficiais do Nutrição Brasil 2026"><div class="fita-t">
-<figure><img src="/assets/plateia.jpg" alt="Profissionais acompanhando uma palestra em imersão do Nutrição Brasil 2026" width="1600" height="1066" loading="lazy" decoding="async"><figcaption>Imersões 2026</figcaption></figure><figure><img src="/assets/expo-stands.jpg" alt="Público circulando entre os estandes da exposição do Nutrição Brasil 2026 em Brasília" width="1650" height="1101" loading="lazy" decoding="async"><figcaption>Exposição · Brasília</figcaption></figure><figure><img src="/assets/plenaria.jpg" alt="Vista da plenária principal lotada no Nutrição Brasil 2026" width="1440" height="961" loading="lazy" decoding="async"><figcaption>Plenária Principal</figcaption></figure><figure><img src="/assets/expo-corredor.jpg" alt="Participantes em um estande de marca parceira na exposição do Nutrição Brasil 2026" width="1650" height="1101" loading="lazy" decoding="async"><figcaption>58 marcas</figcaption></figure><figure aria-hidden="true"><img src="/assets/plateia.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async"><figcaption>Imersões 2026</figcaption></figure><figure aria-hidden="true"><img src="/assets/expo-stands.jpg" alt="" width="1650" height="1101" loading="lazy" decoding="async"><figcaption>Exposição · Brasília</figcaption></figure><figure aria-hidden="true"><img src="/assets/plenaria.jpg" alt="" width="1440" height="961" loading="lazy" decoding="async"><figcaption>Plenária Principal</figcaption></figure><figure aria-hidden="true"><img src="/assets/expo-corredor.jpg" alt="" width="1650" height="1101" loading="lazy" decoding="async"><figcaption>58 marcas</figcaption></figure>
+<figure><picture><source type="image/webp" srcset="/assets/lz27/fita-bag.webp"><img src="/assets/lz27/fita-bag.jpg" alt="Mesas de uma imersão do Nutrição Brasil com a Bag Experience de cada participante" width="960" height="640" loading="lazy" decoding="async"></picture><figcaption>Bag Experience · Imersões</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/lz27/fita-publico.webp"><img src="/assets/lz27/fita-publico.jpg" alt="Público circulando pela exposição do Nutrição Brasil 2026, em Brasília" width="960" height="640" loading="lazy" decoding="async"></picture><figcaption>Exposição · Brasília</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/lz27/fita-nbrun.webp"><img src="/assets/lz27/fita-nbrun.jpg" alt="Corredores comemorando na largada da NB Run, em Brasília" width="960" height="640" loading="lazy" decoding="async"></picture><figcaption>NB Run · Brasília</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/lz27/fita-lounge.webp"><img src="/assets/lz27/fita-lounge.jpg" alt="Bate-papo com o público em um lounge da exposição do Nutrição Brasil 2026" width="960" height="640" loading="lazy" decoding="async"></picture><figcaption>Conteúdo ao vivo · Brasília</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/lz27/fita-marcas.webp"><img src="/assets/lz27/fita-marcas.jpg" alt="Participantes em um estande de marca parceira na exposição do Nutrição Brasil 2026" width="960" height="640" loading="lazy" decoding="async"></picture><figcaption>58 marcas em 2026</figcaption></figure><figure aria-hidden="true"><picture><source type="image/webp" srcset="/assets/lz27/fita-bag.webp"><img src="/assets/lz27/fita-bag.jpg" alt="" width="960" height="640" loading="lazy" decoding="async"></picture><figcaption>Bag Experience · Imersões</figcaption></figure><figure aria-hidden="true"><picture><source type="image/webp" srcset="/assets/lz27/fita-publico.webp"><img src="/assets/lz27/fita-publico.jpg" alt="" width="960" height="640" loading="lazy" decoding="async"></picture><figcaption>Exposição · Brasília</figcaption></figure><figure aria-hidden="true"><picture><source type="image/webp" srcset="/assets/lz27/fita-nbrun.webp"><img src="/assets/lz27/fita-nbrun.jpg" alt="" width="960" height="640" loading="lazy" decoding="async"></picture><figcaption>NB Run · Brasília</figcaption></figure><figure aria-hidden="true"><picture><source type="image/webp" srcset="/assets/lz27/fita-lounge.webp"><img src="/assets/lz27/fita-lounge.jpg" alt="" width="960" height="640" loading="lazy" decoding="async"></picture><figcaption>Conteúdo ao vivo · Brasília</figcaption></figure><figure aria-hidden="true"><picture><source type="image/webp" srcset="/assets/lz27/fita-marcas.webp"><img src="/assets/lz27/fita-marcas.jpg" alt="" width="960" height="640" loading="lazy" decoding="async"></picture><figcaption>58 marcas em 2026</figcaption></figure>
 </div></div>
 </section>
 
-<section class="sec" id="perguntas" style="padding-top:0">
-<div class="wrap">
+<section class="sec t0" id="perguntas">
+<div class="wrap fqg">
+<div class="fqg-t">
 <span class="k rv">Perguntas frequentes</span>
-<h2 class="rv">O que você precisa saber<br>antes do dia 10.</h2>
+<h2 class="rv">O que você precisa saber.</h2>
+<p class="lead rv">Ficou com outra dúvida? Fale com a equipe no <a href="https://wa.me/5561998318817?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Lote%20Zero%20do%20Nutri%C3%A7%C3%A3o%20Brasil%202027." rel="noopener" data-ev="faq_whats">WhatsApp 61 99831-8817</a>.</p>
+</div>
 <div class="fqs">
 <details class="fq rv"><summary><h3>O que é o Lote Zero do Nutrição Brasil 2027?</h3><i aria-hidden="true"></i></summary><p>É a janela de 10 a 21 de dezembro de 2026 em que qualquer edição de 2027 pode ser garantida pelo valor de 2026. É o menor valor que o Nutrição Brasil 2027 vai ter. Depois dele, o valor só sobe.</p></details>
-<details class="fq rv"><summary><h3>Quando o Lote Zero abre?</h3><i aria-hidden="true"></i></summary><p>Na quinta-feira, 10 de dezembro de 2026, às 10h, horário de Brasília. Quem está na lista de prioridade recebe o link por e-mail e WhatsApp três horas antes da abertura geral.</p></details>
+<details class="fq rv"><summary><h3>Quando o Lote Zero abre?</h3><i aria-hidden="true"></i></summary><p>Na quinta-feira, 10 de dezembro de 2026, no horário de Brasília: às 10h para quem está na lista de prioridade e ao meio-dia para todo mundo.</p></details>
 <details class="fq rv"><summary><h3>Até quando vale o valor de 2026?</h3><i aria-hidden="true"></i></summary><p>Até segunda-feira, 21 de dezembro de 2026, às 23h59. Não existe prorrogação: o Lote Zero não vira, ele fecha e não volta.</p></details>
-<details class="fq rv"><summary><h3>Quais são as cidades e datas do Nutrição Brasil em 2027?</h3><i aria-hidden="true"></i></summary><p>São 8 edições. Imersões aos sábados: Balneário Camboriú (10/04), Rio de Janeiro (17/04), Belo Horizonte (15/05), Curitiba (19/06), Belém (18/09), Porto Alegre (06/11) e Goiânia (20/11). O Congresso Nacional acontece em Brasília, de 26 a 28 de agosto, e a NB Run no domingo, 29 de agosto.</p></details>
+<details class="fq rv"><summary><h3>Quais são as cidades, as datas e os locais em 2027?</h3><i aria-hidden="true"></i></summary><p>São 8 edições. Imersões aos sábados: Balneário Camboriú (10/04, Riviera Convention Center), Rio de Janeiro (17/04), Belo Horizonte (15/05), Curitiba (19/06, Museu Oscar Niemeyer), Belém (18/09), Porto Alegre (06/11, Hotel Deville Prime) e Goiânia (20/11, Castro's Park Hotel). O Congresso Nacional acontece em Brasília, de 26 a 28 de agosto, no Centro de Convenções Ulysses Guimarães, com a NB Run no domingo, 29 de agosto. Os locais de Rio de Janeiro, Belo Horizonte e Belém serão anunciados assim que confirmados.</p></details>
+<details class="fq rv"><summary><h3>Qual é a diferença entre a Imersão e o Congresso Nacional?</h3><i aria-hidden="true"></i></summary><p>A Imersão é um sábado inteiro, das 9h às 21h, em plenária única, com Bag Experience e certificado de participação. O Congresso Nacional, em Brasília, tem três dias, três módulos (Plenária Principal, Nutrição Esportiva e NB Universitário), exposição e Hall da Fama.</p></details>
+<details class="fq rv"><summary><h3>Como faço a minha inscrição?</h3><i aria-hidden="true"></i></summary><p>A partir da abertura do Lote Zero, cada edição tem um botão de inscrição nesta página. O pagamento é feito pela Hotmart, e a confirmação chega no seu e-mail.</p></details>
 <details class="fq rv"><summary><h3>Entrar na lista de prioridade tem custo?</h3><i aria-hidden="true"></i></summary><p>Não. A lista é gratuita e não compromete você a nada. Ela garante que o link do Lote Zero chegue primeiro para você.</p></details>
 <details class="fq rv"><summary><h3>Qual é o tema do Nutrição Brasil 2027?</h3><i aria-hidden="true"></i></summary><p>O corpo que vive mais: hormonal, intestinal e muscular. Uma abordagem integrada sobre saúde da mulher, longevidade e saúde mental.</p></details>
 </div>
 </div>
 </section>
 
-<section class="fim" id="fechamento">
+<section class="sec t0 so-aberto" id="avisos">
+<div class="wrap lst">
+<div>
+<span class="k rv">Lista do Lote Zero</span>
+<h2 class="rv">Prefere decidir com calma?</h2>
+<p class="lead rv">Entre na lista e acompanhe o Lote Zero por e-mail e WhatsApp, até o fechamento, na segunda, 21/12, às 23h59.</p>
+</div>
+<div id="slot-lista"></div>
+</div>
+</section>
+
+<section class="sec jan fim" id="fechamento">
 <div class="wrap">
 <span class="k rv">Lote Zero · 10 a 21 de dezembro</span>
 <h2 class="rv">Quem decide em dezembro paga 2026.</h2>
-<p class="lead rv so-breve">Entre na lista de prioridade e receba o link às 10h do dia 10/12, três horas antes da abertura geral.</p>
+<p class="lead rv so-breve">Quinta, 10/12: às 10h para a lista de prioridade, ao meio-dia para todo mundo.</p>
 <p class="lead rv so-aberto">O valor de 2026 vale até segunda, 21/12, às 23h59. Depois, o lote fecha e não volta.</p>
 <p class="lead rv so-fim">O Lote Zero fechou. A lista do próximo lote está aberta.</p>
+<div class="cdc rv so-naofim" data-cdc aria-hidden="true"><div><b data-u="d">00</b><span>dias</span></div><div><b data-u="h">00</b><span>horas</span></div><div><b data-u="m">00</b><span>min</span></div><div><b data-u="s">00</b><span>seg</span></div></div>
+<p class="cdq rv so-naofim"><span data-tx="cdl">Abre em</span> · <span data-tx="cdq">quinta, 10/12, às 10h</span></p>
 <a class="btn rv so-breve" href="#lista" data-ev="fecho">Quero entrar na lista de prioridade</a>
 <a class="btn rv so-aberto" href="#edicoes" data-ev="fecho_comprar">Garantir meu valor de 2026</a>
 <a class="btn rv so-fim" href="#lista" data-ev="fecho_proximo">Quero ser avisada do próximo lote</a>
@@ -557,7 +907,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <footer>
 <div class="wrap">
 <div class="ft">
-<p class="claim">O maior evento de nutrição do Brasil.<span>Um evento Science Play.</span></p>
+<div class="ft-l"><img src="https://res.cloudinary.com/dlzrfhwin/image/upload/f_auto,q_auto,h_220/v1775583223/nb_Logotipo_05_c3tejv.png" alt="Nutrição Brasil" width="118" height="58" loading="lazy"><p class="claim2">O maior evento de nutrição do Brasil.<span>Um evento Science Play.</span></p></div>
 <p class="ct"><a href="https://wa.me/5561998318817" rel="noopener" data-ev="whats">WhatsApp 61 99831-8817</a><a href="https://www.instagram.com/nutricaobrasiloficial" rel="noopener" data-ev="insta">@nutricaobrasiloficial</a></p>
 </div>
 <nav class="mapa" aria-label="Mais sobre o Nutrição Brasil">
@@ -578,25 +928,9 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <a class="btn so-aberto" href="#edicoes" data-ev="barra_comprar">Garantir meu valor de 2026</a>
 <a class="btn so-fim" href="#lista" data-ev="barra_proximo">Quero ser avisada do próximo lote</a>
 </div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-/* =====================================================================
-   CONFIGURACAO DA CAMPANHA  ·  e o unico bloco que precisa de edicao
-   ---------------------------------------------------------------------
-   A pagina muda de modo sozinha, pelo relogio de Brasilia:
-   - antes de "abre"            -> lista de prioridade (formulario)
-   - entre "abre" e "fecha"     -> venda (valor + botao em cada edicao),
-                                   desde que TODOS os links abaixo estejam preenchidos.
-                                   Se faltar algum, o formulario continua no ar.
-   - depois de "fecha"          -> "O Lote Zero fechou" + lista do proximo lote
-   Para conferir cada modo antes da hora: ?modo=aberto ou ?modo=fim na URL.
-   ===================================================================== */
-var LZ={
-  abre:"2026-12-10T10:00:00-03:00",
-  fecha:"2026-12-21T23:59:59-03:00",
-  checkout:{bc:"",rj:"",bh:"",cwb:"",bel:"",poa:"",gyn:"",bsb_plenaria:"",bsb_esportiva:"",bsb_universitario:""},
-  preco:{imersao:"R$ 497",plenaria:"R$ 397",esportiva:"R$ 277",universitario:"R$ 97"}
-};
 var LZ_API="/api/lista";
 var LZ_RD_KEY="0d0a7a2c54867e2123724757fbd2280d"; /* token publico do RD (o mesmo do script do RD no site) */
 
@@ -706,71 +1040,172 @@ function glifo(el,seed,cor,n){
 
 (function(){
   var html=document.documentElement,q=new URLSearchParams(location.search);
-  var tA=new Date(LZ.abre).getTime(),tF=new Date(LZ.fecha).getTime();
-  var links=Object.keys(LZ.checkout).every(function(k){return !!LZ.checkout[k];});
-  function modo(){var f=q.get('modo');if(f==='aberto'||f==='fim'||f==='breve')return f;
-    var n=Date.now();if(n>tF)return 'fim';if(n>=tA&&links)return 'aberto';return 'breve';}
+  var $=function(s,c){return (c||document).querySelector(s);},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s));};
+  var tL=+new Date(LZ.abre_lista),tG=+new Date(LZ.abre),tF=+new Date(LZ.fecha);
+  var still=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
   function p2(n){return (n<10?'0':'')+n;}
-  var cd=document.getElementById('cd'),cd2=document.getElementById('cd2'),atual='';
-  function tic(){
-    var m=modo(),n=Date.now();
-    if(m!==atual){atual=m;html.setAttribute('data-lz',m);
-      var fx=document.querySelector('[data-lz-form]');if(fx){fx.id=fx.name=(m==='fim'?'lz27-proximo-lote':'lz27-lista-prioridade');}
-      if(m==='breve'&&n>=tA){/* aberto sem links: faixa passa a contar o fechamento */
-        document.querySelector('.fx .so-breve').textContent='Lote Zero 2027 aberto · fecha em';
-        document.querySelector('.fx .o.so-breve').textContent='· segunda, 21/12, às 23h59';
-        var sb=document.querySelector('.cardf .sb .so-breve');if(sb)sb.textContent='O Lote Zero abriu. Deixe os seus dados e receba o link agora, por e-mail e WhatsApp.';
-        var h=document.querySelector('.cardf h2 .so-breve');if(h)h.textContent='Receba o link do Lote Zero';
-      }}
-    var alvo=(n<tA&&m==='breve')?tA:tF,s=Math.max(0,Math.floor((alvo-n)/1000));
-    var txt=p2(Math.floor(s/86400))+'d '+p2(Math.floor(s%86400/3600))+'h '+p2(Math.floor(s%3600/60))+'m '+p2(s%60)+'s';
-    cd.textContent=txt;cd2.textContent=txt;
-  }
-  tic();setInterval(tic,1000);
+
+  /* textos que mudam conforme o momento da campanha */
+  var TX={
+    antes:{cdn:'Abre em',cdl:'Abre em',cdq:'quinta, 10/12 · 10h para a lista de prioridade, meio-dia para todo mundo',
+      fh:'Entre na lista de prioridade',fs:'O link chega para você às 10h do dia 10/12. Para todo mundo, o Lote Zero abre ao meio-dia.',
+      fb:'Quero entrar na lista de prioridade',fm:'Sem custo. O link chega por e-mail e WhatsApp no dia 10/12, às 10h.'},
+    lista:{cdn:'Abre para todos em',cdl:'Abre para todo mundo em',cdq:'quinta, 10/12, ao meio-dia',
+      fh:'O Lote Zero já abriu para a lista',fs:'Entre na lista agora e garanta o valor de 2026 antes da abertura para todo mundo, ao meio-dia.',
+      fb:'Entrar na lista e liberar meu acesso',fm:'Sem custo. O acesso é liberado nesta página assim que você entra na lista.'},
+    semlink:{cdn:'Fecha em',cdl:'Fecha em',cdq:'segunda, 21/12, às 23h59',
+      fh:'Receba o link do Lote Zero',fs:'O Lote Zero abriu. Deixe os seus dados e receba o link por e-mail e WhatsApp.',
+      fb:'Quero receber o link',fm:'Sem custo. O link chega por e-mail e WhatsApp.'},
+    aberto:{cdn:'Fecha em',cdl:'Fecha em',cdq:'segunda, 21/12, às 23h59',
+      fh:'Receba os avisos do Lote Zero',fs:'Deixe os seus dados e acompanhe o Lote Zero por e-mail e WhatsApp, até o fechamento.',
+      fb:'Quero receber os avisos',fm:'Sem custo. Você pode sair da lista quando quiser.'},
+    fim:{cdn:'',cdl:'',cdq:'',
+      fh:'Seja avisada do próximo lote',fs:'O valor de 2026 acabou. O próximo lote abre em 2027, e a lista sabe primeiro.',
+      fb:'Quero ser avisada do próximo lote',fm:'Sem custo. O aviso chega por e-mail e WhatsApp.'}
+  };
+
+  var card=$('#lista'),f=$('[data-lz-form]'),slotH=$('#slot-hero'),slotL=$('#slot-lista');
+  var cds=$$('[data-cd]'),cdc=$$('[data-cdc]').map(function(c){return {d:$('[data-u=d]',c),h:$('[data-u=h]',c),m:$('[data-u=m]',c),s:$('[data-u=s]',c)};});
+  var cks=$$('[data-ck]'),toastEl=$('#toast'),toastT=0;
+  function toast(t){toastEl.textContent=t;toastEl.classList.add('on');clearTimeout(toastT);toastT=setTimeout(function(){toastEl.classList.remove('on');},4200);}
 
   /* valores e links da venda */
-  [].forEach.call(document.querySelectorAll('[data-preco]'),function(e){e.textContent=LZ.preco[e.getAttribute('data-preco')]||'';});
-  [].forEach.call(document.querySelectorAll('[data-ck]'),function(a){var k=a.getAttribute('data-ck'),u=LZ.checkout[k];
-    if(u){a.href=u+(u.indexOf('?')<0?'?':'&')+'utm_source='+(q.get('utm_source')||'site')+'&utm_medium='+(q.get('utm_medium')||'lotezero')+'&utm_campaign=lz27&utm_content='+k;a.rel='noopener';}
-    a.addEventListener('click',function(){try{gtag('event','begin_checkout',{item:k});}catch(e){}try{fbq('track','InitiateCheckout',{content_name:'lz27_'+k});}catch(e){}});});
+  $$('[data-preco]').forEach(function(e){e.textContent=LZ.preco[e.getAttribute('data-preco')]||'';});
+  cks.forEach(function(a){
+    var k=a.getAttribute('data-ck'),u=LZ.checkout[k],lab=$('span',a);a.setAttribute('data-rot',lab.textContent);
+    if(u){var P=function(n,d){return n+'='+encodeURIComponent(lzUtm(n)||d);};
+      a.href=u+(u.indexOf('?')<0?'?':'&')+[P('utm_source','site'),P('utm_medium','lotezero'),P('utm_campaign','lz27'),P('utm_content',k),'sck=site_'+k].join('&');a.rel='noopener';}
+    a.addEventListener('click',function(ev){
+      if(u){try{gtag('event','begin_checkout',{item:k});}catch(e){}try{fbq('track','InitiateCheckout',{content_name:'lz27_'+k});}catch(e){}return;}
+      if(LZ.forcado){ev.preventDefault();toast('Prévia: o link de pagamento desta edição ainda não foi cadastrado.');}
+    });
+  });
+
+  var chave='';
+  function aplica(e){
+    var k=e[0]==='breve'?e[1]:e[0],t=TX[k]||TX.antes;
+    html.setAttribute('data-lz',e[0]);html.setAttribute('data-jan',e[1]);
+    $$('[data-tx]').forEach(function(x){var v=t[x.getAttribute('data-tx')];if(v!=null)x.textContent=v;});
+    var dest=e[0]==='aberto'?slotL:slotH;if(card.parentNode!==dest)dest.appendChild(card);
+    f.id=(e[0]==='fim'?'lz27-proximo-lote':'lz27-lista-prioridade');f.setAttribute('name',f.id);
+    /* edicao sem link de pagamento, com o lote aberto de verdade: o botao leva ao formulario */
+    cks.forEach(function(a){var sem=!LZ.checkout[a.getAttribute('data-ck')]&&!LZ.forcado&&e[0]==='aberto';
+      $('span',a).textContent=sem?(a.classList.contains('mini')?'Quero o link':'Quero o link desta edição'):a.getAttribute('data-rot');});
+    if(e[0]==='aberto')ofertas();
+  }
+  function tic(){
+    var e=LZ.estado(),k=e.join(':');
+    if(k!==chave){chave=k;aplica(e);}
+    var alvo=e[0]==='fim'?0:e[0]==='aberto'?tF:e[1]==='antes'?tL:e[1]==='lista'?tG:tF;
+    var s=Math.max(0,Math.floor((alvo-Date.now())/1000)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60;
+    var txt=p2(d)+'d '+p2(h)+'h '+p2(m)+'m '+p2(x)+'s';
+    cds.forEach(function(c){c.textContent=txt;});
+    cdc.forEach(function(c){c.d.textContent=p2(d);c.h.textContent=p2(h);c.m.textContent=p2(m);c.s.textContent=p2(x);});
+  }
+
+  /* com a venda no ar, informa valor e link de cada edicao ao Google */
+  var ofertou=false;
+  function ofertas(){
+    if(ofertou||LZ.forcado||!LZ.n)return;ofertou=true;
+    var num=function(k){return parseFloat(String(LZ.preco[k]||'').replace(/[^\d,]/g,'').replace(',','.'))||0;};
+    var of=function(k,p,nome){var u=LZ.checkout[k];return u?{"@type":"Offer","name":nome,"price":num(p),"priceCurrency":"BRL","availability":"https://schema.org/InStock","validFrom":LZ.abre_lista,"priceValidUntil":LZ.fecha.slice(0,10),"url":u}:null;};
+    var g=[];['bc','rj','bh','cwb','bel','poa','gyn'].forEach(function(k){var o=of(k,'imersao','Lote Zero');if(o)g.push({"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-"+k,"offers":o});});
+    var b=[of('bsb_plenaria','plenaria','Plenária Principal · Lote Zero'),of('bsb_esportiva','esportiva','Nutrição Esportiva · Lote Zero'),of('bsb_universitario','universitario','NB Universitário · Lote Zero')].filter(Boolean);
+    if(b.length)g.push({"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bsb","offers":b});
+    if(!g.length)return;
+    var s=document.createElement('script');s.type='application/ld+json';s.text=JSON.stringify({"@context":"https://schema.org","@graph":g});document.head.appendChild(s);
+  }
 
   /* formulario */
-  var f=document.querySelector('[data-lz-form]');
   lzForm(f,{origem:'site-lotezero',
     ident:function(){return html.getAttribute('data-lz')==='fim'?'lz27-proximo-lote':'lz27-lista-prioridade';},
-    sucesso:function(){location.href='/obrigado'+(location.search||'');}});
+    sucesso:function(d){
+      var era=chave;
+      try{localStorage.setItem('lz27_lista','1');}catch(e){}
+      if(era==='breve:lista'&&!LZ.forcado){
+        /* entrou na lista na janela das 10h ao meio-dia: a venda abre para ela na hora, sem sair da pagina */
+        try{gtag('event','generate_lead',{identificador:'lz27-lista-prioridade',city:d.edicao,state:d.uf,origem:'site-lotezero'});}catch(e){}
+        try{fbq('track','Lead',{content_name:'lz27-lista-prioridade',city:d.edicao});}catch(e){}
+        try{sessionStorage.removeItem('lz27_lead');}catch(e){}
+        f.reset();$('button',f).disabled=false;tic();
+        var alvo=document.getElementById('edicao-'+d.edicao)||document.getElementById('edicoes');
+        setTimeout(function(){alvo.scrollIntoView({behavior:still?'auto':'smooth',block:'center'});alvo.classList.add('on');setTimeout(function(){alvo.classList.remove('on');},2600);},60);
+        toast('Você está na lista. O Lote Zero já está aberto para você.');
+        return;
+      }
+      location.href='/obrigado'+(location.search||'');
+    }});
 
   /* escolher edicao no card ou na linha do ano */
-  function pick(id){f.lzPick(id);
-    try{gtag('event','select_city',{city:id});}catch(e){}}
-  [].forEach.call(document.querySelectorAll('[data-pick]'),function(a){a.addEventListener('click',function(){pick(a.getAttribute('data-pick'));
-    setTimeout(function(){try{f.elements.nome.focus({preventScroll:true});}catch(e){}},700);});});
-  [].forEach.call(document.querySelectorAll('.ano-p'),function(a){var id=a.getAttribute('href').replace('#edicao-',''),c=document.getElementById('edicao-'+id);
+  $$('[data-pick]').forEach(function(a){a.addEventListener('click',function(){
+    if(a.hasAttribute('data-ck')&&(LZ.checkout[a.getAttribute('data-ck')]||LZ.forcado))return;
+    var id=a.getAttribute('data-pick');f.lzPick(id);
+    try{gtag('event','select_city',{city:id});}catch(e){}
+    setTimeout(function(){try{f.elements.nome.focus({preventScroll:true});}catch(e){}},750);});});
+  $$('.ano-p').forEach(function(a){var c=document.getElementById(a.getAttribute('href').slice(1));
     a.addEventListener('mouseenter',function(){c.classList.add('on');});a.addEventListener('mouseleave',function(){c.classList.remove('on');});});
-  [].forEach.call(document.querySelectorAll('.ed'),function(c){var p=document.querySelector('.ano-p[href="#edicao-'+c.getAttribute('data-ed')+'"]');if(!p)return;
+  $$('.ed[data-ed]').forEach(function(c){var p=$('.ano-p[href="#edicao-'+c.getAttribute('data-ed')+'"]');if(!p)return;
     c.addEventListener('mouseenter',function(){p.classList.add('on');});c.addEventListener('mouseleave',function(){p.classList.remove('on');});});
 
   /* cliques de CTA */
-  [].forEach.call(document.querySelectorAll('[data-ev]'),function(a){a.addEventListener('click',function(){try{gtag('event','click_cta',{origem:a.getAttribute('data-ev')});}catch(e){}});});
+  $$('[data-ev]').forEach(function(a){a.addEventListener('click',function(){try{gtag('event','click_cta',{origem:a.getAttribute('data-ev')});}catch(e){}});});
 
-  /* linhas de vida */
-  var cv=document.getElementById('linhas');if(cv&&cv.getContext)LinhasDeVida(cv,{scroll:true,alpha:.6});
-  [].forEach.call(document.querySelectorAll('.ed-g'),function(g){glifo(g,+g.getAttribute('data-seed'),g.getAttribute('data-cor'),+g.getAttribute('data-n')||7);});
+  tic();setInterval(tic,1000);
+
+  /* fundo: video das Linhas de Vida, com as linhas em canvas como reserva */
+  var bg=$('#bg'),v=$('#bgv'),cv=$('#linhas'),cvOn=false;
+  function reserva(){if(cvOn||!cv.getContext)return;cvOn=true;bg.classList.add('cv');v.removeAttribute('src');try{v.load();}catch(e){}LinhasDeVida(cv,{scroll:true,alpha:.6});}
+  function video(){
+    var eco=navigator.connection&&navigator.connection.saveData;
+    if(still)return;                 /* movimento reduzido: fica a imagem parada das linhas */
+    if(eco||!v.canPlayType||!v.canPlayType('video/mp4'))return reserva();
+    var mob=window.matchMedia('(max-aspect-ratio:4/5)').matches;
+    v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');
+    v.addEventListener('playing',function(){v.classList.add('on');},{once:true});
+    v.addEventListener('error',reserva);
+    v.src='/assets/lz27/linhas-'+(mob?'m':'d')+'.mp4';
+    var p=v.play();if(p&&p.catch)p.catch(function(e){if(e&&e.name==='AbortError')return;reserva();});
+    document.addEventListener('visibilitychange',function(){if(cvOn)return;if(document.hidden)v.pause();else{var r=v.play();if(r&&r.catch)r.catch(function(){});}});
+  }
+  setTimeout(video,350);
+  $$('.ed-g').forEach(function(g){glifo(g,+g.getAttribute('data-seed'),g.getAttribute('data-cor'),+g.getAttribute('data-n')||7);});
+
+  /* seletor de modos para revisao: so aparece no endereco de previa, nunca no dominio oficial */
+  if(/\.vercel\.app$/.test(location.hostname)){
+    var pv=document.createElement('div'),at=LZ.forcado||'';pv.className='pv';
+    pv.innerHTML='<b>Prévia</b>'+[['','Hoje'],['aberto','Venda'],['janela','10h'],['fim','Fechado']].map(function(m){
+      return '<a'+(m[0]===at?' class="on"':'')+' href="'+location.pathname+(m[0]?'?modo='+m[0]:'')+'">'+m[1]+'</a>';}).join('')+'<button type="button" aria-label="Fechar">×</button>';
+    document.body.appendChild(pv);pv.querySelector('button').addEventListener('click',function(){pv.remove();});
+  }
+
+  /* navegacao, progresso da leitura e foto em tela larga */
+  var nav=$('#nav'),cine=$('#cine'),tk=false;
+  function rola(){tk=false;var y=window.pageYOffset||0,H=document.documentElement.scrollHeight-window.innerHeight;
+    nav.classList.toggle('s',y>24);nav.style.setProperty('--sp',H>0?Math.min(1,y/H).toFixed(4):0);
+    if(cine&&!still){var r=cine.getBoundingClientRect(),p=Math.max(0,Math.min(1,(window.innerHeight-r.top)/(window.innerHeight*.85)));cine.style.setProperty('--p',p.toFixed(3));}}
+  window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(rola);}},{passive:true});
+  window.addEventListener('resize',rola,{passive:true});rola();
+
+  /* brilho que acompanha o cursor nos cards */
+  if(window.matchMedia&&matchMedia('(hover:hover)').matches)$$('.ed').forEach(function(c){c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();
+    c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px');});});
 
   /* entrada ao rolar, contadores e barra mobile */
-  var bar=document.getElementById('bar'),alvoBar=document.getElementById('lista');
+  var bar=$('#bar'),v1=true,v2=false;
+  function barra(){bar.classList.toggle('on',!v1&&!v2);}
+  function conta(b){var fim=+b.getAttribute('data-n'),t0=0,dur=1300;if(still)return;
+    function fr(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/dur),n=Math.round(fim*(1-Math.pow(1-k,3)));
+      b.textContent=n>=1000?String(n).replace(/(\d)(\d{3})$/,'$1.$2'):n;if(k<1)requestAnimationFrame(fr);}
+    requestAnimationFrame(fr);}
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
       var b=e.target.querySelector&&e.target.querySelector('b[data-n]');if(b)conta(b);});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
-    [].forEach.call(document.querySelectorAll('.rv,.cf,.ano'),function(e){io.observe(e);});
-    new IntersectionObserver(function(es){bar.classList.toggle('on',!es[0].isIntersecting);},{threshold:0}).observe(alvoBar);
-  }else{[].forEach.call(document.querySelectorAll('.rv,.cf,.ano'),function(e){e.classList.add('in');});}
-  function conta(b){var fim=+b.getAttribute('data-n'),t0=0,dur=1300;
-    if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-    function fr(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/dur),v=Math.round(fim*(1-Math.pow(1-k,3)));
-      b.textContent=v>=1000?String(v).replace(/(\d)(\d{3})$/,'$1.$2'):v;if(k<1)requestAnimationFrame(fr);}
-    requestAnimationFrame(fr);}
+    $$('.rv,.ps,.ano').forEach(function(e){io.observe(e);});
+    new IntersectionObserver(function(es){v1=es[0].isIntersecting;barra();},{threshold:0}).observe($('.hero-cta'));
+    new IntersectionObserver(function(es){v2=es[0].isIntersecting;barra();},{threshold:0}).observe(card);
+  }else{$$('.rv,.ps,.ano').forEach(function(e){e.classList.add('in');});}
 })();
+
 </script>
 </body>
 </html>

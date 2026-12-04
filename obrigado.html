@@ -59,7 +59,7 @@ small{display:block;margin-top:44px;font-size:13px;color:var(--t3)}
 <img class="logo" src="https://res.cloudinary.com/dlzrfhwin/image/upload/f_auto,q_auto,h_220/v1775583223/nb_Logotipo_05_c3tejv.png" alt="Nutrição Brasil" width="142" height="70">
 <svg class="ok" viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="36"/><path d="m24 39 10 10 19-21"/></svg>
 <h1 id="t">Pronto. Você está na lista de prioridade.</h1>
-<p id="x">No dia <strong>10/12, às 10h</strong>, o link chega por e-mail e WhatsApp, <strong>três horas antes da abertura geral</strong>.</p>
+<p id="x">No dia <strong>10/12, às 10h</strong>, o link chega por e-mail e WhatsApp. <strong>Para todo mundo, o Lote Zero abre ao meio-dia.</strong></p>
 <span class="pz" id="pz">Quinta, 10/12 · 10h · horário de Brasília</span>
 <div class="as">
 <a class="b p" id="ag" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lote%20Zero%20Nutri%C3%A7%C3%A3o%20Brasil%202027%20abre%20%C3%A0s%2010h&dates=20261210T130000Z/20261210T133000Z&details=O%20link%20chega%20por%20e-mail%20e%20WhatsApp.%20Valor%20de%202026%20at%C3%A9%2021%2F12%2C%2023h59.%20https%3A%2F%2Fwww.nutricaobrasil.com.br%2Flotezero">Salvar na agenda</a>
@@ -115,6 +115,14 @@ function LinhasDeVida(cv,o){
       document.getElementById('x').innerHTML='Quando o próximo lote do Nutrição Brasil 2027 abrir, <strong>você recebe o aviso primeiro</strong>, por e-mail e WhatsApp.';
       document.getElementById('pz').style.display='none';document.getElementById('ag').style.display='none';
     }
+  }
+  /* com o Lote Zero ja aberto, a pagina aponta direto para as edicoes */
+  var agora=Date.now(),tA=+new Date("2026-12-10T10:00:00-03:00"),tF=+new Date("2026-12-21T23:59:59-03:00");
+  if(agora>=tA&&agora<=tF&&!(d&&d.ident==='lz27-proximo-lote')){
+    document.getElementById('t').textContent='Pronto. Você está na lista do Lote Zero.';
+    document.getElementById('x').innerHTML='O Lote Zero está aberto até <strong>segunda, 21/12, às 23h59</strong>. Os avisos chegam por e-mail e WhatsApp, e você já pode garantir a sua edição.';
+    document.getElementById('pz').textContent='Fecha na segunda, 21/12 · 23h59';
+    var ag=document.getElementById('ag');ag.textContent='Garantir meu valor de 2026';ag.removeAttribute('target');ag.href='/?lista=1#edicoes';
   }
   var cv=document.getElementById('linhas');if(cv.getContext)LinhasDeVida(cv,{campos:[{c:[255,176,123],x:.18,y:.2,s:1},{c:[77,223,184],x:.85,y:.32,s:.9},{c:[255,79,163],x:.5,y:.95,s:.9}],alpha:.42});
 })();
