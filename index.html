@@ -1197,6 +1197,16 @@ function glifo(el,seed,cor,n){
     function fr(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/dur),n=Math.round(fim*(1-Math.pow(1-k,3)));
       b.textContent=n>=1000?String(n).replace(/(\d)(\d{3})$/,'$1.$2'):n;if(k<1)requestAnimationFrame(fr);}
     requestAnimationFrame(fr);}
+  /* botao flutuante de terceiros no canto inferior direito (WhatsApp do RD): a barra abre espaco para ele */
+  function flutua(){
+    var tops=document.body.children;
+    for(var i=0;i<tops.length;i++){var e=tops[i];if(e===bar||e.id==='toast'||e.id==='bg'||e.id==='nav'||e.tagName==='MAIN'||e.tagName==='FOOTER'||e.tagName==='SCRIPT')continue;
+      var c=[e].concat([].slice.call(e.querySelectorAll('*'),0,14));
+      for(var k=0;k<c.length;k++){if(getComputedStyle(c[k]).position!=='fixed')continue;var r=c[k].getBoundingClientRect();
+        if(r.width>=40&&r.width<=96&&r.height>=40&&r.height<=96&&window.innerWidth-r.right<40&&window.innerHeight-r.bottom<48){
+          bar.style.paddingRight=Math.round(window.innerWidth-r.left+10)+'px';return;}}}
+  }
+  [1800,4500,9000].forEach(function(t){setTimeout(function(){if(window.innerWidth<=860)flutua();},t);});
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
       var b=e.target.querySelector&&e.target.querySelector('b[data-n]');if(b)conta(b);});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
