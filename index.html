@@ -26,7 +26,7 @@
 --bg:#0d0618;--bg2:#1a0f2e;--bg3:#241540;--bd:#3a2a52;
 --t1:#ffffff;--luz:#f4f0fa;--t2:#c9bcde;--t3:#8a7aa5;
 --cta:#5ab78e;--cta-h:#6cc79f;--gold:#ffc800;--info:#80c0ff;--nude:#e0b3a1;--roxo:#8b5fbf;
---ambar:#ffb07b;--jade:#4ddfb8;--magenta:#ff4fa3;
+--ambar:#ffb07b;--aqua:#85ced1;--magenta:#ff4fa3;
 --disp:'Bricolage Grotesque','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
 --txt:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
 --serif:'Fraunces',Georgia,'Times New Roman',serif;
@@ -110,7 +110,7 @@ h1 .k{display:flex;margin-bottom:22px;letter-spacing:.2em;font-family:var(--txt)
 h1 .l2{display:block;color:var(--luz)}
 h1 .l2 u{text-decoration:none;position:relative;white-space:nowrap}
 h1 .l2 u svg{position:absolute;left:-2%;bottom:-.16em;width:104%;height:.3em;overflow:visible}
-h1 .l2 u path{fill:none;stroke:var(--jade);stroke-width:2;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:traco 1.5s .9s cubic-bezier(.6,0,.2,1) forwards}
+h1 .l2 u path{fill:none;stroke:var(--aqua);stroke-width:2;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:traco 1.5s .9s cubic-bezier(.6,0,.2,1) forwards}
 @keyframes traco{to{stroke-dashoffset:0}}
 .hero .lead{margin-top:26px;max-width:560px;color:var(--luz);opacity:.9}
 .hero .lead strong{color:#fff;font-weight:600}
@@ -119,7 +119,7 @@ h1 .l2 u path{fill:none;stroke:var(--jade);stroke-width:2;stroke-linecap:round;s
 .dts a:hover{border-color:var(--luz);background:rgba(36,21,64,.7)}
 .dts b{font:800 13px/1 var(--disp);color:#fff;font-variant-numeric:tabular-nums}
 .cardf{position:relative;background:rgba(26,15,46,.84);border:1px solid var(--bd);border-radius:20px;padding:26px 24px 22px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
-.cardf::before{content:"";position:absolute;inset:-1px;border-radius:20px;padding:1px;background:linear-gradient(140deg,rgba(255,176,123,.7),rgba(77,223,184,.15) 34%,rgba(255,79,163,.6) 70%,rgba(77,223,184,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.75}
+.cardf::before{content:"";position:absolute;inset:-1px;border-radius:20px;padding:1px;background:linear-gradient(140deg,rgba(255,176,123,.7),rgba(133,206,209,.15) 34%,rgba(255,79,163,.6) 70%,rgba(133,206,209,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.75}
 .cardf h2{font:800 23px/1.12 var(--disp);letter-spacing:-.02em;margin:0 0 6px}
 .cardf .sb{font-size:14px;line-height:1.5;color:var(--t2);margin-bottom:16px}
 .rol{position:absolute;left:50%;bottom:18px;width:1px;height:38px;background:linear-gradient(var(--luz),transparent);opacity:.5;animation:rol 2.2s ease-in-out infinite}
@@ -128,7 +128,7 @@ h1 .l2 u path{fill:none;stroke:var(--jade);stroke-width:2;stroke-linecap:round;s
 
 /* ===== como funciona ===== */
 .cf{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;position:relative}
-.cf::before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:linear-gradient(90deg,var(--ambar),var(--jade) 50%,var(--magenta));opacity:.55;transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.6,0,.2,1) .2s}
+.cf::before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:linear-gradient(90deg,var(--ambar),var(--aqua) 50%,var(--magenta));opacity:.55;transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.6,0,.2,1) .2s}
 .cf.in::before{transform:scaleX(1)}
 .cf li{list-style:none;padding:0 26px 0 0;position:relative}
 .cf .n{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1px solid var(--bd);background:var(--bg);font:800 17px/1 var(--disp);color:#fff;margin-bottom:22px;position:relative}
@@ -139,7 +139,7 @@ h1 .l2 u path{fill:none;stroke:var(--jade);stroke-width:2;stroke-linecap:round;s
 /* ===== edicoes ===== */
 .ano{position:relative;height:104px;margin:56px 0 18px}
 .ano-l{position:absolute;left:0;right:0;top:52px;height:1px;background:var(--bd)}
-.ano-l::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ambar),var(--jade),var(--magenta));transform:scaleX(0);transform-origin:left;transition:transform 2.2s cubic-bezier(.6,0,.2,1)}
+.ano-l::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ambar),var(--aqua),var(--magenta));transform:scaleX(0);transform-origin:left;transition:transform 2.2s cubic-bezier(.6,0,.2,1)}
 .ano.in .ano-l::after{transform:scaleX(1)}
 .ano-m{position:absolute;top:92px;transform:translateX(-50%);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--t3)}
 .ano-p{position:absolute;top:52px;transform:translate(-50%,-50%);text-decoration:none;opacity:0;transition:opacity .5s calc(.5s + var(--d)*.16s)}
@@ -196,7 +196,7 @@ html[data-lz=aberto] .ed-p{display:flex!important}
 .tema{border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);background:rgba(13,6,24,.74)}
 .tema h2{font-size:clamp(40px,7.4vw,112px);line-height:.92;letter-spacing:-.05em;text-transform:uppercase;margin:22px 0 22px}
 .sis{font:800 clamp(19px,2.5vw,34px)/1.15 var(--disp);letter-spacing:-.02em}
-.sis .a{color:var(--ambar)}.sis .j{color:var(--jade)}.sis .m{color:var(--magenta)}.sis i{font-style:normal;color:var(--t3);padding:0 .28em}
+.sis .a{color:var(--ambar)}.sis .j{color:var(--aqua)}.sis .m{color:var(--magenta)}.sis i{font-style:normal;color:var(--t3);padding:0 .28em}
 .tema .it{font:italic 400 clamp(19px,2vw,27px)/1.35 var(--serif);color:var(--t2);margin-top:16px;max-width:680px}
 .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
 .tr{position:relative;border:1px solid var(--bd);border-radius:18px;padding:26px 24px 24px;background:var(--bg2);overflow:hidden;min-height:250px}
@@ -389,7 +389,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <div class="ano" aria-hidden="true"><div class="ano-l"></div><span class="ano-m" style="left:4.16%">jan</span><span class="ano-m" style="left:12.49%">fev</span><span class="ano-m" style="left:20.83%">mar</span><span class="ano-m" style="left:29.16%">abr</span><span class="ano-m" style="left:37.49%">mai</span><span class="ano-m" style="left:45.83%">jun</span><span class="ano-m" style="left:54.16%">jul</span><span class="ano-m" style="left:62.49%">ago</span><span class="ano-m" style="left:70.83%">set</span><span class="ano-m" style="left:79.16%">out</span><span class="ano-m" style="left:87.49%">nov</span><span class="ano-m" style="left:95.83%">dez</span><a class="ano-p" href="#edicao-bc" tabindex="-1" style="left:27.40%;--d:0"><i></i><span>BC</span></a><a class="ano-p up" href="#edicao-rj" tabindex="-1" style="left:29.32%;--d:1"><i></i><span>Rio</span></a><a class="ano-p" href="#edicao-bh" tabindex="-1" style="left:36.99%;--d:2"><i></i><span>BH</span></a><a class="ano-p up" href="#edicao-cwb" tabindex="-1" style="left:46.58%;--d:3"><i></i><span>Curitiba</span></a><a class="ano-p big" href="#edicao-bsb" tabindex="-1" style="left:65.48%;--d:4"><i></i><span>Brasília</span></a><a class="ano-p up" href="#edicao-bel" tabindex="-1" style="left:71.51%;--d:5"><i></i><span>Belém</span></a><a class="ano-p" href="#edicao-poa" tabindex="-1" style="left:84.93%;--d:6"><i></i><span>POA</span></a><a class="ano-p up" href="#edicao-gyn" tabindex="-1" style="left:88.77%;--d:7"><i></i><span>Goiânia</span></a></div>
 <div class="eds">
 <article class="ed rv" data-ed="bc" id="edicao-bc">
-<div class="ed-g" data-seed="11" data-cor="#4ddfb8"></div>
+<div class="ed-g" data-seed="11" data-cor="#85ced1"></div>
 <div class="ed-in">
 <div class="ed-top"><span class="tag">Imersão</span></div>
 <time class="ed-d" datetime="2027-04-10"><b>10</b><span>abr<br>2027</span></time>
@@ -425,7 +425,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <a class="ed-a ed-buy so-aberto" data-ck="bh" href="#">Garantir meu valor de 2026 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div></article>
 <article class="ed rv" data-ed="cwb" id="edicao-cwb">
-<div class="ed-g" data-seed="63" data-cor="#4ddfb8"></div>
+<div class="ed-g" data-seed="63" data-cor="#85ced1"></div>
 <div class="ed-in">
 <div class="ed-top"><span class="tag">Imersão</span><span class="tag tg-e">Estreia</span></div>
 <time class="ed-d" datetime="2027-06-19"><b>19</b><span>jun<br>2027</span></time>
@@ -477,7 +477,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <a class="ed-a ed-buy so-aberto" data-ck="poa" href="#">Garantir meu valor de 2026 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div></article>
 <article class="ed rv" data-ed="gyn" id="edicao-gyn">
-<div class="ed-g" data-seed="113" data-cor="#4ddfb8"></div>
+<div class="ed-g" data-seed="113" data-cor="#85ced1"></div>
 <div class="ed-in">
 <div class="ed-top"><span class="tag">Imersão</span></div>
 <time class="ed-d" datetime="2027-11-20"><b>20</b><span>nov<br>2027</span></time>
@@ -501,7 +501,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--bd);background:var
 <p class="it rv">Uma abordagem integrada sobre saúde da mulher, longevidade e saúde mental.</p>
 <div class="tri">
 <article class="tr rv" style="--i:0"><div class="ed-g" data-seed="211" data-cor="#ffb07b" data-n="9"></div><h3 style="color:var(--ambar)">Hormonal</h3><ul><li>Climatério, menopausa e terapia hormonal</li><li>Obesidade e terapias incretínicas</li><li>Sono, comportamento e adesão</li></ul></article>
-<article class="tr rv" style="--i:1"><div class="ed-g" data-seed="307" data-cor="#4ddfb8" data-n="9"></div><h3 style="color:var(--jade)">Intestinal</h3><ul><li>Microbiota e eixo intestino-cérebro</li><li>Suplementação baseada em evidência</li><li>Precisão diagnóstica</li></ul></article>
+<article class="tr rv" style="--i:1"><div class="ed-g" data-seed="307" data-cor="#85ced1" data-n="9"></div><h3 style="color:var(--aqua)">Intestinal</h3><ul><li>Microbiota e eixo intestino-cérebro</li><li>Suplementação baseada em evidência</li><li>Precisão diagnóstica</li></ul></article>
 <article class="tr rv" style="--i:2"><div class="ed-g" data-seed="419" data-cor="#ff4fa3" data-n="9"></div><h3 style="color:var(--magenta)">Muscular</h3><ul><li>Sarcopenia, saúde óssea e composição corporal</li><li>Nutrição esportiva e performance</li><li>Longevidade com função preservada</li></ul></article>
 </div>
 <p class="pautas rv">Três pautas atravessam os três sistemas: <b>Saúde da mulher</b><b>Longevidade</b><b>Saúde mental</b></p>
@@ -661,7 +661,7 @@ function lzForm(f,cfg){
 function LinhasDeVida(cv,o){
   o=o||{};var ctx=cv.getContext('2d'),W=0,H=0,D=1,t=Math.random()*40,raf=0,last=0,vis=true,mx=0,my=0,tx=0,ty=0,sc=0;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
-  var F=o.campos||[{c:[255,176,123],x:.70,y:.26,s:1.0},{c:[77,223,184],x:.92,y:.70,s:.9},{c:[255,79,163],x:.52,y:.82,s:.8}];
+  var F=o.campos||[{c:[255,176,123],x:.70,y:.26,s:1.0},{c:[133,206,209],x:.92,y:.70,s:.9},{c:[255,79,163],x:.52,y:.82,s:.8}];
   F.forEach(function(f,i){f.p=[i*2.1+.4,i*1.3+2.2,i*3.7+1.1];});
   function size(){D=Math.min(window.devicePixelRatio||1,2);var r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=Math.round(W*D);cv.height=Math.round(H*D);ctx.setTransform(D,0,0,D,0,0);draw();}
   function draw(){

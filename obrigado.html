@@ -12,7 +12,7 @@
 --bg:#0d0618;--bg2:#1a0f2e;--bg3:#241540;--bd:#3a2a52;
 --t1:#ffffff;--luz:#f4f0fa;--t2:#c9bcde;--t3:#8a7aa5;
 --cta:#5ab78e;--cta-h:#6cc79f;--gold:#ffc800;--info:#80c0ff;--nude:#e0b3a1;--roxo:#8b5fbf;
---ambar:#ffb07b;--jade:#4ddfb8;--magenta:#ff4fa3;
+--ambar:#ffb07b;--aqua:#85ced1;--magenta:#ff4fa3;
 --disp:'Bricolage Grotesque','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
 --txt:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
 --serif:'Fraunces',Georgia,'Times New Roman',serif;
@@ -33,7 +33,7 @@ main{position:relative;z-index:1;min-height:100svh;display:grid;place-items:cent
 .bx{max-width:640px}
 .logo{height:70px;width:auto;margin:0 auto 40px}
 .ok{width:74px;height:74px;margin:0 auto 28px}
-.ok circle{fill:none;stroke:var(--jade);stroke-width:1.2;stroke-dasharray:230;stroke-dashoffset:230;animation:d 1s .2s ease forwards}
+.ok circle{fill:none;stroke:var(--aqua);stroke-width:1.2;stroke-dasharray:230;stroke-dashoffset:230;animation:d 1s .2s ease forwards}
 .ok path{fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;animation:d .6s .9s ease forwards}
 @keyframes d{to{stroke-dashoffset:0}}
 h1{font:800 clamp(34px,6vw,62px)/1 var(--disp);letter-spacing:-.04em;color:#fff}
@@ -73,7 +73,7 @@ small{display:block;margin-top:44px;font-size:13px;color:var(--t3)}
 function LinhasDeVida(cv,o){
   o=o||{};var ctx=cv.getContext('2d'),W=0,H=0,D=1,t=Math.random()*40,raf=0,last=0,vis=true,mx=0,my=0,tx=0,ty=0,sc=0;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
-  var F=o.campos||[{c:[255,176,123],x:.70,y:.26,s:1.0},{c:[77,223,184],x:.92,y:.70,s:.9},{c:[255,79,163],x:.52,y:.82,s:.8}];
+  var F=o.campos||[{c:[255,176,123],x:.70,y:.26,s:1.0},{c:[133,206,209],x:.92,y:.70,s:.9},{c:[255,79,163],x:.52,y:.82,s:.8}];
   F.forEach(function(f,i){f.p=[i*2.1+.4,i*1.3+2.2,i*3.7+1.1];});
   function size(){D=Math.min(window.devicePixelRatio||1,2);var r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=Math.round(W*D);cv.height=Math.round(H*D);ctx.setTransform(D,0,0,D,0,0);draw();}
   function draw(){
@@ -116,7 +116,7 @@ function LinhasDeVida(cv,o){
       document.getElementById('pz').style.display='none';document.getElementById('ag').style.display='none';
     }
   }
-  var cv=document.getElementById('linhas');if(cv.getContext)LinhasDeVida(cv,{campos:[{c:[255,176,123],x:.18,y:.2,s:1},{c:[77,223,184],x:.85,y:.32,s:.9},{c:[255,79,163],x:.5,y:.95,s:.9}],alpha:.42});
+  var cv=document.getElementById('linhas');if(cv.getContext)LinhasDeVida(cv,{campos:[{c:[255,176,123],x:.18,y:.2,s:1},{c:[133,206,209],x:.85,y:.32,s:.9},{c:[255,79,163],x:.5,y:.95,s:.9}],alpha:.42});
 })();
 </script>
 </body>
