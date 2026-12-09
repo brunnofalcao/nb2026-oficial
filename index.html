@@ -172,8 +172,13 @@ h1 u path{fill:none;stroke:var(--aqua);stroke-width:2;stroke-linecap:round;strok
 .bk-v li{padding-left:20px;border-left:1px solid var(--bd)}
 .bk-v span{display:block;font:600 13.5px/1.25 var(--txt);color:#fff;white-space:nowrap}
 .bk-v small{display:block;margin-top:3px;font-size:11.5px;font-weight:400;color:var(--t2)}
-.bk-v b{display:block;margin-top:9px;font:800 23px/1 var(--disp);letter-spacing:-.02em;color:var(--gold);white-space:nowrap}
-.bk .btn{width:auto;min-height:54px;padding-left:22px;padding-right:22px;white-space:nowrap}
+.bk-v b{display:inline-block;margin-top:9px;font:800 23px/1 var(--disp);letter-spacing:-.02em;color:var(--gold);white-space:nowrap}
+/* valor do Lote Zero: a vista em destaque, parcela logo abaixo */
+.av{margin-left:2px;font:600 12px/1 var(--txt);font-style:normal;letter-spacing:0;text-transform:none;color:var(--luz);white-space:nowrap}
+.pc{display:block;margin-top:5px;font:500 12px/1.25 var(--txt);font-style:normal;letter-spacing:0;text-transform:none;color:var(--t2);white-space:nowrap}
+.pc i{font-style:normal;font-weight:600;color:var(--luz)}
+.bk-n{grid-column:1/-1;grid-row:2;font-size:11.5px;line-height:1.45;color:var(--t3)}
+.bk .btn{grid-column:3;grid-row:1;width:auto;min-height:54px;padding-left:22px;padding-right:22px;white-space:nowrap}
 
 /* numeros do hero */
 .hs{position:relative;z-index:2;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(244,240,250,.16)}
@@ -247,8 +252,10 @@ h1 u path{fill:none;stroke:var(--aqua);stroke-width:2;stroke-linecap:round;strok
 .ed-loc.nd svg{color:var(--t3)}
 .ed-h{font:italic 400 16px/1.4 var(--serif);color:var(--luz);margin-top:12px;opacity:.88}
 .ed-f{margin-top:auto;padding-top:16px}
-.ed-p{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding-top:13px;border-top:1px solid var(--bd);font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--t3)}
-.ed-p b{font:800 25px/1 var(--disp);letter-spacing:-.02em;color:var(--gold);text-transform:none}
+.ed-p{padding-top:13px;border-top:1px solid var(--bd)}
+.ed-p>span{display:block;margin-bottom:10px;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--t3)}
+.ed-p b{font:800 29px/1 var(--disp);letter-spacing:-.02em;color:var(--gold)}
+.ed-p .av{font-size:13px}.ed-p .pc{margin-top:7px;font-size:13.5px}
 .ed-a{display:inline-flex;align-items:center;gap:8px;font:700 13px/1 var(--txt);letter-spacing:.04em;color:#fff;text-decoration:none}
 .ed-a svg,.ed-buy svg{transition:transform .25s}
 .ed-a:hover svg,.ed-buy:hover svg{transform:translateX(4px)}
@@ -266,17 +273,19 @@ h1 u path{fill:none;stroke:var(--aqua);stroke-width:2;stroke-linecap:round;strok
 .ed-bsb h3{font-size:34px}
 .bsb-b{display:flex;flex-direction:column;height:100%;justify-content:flex-end}
 .ed-l{list-style:none;display:grid;gap:8px}
-.ed-l li{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 15px;border-radius:14px;border:1px solid rgba(244,240,250,.2);background:rgba(13,6,24,.62)}
-.ed-l li>span{flex:1;min-width:0}
+.ed-l li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 12px;padding:11px 12px 11px 15px;border-radius:14px;border:1px solid rgba(244,240,250,.2);background:rgba(13,6,24,.62)}
+.ed-l li>span{grid-column:1/-1;min-width:0}
+.ed-l .vl{min-width:0}
 .ed-l li b{display:block;font:700 14.5px/1.2 var(--txt);color:#fff}
 .ed-l small{display:block;margin-top:2px;font-size:12.5px;line-height:1.3;color:var(--t2)}
-.ed-l em{font:800 18px/1 var(--disp);font-style:normal;color:var(--gold);white-space:nowrap}
+.ed-l em{font:800 20px/1 var(--disp);font-style:normal;color:var(--gold);white-space:nowrap}
 .ed-l .mini{font:800 11.5px/1 var(--disp);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:#07130d;background:var(--cta);padding:11px 13px;border-radius:100px;white-space:nowrap;transition:background .2s}
 .ed-l .mini:hover{background:var(--cta-h)}
 .ed-run{font-size:13px;line-height:1.5;color:var(--luz);margin-top:14px;opacity:.92}
 .ed-run time{font-weight:700;color:#fff}
 .ed-bsb .ed-a{margin-top:16px}
 .nota{margin-top:22px;font-size:13.5px;color:var(--t3)}
+.nota+.nota{margin-top:6px}
 
 /* ===== formatos ===== */
 .fmts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:52px}
@@ -350,6 +359,7 @@ h1 u path{fill:none;stroke:var(--aqua);stroke-width:2;stroke-linecap:round;strok
 .fq i::after{transform:rotate(90deg)}
 .fq[open] i::after{transform:rotate(0)}
 .fq p{padding:0 40px 24px 0;font-size:16px;line-height:1.7;color:var(--t2);max-width:720px}
+.fq p b[data-preco]{font-weight:700;color:var(--gold);white-space:nowrap}.fq p span[data-parcela]{color:var(--luz);white-space:nowrap}
 
 /* ===== lista (com o lote aberto) ===== */
 .lst{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:clamp(32px,6vw,96px);align-items:center}
@@ -360,6 +370,8 @@ h1 u path{fill:none;stroke:var(--aqua);stroke-width:2;stroke-linecap:round;strok
 .fim .lead{margin:0 auto 30px}
 .fim .cdc{max-width:440px;margin:0 auto 12px}
 .fim .cdq{font-size:13.5px;color:var(--t2);margin-bottom:30px}
+.fim .fim-v{margin:-12px auto 28px;font-size:15px;line-height:1.55;color:var(--luz)}
+.fim-v b{font:800 17px/1 var(--disp);color:var(--gold);white-space:nowrap}
 .fim .btn{max-width:440px;margin:0 auto}
 footer{border-top:1px solid var(--bd);background:var(--bg);padding:44px 0 56px}
 .ft{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px}
@@ -401,7 +413,7 @@ footer{border-top:1px solid var(--bd);background:var(--bg);padding:44px 0 56px}
 @media(max-width:1100px){
  .nav-l{display:none}.nav-r{margin-left:auto}
  .hero-g{grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:36px}
- .bk{grid-template-columns:auto minmax(0,1fr)}.bk .btn{grid-column:1/-1;width:100%}
+ .bk{grid-template-columns:auto minmax(0,1fr)}.bk .btn{grid-column:1/-1;grid-row:auto;width:100%}.bk-n{grid-row:auto}
  .hero-cap{display:none}
  .eds{grid-template-columns:repeat(2,1fr)}
  .ed-bsb .ed-in{grid-template-columns:1fr}
@@ -443,7 +455,7 @@ footer{border-top:1px solid var(--bd);background:var(--bg);padding:44px 0 56px}
  .ed-d{margin:18px 0 12px}.ed-d b{font-size:68px}
  .ed-bsb .ed-d b{font-size:clamp(50px,15.5vw,66px)}.ed-bsb h3{font-size:28px}
  .ed-ph::after{background:linear-gradient(180deg,rgba(13,6,24,.78),rgba(13,6,24,.93))}
- .ed-l li{padding:10px 10px 10px 13px;gap:9px}.ed-l em{font-size:16.5px}
+ .ed-l li{padding:11px 11px 11px 13px}
  .ano{display:none}
  .fmts{grid-template-columns:1fr;margin-top:36px}.fmt-in{padding:0 20px 22px;margin-top:-44px}
  .tri{grid-template-columns:1fr}.tr{min-height:0}
@@ -468,6 +480,8 @@ footer{border-top:1px solid var(--bd);background:var(--bg);padding:44px 0 56px}
    - depois de "fecha"              -> "O Lote Zero fechou" + lista do proximo lote
    A venda so entra no ar se houver ao menos um link em "checkout". Edicao sem link
    mostra o botao "Quero o link desta edicao", que leva ao formulario.
+   Os links precisam ter o codigo da oferta (off=): sem ele a Hotmart cobra outro valor.
+   "preco" e o valor a vista e "parcela" e o parcelamento no cartao, como aparecem no checkout.
    Para conferir cada modo antes da hora, so no endereco de previa (vercel.app):
    ?modo=breve, ?modo=janela, ?modo=aberto, ?modo=fim. No dominio oficial o parametro e ignorado.
    ===================================================================== */
@@ -476,18 +490,19 @@ var LZ={
   abre:"2026-12-10T12:00:00-03:00",
   fecha:"2026-12-21T23:59:59-03:00",
   checkout:{
-    bc:"https://pay.hotmart.com/N108873223U?checkoutMode=10",
-    rj:"https://pay.hotmart.com/U108873328G?checkoutMode=10",
-    bh:"https://pay.hotmart.com/I108873445S?checkoutMode=10",
-    cwb:"https://pay.hotmart.com/X108873523I?checkoutMode=10",
-    bel:"https://pay.hotmart.com/A108873588A?checkoutMode=10",
-    poa:"https://pay.hotmart.com/I108873667Q?checkoutMode=10",
-    gyn:"https://pay.hotmart.com/C108873761P?checkoutMode=10",
-    bsb_plenaria:"https://pay.hotmart.com/K108872953K?checkoutMode=10",
-    bsb_esportiva:"https://pay.hotmart.com/P108873835B?checkoutMode=10",
-    bsb_universitario:"https://pay.hotmart.com/Y108873900Q?checkoutMode=10"
+    bc:"https://pay.hotmart.com/N108873223U?off=8vy975e7",
+    rj:"https://pay.hotmart.com/U108873328G?off=vzl8r1vl",
+    bh:"https://pay.hotmart.com/I108873445S?off=hucpqk1c",
+    cwb:"https://pay.hotmart.com/X108873523I?off=sxpzx27i",
+    bel:"https://pay.hotmart.com/A108873588A?off=jdkkfctx",
+    poa:"https://pay.hotmart.com/I108873667Q?off=cdgmbemj",
+    gyn:"https://pay.hotmart.com/C108873761P?off=tspz87od",
+    bsb_plenaria:"https://pay.hotmart.com/K108872953K?off=e6zf3uhz",
+    bsb_esportiva:"https://pay.hotmart.com/P108873835B?off=5lnu9k23",
+    bsb_universitario:"https://pay.hotmart.com/Y108873900Q?off=i4f1d2ra"
   },
-  preco:{imersao:"R$ 497",plenaria:"R$ 397",esportiva:"R$ 277",universitario:"R$ 97"}
+  preco:{imersao:"R$ 497",plenaria:"R$ 397",esportiva:"R$ 277",universitario:"R$ 97"},
+  parcela:{imersao:"12x de R$ 51,40",plenaria:"12x de R$ 41,06",esportiva:"12x de R$ 28,65",universitario:"12x de R$ 10,03"}
 };
 (function(){
   var q=new URLSearchParams(location.search),h=document.documentElement;
@@ -516,7 +531,7 @@ var LZ={
   l.setAttribute('imagesizes','(max-width:860px) 100vw, 74vw');l.setAttribute('fetchpriority','high');document.head.appendChild(l);
 })();
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nutricaobrasil.com.br/#org","name":"Nutrição Brasil","url":"https://www.nutricaobrasil.com.br/","logo":"https://res.cloudinary.com/dlzrfhwin/image/upload/v1775583229/nb_logotipo_hor_01_oet53j.png","description":"O maior evento de nutrição do Brasil, realizado desde 2014. Um evento Science Play.","foundingDate":"2014","parentOrganization":{"@type":"Organization","name":"Science Play"},"sameAs":["https://www.instagram.com/nutricaobrasiloficial"],"contactPoint":{"@type":"ContactPoint","telephone":"+55-61-99831-8817","contactType":"customer service","availableLanguage":"Portuguese"}},{"@type":"WebSite","@id":"https://www.nutricaobrasil.com.br/#site","url":"https://www.nutricaobrasil.com.br/","name":"Nutrição Brasil","inLanguage":"pt-BR","publisher":{"@id":"https://www.nutricaobrasil.com.br/#org"}},{"@type":"WebPage","@id":"https://www.nutricaobrasil.com.br/#page","url":"https://www.nutricaobrasil.com.br/","name":"Nutrição Brasil 2027 · Lote Zero: 8 edições pelo valor de 2026","isPartOf":{"@id":"https://www.nutricaobrasil.com.br/#site"},"about":{"@id":"https://www.nutricaobrasil.com.br/#org"},"inLanguage":"pt-BR","primaryImageOfPage":"https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg","dateModified":"2026-12-04"},{"@type":"ItemList","name":"Calendário Nutrição Brasil 2027","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bc"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-rj"}},{"@type":"ListItem","position":3,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bh"}},{"@type":"ListItem","position":4,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-cwb"}},{"@type":"ListItem","position":5,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bsb"}},{"@type":"ListItem","position":6,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bel"}},{"@type":"ListItem","position":7,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-poa"}},{"@type":"ListItem","position":8,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-gyn"}}]},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bc","name":"Nutrição Brasil 2027 · Imersão Balneário Camboriú","description":"Imersão de um dia do Nutrição Brasil em Balneário Camboriú, SC, no sábado, 10 de abril de 2027. Tema: O corpo que vive mais.","startDate":"2027-04-10","endDate":"2027-04-10","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Riviera Convention Center","address":{"@type":"PostalAddress","addressLocality":"Balneário Camboriú","addressRegion":"SC","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bc","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-rj","name":"Nutrição Brasil 2027 · Imersão Rio de Janeiro","description":"Imersão de um dia do Nutrição Brasil em Rio de Janeiro, RJ, no sábado, 17 de abril de 2027. Tema: O corpo que vive mais.","startDate":"2027-04-17","endDate":"2027-04-17","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Rio de Janeiro, RJ","address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-rj","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bh","name":"Nutrição Brasil 2027 · Imersão Belo Horizonte","description":"Imersão de um dia do Nutrição Brasil em Belo Horizonte, MG, no sábado, 15 de maio de 2027. Tema: O corpo que vive mais.","startDate":"2027-05-15","endDate":"2027-05-15","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Belo Horizonte, MG","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bh","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-cwb","name":"Nutrição Brasil 2027 · Imersão Curitiba","description":"Imersão de um dia do Nutrição Brasil em Curitiba, PR, no sábado, 19 de junho de 2027. Tema: O corpo que vive mais.","startDate":"2027-06-19","endDate":"2027-06-19","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museu Oscar Niemeyer","address":{"@type":"PostalAddress","addressLocality":"Curitiba","addressRegion":"PR","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-cwb","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bsb","name":"Nutrição Brasil 2027 · Congresso Nacional em Brasília","description":"Congresso Nacional do Nutrição Brasil, de 26 a 28 de agosto de 2027, no Centro de Convenções Ulysses Guimarães, em Brasília, com Plenária Principal, Nutrição Esportiva, NB Universitário, exposição e Hall da Fama. Tema: O corpo que vive mais.","startDate":"2027-08-26","endDate":"2027-08-28","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro de Convenções Ulysses Guimarães","address":{"@type":"PostalAddress","addressLocality":"Brasília","addressRegion":"DF","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bsb","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bel","name":"Nutrição Brasil 2027 · Imersão Belém","description":"Imersão de um dia do Nutrição Brasil em Belém, PA, no sábado, 18 de setembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-09-18","endDate":"2027-09-18","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Belém, PA","address":{"@type":"PostalAddress","addressLocality":"Belém","addressRegion":"PA","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bel","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-poa","name":"Nutrição Brasil 2027 · Imersão Porto Alegre","description":"Imersão de um dia do Nutrição Brasil em Porto Alegre, RS, no sábado, 6 de novembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-11-06","endDate":"2027-11-06","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Hotel Deville Prime","address":{"@type":"PostalAddress","addressLocality":"Porto Alegre","addressRegion":"RS","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-poa","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-gyn","name":"Nutrição Brasil 2027 · Imersão Goiânia","description":"Imersão de um dia do Nutrição Brasil em Goiânia, GO, no sábado, 20 de novembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-11-20","endDate":"2027-11-20","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Castro's Park Hotel","address":{"@type":"PostalAddress","addressLocality":"Goiânia","addressRegion":"GO","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-gyn","inLanguage":"pt-BR"},{"@type":"FAQPage","@id":"https://www.nutricaobrasil.com.br/#faq","mainEntity":[{"@type":"Question","name":"O que é o Lote Zero do Nutrição Brasil 2027?","acceptedAnswer":{"@type":"Answer","text":"É a janela de 10 a 21 de dezembro de 2026 em que qualquer edição de 2027 pode ser garantida pelo valor de 2026. É o menor valor que o Nutrição Brasil 2027 vai ter. Depois dele, o valor só sobe."}},{"@type":"Question","name":"Quando o Lote Zero abre?","acceptedAnswer":{"@type":"Answer","text":"Na quinta-feira, 10 de dezembro de 2026, no horário de Brasília: às 10h para quem está na lista de prioridade e ao meio-dia para todo mundo."}},{"@type":"Question","name":"Até quando vale o valor de 2026?","acceptedAnswer":{"@type":"Answer","text":"Até segunda-feira, 21 de dezembro de 2026, às 23h59. Não existe prorrogação: o Lote Zero não vira, ele fecha e não volta."}},{"@type":"Question","name":"Quais são as cidades, as datas e os locais em 2027?","acceptedAnswer":{"@type":"Answer","text":"São 8 edições. Imersões aos sábados: Balneário Camboriú (10/04, Riviera Convention Center), Rio de Janeiro (17/04), Belo Horizonte (15/05), Curitiba (19/06, Museu Oscar Niemeyer), Belém (18/09), Porto Alegre (06/11, Hotel Deville Prime) e Goiânia (20/11, Castro's Park Hotel). O Congresso Nacional acontece em Brasília, de 26 a 28 de agosto, no Centro de Convenções Ulysses Guimarães, com a NB Run no domingo, 29 de agosto. Os locais de Rio de Janeiro, Belo Horizonte e Belém serão anunciados assim que confirmados."}},{"@type":"Question","name":"Qual é a diferença entre a Imersão e o Congresso Nacional?","acceptedAnswer":{"@type":"Answer","text":"A Imersão é um sábado inteiro, das 9h às 21h, em plenária única, com Bag Experience e certificado de participação. O Congresso Nacional, em Brasília, tem três dias, três módulos (Plenária Principal, Nutrição Esportiva e NB Universitário), exposição e Hall da Fama."}},{"@type":"Question","name":"Como faço a minha inscrição?","acceptedAnswer":{"@type":"Answer","text":"A partir da abertura do Lote Zero, cada edição tem um botão de inscrição nesta página. O pagamento é feito pela Hotmart, e a confirmação chega no seu e-mail."}},{"@type":"Question","name":"Entrar na lista de prioridade tem custo?","acceptedAnswer":{"@type":"Answer","text":"Não. A lista é gratuita e não compromete você a nada. Ela garante que o link do Lote Zero chegue primeiro para você."}},{"@type":"Question","name":"Qual é o tema do Nutrição Brasil 2027?","acceptedAnswer":{"@type":"Answer","text":"O corpo que vive mais: hormonal, intestinal e muscular. Uma abordagem integrada sobre saúde da mulher, longevidade e saúde mental."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nutricaobrasil.com.br/#org","name":"Nutrição Brasil","url":"https://www.nutricaobrasil.com.br/","logo":"https://res.cloudinary.com/dlzrfhwin/image/upload/v1775583229/nb_logotipo_hor_01_oet53j.png","description":"O maior evento de nutrição do Brasil, realizado desde 2014. Um evento Science Play.","foundingDate":"2014","parentOrganization":{"@type":"Organization","name":"Science Play"},"sameAs":["https://www.instagram.com/nutricaobrasiloficial"],"contactPoint":{"@type":"ContactPoint","telephone":"+55-61-99831-8817","contactType":"customer service","availableLanguage":"Portuguese"}},{"@type":"WebSite","@id":"https://www.nutricaobrasil.com.br/#site","url":"https://www.nutricaobrasil.com.br/","name":"Nutrição Brasil","inLanguage":"pt-BR","publisher":{"@id":"https://www.nutricaobrasil.com.br/#org"}},{"@type":"WebPage","@id":"https://www.nutricaobrasil.com.br/#page","url":"https://www.nutricaobrasil.com.br/","name":"Nutrição Brasil 2027 · Lote Zero: 8 edições pelo valor de 2026","isPartOf":{"@id":"https://www.nutricaobrasil.com.br/#site"},"about":{"@id":"https://www.nutricaobrasil.com.br/#org"},"inLanguage":"pt-BR","primaryImageOfPage":"https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg","dateModified":"2026-12-09"},{"@type":"ItemList","name":"Calendário Nutrição Brasil 2027","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bc"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-rj"}},{"@type":"ListItem","position":3,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bh"}},{"@type":"ListItem","position":4,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-cwb"}},{"@type":"ListItem","position":5,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bsb"}},{"@type":"ListItem","position":6,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-bel"}},{"@type":"ListItem","position":7,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-poa"}},{"@type":"ListItem","position":8,"item":{"@id":"https://www.nutricaobrasil.com.br/#evento-gyn"}}]},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bc","name":"Nutrição Brasil 2027 · Imersão Balneário Camboriú","description":"Imersão de um dia do Nutrição Brasil em Balneário Camboriú, SC, no sábado, 10 de abril de 2027. Tema: O corpo que vive mais.","startDate":"2027-04-10","endDate":"2027-04-10","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Riviera Convention Center","address":{"@type":"PostalAddress","addressLocality":"Balneário Camboriú","addressRegion":"SC","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bc","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-rj","name":"Nutrição Brasil 2027 · Imersão Rio de Janeiro","description":"Imersão de um dia do Nutrição Brasil em Rio de Janeiro, RJ, no sábado, 17 de abril de 2027. Tema: O corpo que vive mais.","startDate":"2027-04-17","endDate":"2027-04-17","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Rio de Janeiro, RJ","address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-rj","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bh","name":"Nutrição Brasil 2027 · Imersão Belo Horizonte","description":"Imersão de um dia do Nutrição Brasil em Belo Horizonte, MG, no sábado, 15 de maio de 2027. Tema: O corpo que vive mais.","startDate":"2027-05-15","endDate":"2027-05-15","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Belo Horizonte, MG","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bh","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-cwb","name":"Nutrição Brasil 2027 · Imersão Curitiba","description":"Imersão de um dia do Nutrição Brasil em Curitiba, PR, no sábado, 19 de junho de 2027. Tema: O corpo que vive mais.","startDate":"2027-06-19","endDate":"2027-06-19","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museu Oscar Niemeyer","address":{"@type":"PostalAddress","addressLocality":"Curitiba","addressRegion":"PR","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-cwb","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bsb","name":"Nutrição Brasil 2027 · Congresso Nacional em Brasília","description":"Congresso Nacional do Nutrição Brasil, de 26 a 28 de agosto de 2027, no Centro de Convenções Ulysses Guimarães, em Brasília, com Plenária Principal, Nutrição Esportiva, NB Universitário, exposição e Hall da Fama. Tema: O corpo que vive mais.","startDate":"2027-08-26","endDate":"2027-08-28","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro de Convenções Ulysses Guimarães","address":{"@type":"PostalAddress","addressLocality":"Brasília","addressRegion":"DF","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bsb","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bel","name":"Nutrição Brasil 2027 · Imersão Belém","description":"Imersão de um dia do Nutrição Brasil em Belém, PA, no sábado, 18 de setembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-09-18","endDate":"2027-09-18","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Belém, PA","address":{"@type":"PostalAddress","addressLocality":"Belém","addressRegion":"PA","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-bel","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-poa","name":"Nutrição Brasil 2027 · Imersão Porto Alegre","description":"Imersão de um dia do Nutrição Brasil em Porto Alegre, RS, no sábado, 6 de novembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-11-06","endDate":"2027-11-06","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Hotel Deville Prime","address":{"@type":"PostalAddress","addressLocality":"Porto Alegre","addressRegion":"RS","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-poa","inLanguage":"pt-BR"},{"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-gyn","name":"Nutrição Brasil 2027 · Imersão Goiânia","description":"Imersão de um dia do Nutrição Brasil em Goiânia, GO, no sábado, 20 de novembro de 2027. Tema: O corpo que vive mais.","startDate":"2027-11-20","endDate":"2027-11-20","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Castro's Park Hotel","address":{"@type":"PostalAddress","addressLocality":"Goiânia","addressRegion":"GO","addressCountry":"BR"}},"image":["https://www.nutricaobrasil.com.br/assets/lz27/palco.jpg"],"organizer":{"@id":"https://www.nutricaobrasil.com.br/#org"},"url":"https://www.nutricaobrasil.com.br/#edicao-gyn","inLanguage":"pt-BR"},{"@type":"FAQPage","@id":"https://www.nutricaobrasil.com.br/#faq","mainEntity":[{"@type":"Question","name":"O que é o Lote Zero do Nutrição Brasil 2027?","acceptedAnswer":{"@type":"Answer","text":"É a janela de 10 a 21 de dezembro de 2026 em que qualquer edição de 2027 pode ser garantida pelo valor de 2026. É o menor valor que o Nutrição Brasil 2027 vai ter. Depois dele, o valor só sobe."}},{"@type":"Question","name":"Quando o Lote Zero abre?","acceptedAnswer":{"@type":"Answer","text":"Na quinta-feira, 10 de dezembro de 2026, no horário de Brasília: às 10h para quem está na lista de prioridade e ao meio-dia para todo mundo."}},{"@type":"Question","name":"Até quando vale o valor de 2026?","acceptedAnswer":{"@type":"Answer","text":"Até segunda-feira, 21 de dezembro de 2026, às 23h59. Não existe prorrogação: o Lote Zero não vira, ele fecha e não volta."}},{"@type":"Question","name":"Quais são as cidades, as datas e os locais em 2027?","acceptedAnswer":{"@type":"Answer","text":"São 8 edições. Imersões aos sábados: Balneário Camboriú (10/04, Riviera Convention Center), Rio de Janeiro (17/04), Belo Horizonte (15/05), Curitiba (19/06, Museu Oscar Niemeyer), Belém (18/09), Porto Alegre (06/11, Hotel Deville Prime) e Goiânia (20/11, Castro's Park Hotel). O Congresso Nacional acontece em Brasília, de 26 a 28 de agosto, no Centro de Convenções Ulysses Guimarães, com a NB Run no domingo, 29 de agosto. Os locais de Rio de Janeiro, Belo Horizonte e Belém serão anunciados assim que confirmados."}},{"@type":"Question","name":"Qual é a diferença entre a Imersão e o Congresso Nacional?","acceptedAnswer":{"@type":"Answer","text":"A Imersão é um sábado inteiro, das 9h às 21h, em plenária única, com Bag Experience e certificado de participação. O Congresso Nacional, em Brasília, tem três dias, três módulos (Plenária Principal, Nutrição Esportiva e NB Universitário), exposição e Hall da Fama."}},{"@type":"Question","name":"Como faço a minha inscrição?","acceptedAnswer":{"@type":"Answer","text":"A partir da abertura do Lote Zero, cada edição tem um botão de inscrição nesta página. O pagamento é feito pela Hotmart, à vista (Pix, boleto ou cartão) ou em até 12x no cartão de crédito. A confirmação chega no seu e-mail."}},{"@type":"Question","name":"Entrar na lista de prioridade tem custo?","acceptedAnswer":{"@type":"Answer","text":"Não. A lista é gratuita e não compromete você a nada. Ela garante que o link do Lote Zero chegue primeiro para você."}},{"@type":"Question","name":"Qual é o tema do Nutrição Brasil 2027?","acceptedAnswer":{"@type":"Answer","text":"O corpo que vive mais: hormonal, intestinal e muscular. Uma abordagem integrada sobre saúde da mulher, longevidade e saúde mental."}}]}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8Y2HLCV0V0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-8Y2HLCV0V0');</script>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','460696430970324');fbq('track','PageView');</script>
@@ -609,11 +624,12 @@ var LZ={
 <div class="cdc" data-cdc aria-hidden="true"><div><b data-u="d">00</b><span>dias</span></div><div><b data-u="h">00</b><span>horas</span></div><div><b data-u="m">00</b><span>min</span></div><div><b data-u="s">00</b><span>seg</span></div></div>
 </div>
 <ul class="bk-v" aria-label="Valores do Lote Zero">
-<li><span>Imersões<small>7 cidades</small></span><b data-preco="imersao"></b></li>
-<li><span>Plenária Principal<small>Brasília</small></span><b data-preco="plenaria"></b></li>
-<li><span>Nutrição Esportiva<small>Brasília</small></span><b data-preco="esportiva"></b></li>
-<li><span>NB Universitário<small>Brasília</small></span><b data-preco="universitario"></b></li>
+<li><span>Imersões<small>7 cidades</small></span><b data-preco="imersao"></b> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="imersao"></i>*</i></li>
+<li><span>Plenária Principal<small>Brasília</small></span><b data-preco="plenaria"></b> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="plenaria"></i>*</i></li>
+<li><span>Nutrição Esportiva<small>Brasília</small></span><b data-preco="esportiva"></b> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="esportiva"></i>*</i></li>
+<li><span>NB Universitário<small>Brasília</small></span><b data-preco="universitario"></b> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="universitario"></i>*</i></li>
 </ul>
+<p class="bk-n">À vista: Pix, boleto ou cartão em 1x. *O valor parcelado no cartão tem acréscimo.</p>
 <a class="btn" href="#edicoes" data-ev="bk_comprar">Escolher minha edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div>
 </div>
@@ -646,7 +662,7 @@ var LZ={
 </ol>
 <ol class="ps so-aberto">
 <li class="rv" style="--i:0"><span class="n">1</span><div><h3>Escolha a edição</h3><p>Sete imersões aos sábados ou o Congresso Nacional em Brasília. São 8 datas em 2027.</p></div></li>
-<li class="rv" style="--i:1"><span class="n">2</span><div><h3>Garanta o valor de 2026</h3><p>A inscrição é feita pela Hotmart, no botão da edição que você escolher.</p></div></li>
+<li class="rv" style="--i:1"><span class="n">2</span><div><h3>Garanta o valor de 2026</h3><p>A inscrição é feita pela Hotmart, no botão da edição que você escolher. À vista ou em até 12x no cartão.</p></div></li>
 <li class="rv" style="--i:2"><span class="n">3</span><div><h3>Receba a confirmação</h3><p>Ela chega no seu e-mail, e o seu lugar em 2027 fica garantido.</p></div></li>
 <li class="rv" style="--i:3"><span class="n">4</span><div><h3>O lote fecha</h3><p><span class="pzt">Segunda, 21/12, às 23h59.</span> O Lote Zero não vira. Ele fecha e não volta.</p></div></li>
 </ol>
@@ -672,7 +688,7 @@ var LZ={
 <p class="ed-loc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Riviera Convention Center</span></p>
 <p class="ed-h">A primeira imersão do ano abre 2027.</p>
 <div class="ed-f">
-<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
+<div class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="imersao"></i>*</i></div>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="bc">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 <a class="ed-buy so-aberto" data-ck="bc" data-pick="bc" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div>
@@ -687,7 +703,7 @@ var LZ={
 <p class="ed-loc nd"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Local a definir</span></p>
 <p class="ed-h">A primeira turma carioca.</p>
 <div class="ed-f">
-<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
+<div class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="imersao"></i>*</i></div>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="rj">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 <a class="ed-buy so-aberto" data-ck="rj" data-pick="rj" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div>
@@ -702,7 +718,7 @@ var LZ={
 <p class="ed-loc nd"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Local a definir</span></p>
 <p class="ed-h">A volta a Minas depois da edição de 2026.</p>
 <div class="ed-f">
-<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
+<div class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="imersao"></i>*</i></div>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="bh">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 <a class="ed-buy so-aberto" data-ck="bh" data-pick="bh" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div>
@@ -717,7 +733,7 @@ var LZ={
 <p class="ed-loc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Museu Oscar Niemeyer · Museu do Olho</span></p>
 <p class="ed-h">A estreia do Nutrição Brasil no Paraná.</p>
 <div class="ed-f">
-<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
+<div class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="imersao"></i>*</i></div>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="cwb">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 <a class="ed-buy so-aberto" data-ck="cwb" data-pick="cwb" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div>
@@ -736,9 +752,9 @@ var LZ={
 </div>
 <div class="bsb-b">
 <ul class="ed-l">
-<li><span><b>Plenária Principal</b><small>O palco central do Congresso Nacional</small></span><em class="so-aberto" data-preco="plenaria"></em><a class="mini so-aberto" data-ck="bsb_plenaria" data-pick="bsb" href="#lista"><span>Garantir</span></a></li>
-<li><span><b>Nutrição Esportiva</b><small>A plenária de nutrição esportiva e performance</small></span><em class="so-aberto" data-preco="esportiva"></em><a class="mini so-aberto" data-ck="bsb_esportiva" data-pick="bsb" href="#lista"><span>Garantir</span></a></li>
-<li><span><b>NB Universitário</b><small>A plenária exclusiva para estudantes</small></span><em class="so-aberto" data-preco="universitario"></em><a class="mini so-aberto" data-ck="bsb_universitario" data-pick="bsb" href="#lista"><span>Garantir</span></a></li>
+<li><span><b>Plenária Principal</b><small>O palco central do Congresso Nacional</small></span><div class="vl so-aberto"><em data-preco="plenaria"></em> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="plenaria"></i>*</i></div><a class="mini so-aberto" data-ck="bsb_plenaria" data-pick="bsb" href="#lista"><span>Garantir</span></a></li>
+<li><span><b>Nutrição Esportiva</b><small>A plenária de nutrição esportiva e performance</small></span><div class="vl so-aberto"><em data-preco="esportiva"></em> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="esportiva"></i>*</i></div><a class="mini so-aberto" data-ck="bsb_esportiva" data-pick="bsb" href="#lista"><span>Garantir</span></a></li>
+<li><span><b>NB Universitário</b><small>A plenária exclusiva para estudantes</small></span><div class="vl so-aberto"><em data-preco="universitario"></em> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="universitario"></i>*</i></div><a class="mini so-aberto" data-ck="bsb_universitario" data-pick="bsb" href="#lista"><span>Garantir</span></a></li>
 </ul>
 <p class="ed-run"><time datetime="2027-08-29">Domingo, 29/08</time> · NB Run, a corrida de rua do Nutrição Brasil, com inscrição à parte</p>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="bsb">Quero Brasília 2027 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
@@ -754,7 +770,7 @@ var LZ={
 <p class="ed-loc nd"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Local a definir</span></p>
 <p class="ed-h">A Amazônia no calendário nacional da nutrição.</p>
 <div class="ed-f">
-<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
+<div class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="imersao"></i>*</i></div>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="bel">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 <a class="ed-buy so-aberto" data-ck="bel" data-pick="bel" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div>
@@ -769,7 +785,7 @@ var LZ={
 <p class="ed-loc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Hotel Deville Prime</span></p>
 <p class="ed-h">Uma história que vem desde 2014.</p>
 <div class="ed-f">
-<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
+<div class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="imersao"></i>*</i></div>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="poa">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 <a class="ed-buy so-aberto" data-ck="poa" data-pick="poa" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div>
@@ -784,12 +800,13 @@ var LZ={
 <p class="ed-loc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Castro's Park Hotel</span></p>
 <p class="ed-h">A imersão que fecha o ano.</p>
 <div class="ed-f">
-<p class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b></p>
+<div class="ed-p so-aberto"><span>Lote Zero · valor de 2026</span><b data-preco="imersao"></b> <i class="av">à vista</i> <i class="pc">ou <i data-parcela="imersao"></i>*</i></div>
 <a class="ed-a so-naoaberto" href="#lista" data-pick="gyn">Quero esta edição <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 <a class="ed-buy so-aberto" data-ck="gyn" data-pick="gyn" href="#lista"><span>Garantir meu valor de 2026</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div>
 </div></article>
 </div>
+<p class="nota so-aberto rv">À vista: Pix, boleto ou cartão em 1x. *O valor parcelado no cartão tem acréscimo.</p>
 <p class="nota rv">Rio de Janeiro, Belo Horizonte e Belém terão o local anunciado assim que confirmado.</p>
 </div>
 </section>
@@ -811,7 +828,7 @@ var LZ={
 <li>Certificado de participação</li>
 </ul>
 <div class="fmt-f">
-<p>Balneário Camboriú, Rio de Janeiro, Belo Horizonte, Curitiba, Belém, Porto Alegre e Goiânia.<span class="so-aberto"> No Lote Zero: <b data-preco="imersao"></b></span></p>
+<p>Balneário Camboriú, Rio de Janeiro, Belo Horizonte, Curitiba, Belém, Porto Alegre e Goiânia.<span class="so-aberto"> No Lote Zero: <b data-preco="imersao"></b> à vista ou em até 12x no cartão.</span></p>
 <a class="ed-a" href="#edicoes" data-ev="fmt_imersao">Ver as datas <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div>
 </div>
@@ -828,7 +845,7 @@ var LZ={
 <li>NB Run no domingo, 29/08, com inscrição à parte</li>
 </ul>
 <div class="fmt-f">
-<p>Centro de Convenções Ulysses Guimarães.<span class="so-aberto"> No Lote Zero, a partir de <b data-preco="universitario"></b></span></p>
+<p>Centro de Convenções Ulysses Guimarães.<span class="so-aberto"> No Lote Zero: de <b data-preco="universitario"></b> a <b data-preco="plenaria"></b>, conforme o módulo.</span></p>
 <a class="ed-a" href="#edicao-bsb" data-ev="fmt_congresso">Ver Brasília <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 </div>
 </div>
@@ -881,9 +898,10 @@ var LZ={
 <details class="fq rv"><summary><h3>O que é o Lote Zero do Nutrição Brasil 2027?</h3><i aria-hidden="true"></i></summary><p>É a janela de 10 a 21 de dezembro de 2026 em que qualquer edição de 2027 pode ser garantida pelo valor de 2026. É o menor valor que o Nutrição Brasil 2027 vai ter. Depois dele, o valor só sobe.</p></details>
 <details class="fq rv"><summary><h3>Quando o Lote Zero abre?</h3><i aria-hidden="true"></i></summary><p>Na quinta-feira, 10 de dezembro de 2026, no horário de Brasília: às 10h para quem está na lista de prioridade e ao meio-dia para todo mundo.</p></details>
 <details class="fq rv"><summary><h3>Até quando vale o valor de 2026?</h3><i aria-hidden="true"></i></summary><p>Até segunda-feira, 21 de dezembro de 2026, às 23h59. Não existe prorrogação: o Lote Zero não vira, ele fecha e não volta.</p></details>
+<details class="fq rv so-aberto"><summary><h3>Quais são os valores do Lote Zero?</h3><i aria-hidden="true"></i></summary><p>Imersões: <b data-preco="imersao"></b> à vista ou <span data-parcela="imersao"></span>. No Congresso Nacional, em Brasília: Plenária Principal por <b data-preco="plenaria"></b> ou <span data-parcela="plenaria"></span>, Nutrição Esportiva por <b data-preco="esportiva"></b> ou <span data-parcela="esportiva"></span> e NB Universitário, para estudantes, por <b data-preco="universitario"></b> ou <span data-parcela="universitario"></span>. O valor à vista pode ser pago no Pix, no boleto ou no cartão. O valor parcelado no cartão tem acréscimo. Esses valores valem até segunda-feira, 21 de dezembro de 2026, às 23h59.</p></details>
 <details class="fq rv"><summary><h3>Quais são as cidades, as datas e os locais em 2027?</h3><i aria-hidden="true"></i></summary><p>São 8 edições. Imersões aos sábados: Balneário Camboriú (10/04, Riviera Convention Center), Rio de Janeiro (17/04), Belo Horizonte (15/05), Curitiba (19/06, Museu Oscar Niemeyer), Belém (18/09), Porto Alegre (06/11, Hotel Deville Prime) e Goiânia (20/11, Castro's Park Hotel). O Congresso Nacional acontece em Brasília, de 26 a 28 de agosto, no Centro de Convenções Ulysses Guimarães, com a NB Run no domingo, 29 de agosto. Os locais de Rio de Janeiro, Belo Horizonte e Belém serão anunciados assim que confirmados.</p></details>
 <details class="fq rv"><summary><h3>Qual é a diferença entre a Imersão e o Congresso Nacional?</h3><i aria-hidden="true"></i></summary><p>A Imersão é um sábado inteiro, das 9h às 21h, em plenária única, com Bag Experience e certificado de participação. O Congresso Nacional, em Brasília, tem três dias, três módulos (Plenária Principal, Nutrição Esportiva e NB Universitário), exposição e Hall da Fama.</p></details>
-<details class="fq rv"><summary><h3>Como faço a minha inscrição?</h3><i aria-hidden="true"></i></summary><p>A partir da abertura do Lote Zero, cada edição tem um botão de inscrição nesta página. O pagamento é feito pela Hotmart, e a confirmação chega no seu e-mail.</p></details>
+<details class="fq rv"><summary><h3>Como faço a minha inscrição?</h3><i aria-hidden="true"></i></summary><p>A partir da abertura do Lote Zero, cada edição tem um botão de inscrição nesta página. O pagamento é feito pela Hotmart, à vista (Pix, boleto ou cartão) ou em até 12x no cartão de crédito. A confirmação chega no seu e-mail.</p></details>
 <details class="fq rv"><summary><h3>Entrar na lista de prioridade tem custo?</h3><i aria-hidden="true"></i></summary><p>Não. A lista é gratuita e não compromete você a nada. Ela garante que o link do Lote Zero chegue primeiro para você.</p></details>
 <details class="fq rv"><summary><h3>Qual é o tema do Nutrição Brasil 2027?</h3><i aria-hidden="true"></i></summary><p>O corpo que vive mais: hormonal, intestinal e muscular. Uma abordagem integrada sobre saúde da mulher, longevidade e saúde mental.</p></details>
 </div>
@@ -911,6 +929,7 @@ var LZ={
 <div class="cdc rv so-naofim" data-cdc aria-hidden="true"><div><b data-u="d">00</b><span>dias</span></div><div><b data-u="h">00</b><span>horas</span></div><div><b data-u="m">00</b><span>min</span></div><div><b data-u="s">00</b><span>seg</span></div></div>
 <p class="cdq rv so-naofim"><span data-tx="cdl">Abre em</span> · <span data-tx="cdq">quinta, 10/12, às 10h</span></p>
 <a class="btn rv so-breve" href="#lista" data-ev="fecho">Quero entrar na lista de prioridade</a>
+<p class="fim-v rv so-aberto">Imersões por <b data-preco="imersao"></b>. Brasília de <b data-preco="universitario"></b> a <b data-preco="plenaria"></b>. À vista ou em até 12x no cartão.</p>
 <a class="btn rv so-aberto" href="#edicoes" data-ev="fecho_comprar">Garantir meu valor de 2026</a>
 <a class="btn rv so-fim" href="#lista" data-ev="fecho_proximo">Quero ser avisada do próximo lote</a>
 </div>
@@ -1084,6 +1103,8 @@ function glifo(el,seed,cor,n){
 
   /* valores e links da venda */
   $$('[data-preco]').forEach(function(e){e.textContent=LZ.preco[e.getAttribute('data-preco')]||'';});
+  $$('[data-parcela]').forEach(function(e){e.textContent=(LZ.parcela||{})[e.getAttribute('data-parcela')]||'';});
+  $$('.pc').forEach(function(p){var x=$('[data-parcela]',p);if(x&&!x.textContent)p.style.display='none';});
   cks.forEach(function(a){
     var k=a.getAttribute('data-ck'),u=LZ.checkout[k],lab=$('span',a);a.setAttribute('data-rot',lab.textContent);
     if(u){var P=function(n,d){return n+'='+encodeURIComponent(lzUtm(n)||d);};

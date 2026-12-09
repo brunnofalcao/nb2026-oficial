@@ -23,24 +23,27 @@ var LZ={
   abre:"2026-12-10T12:00:00-03:00",         // todo mundo
   fecha:"2026-12-21T23:59:59-03:00",
   checkout:{
-    bc:"https://pay.hotmart.com/N108873223U?checkoutMode=10",                 // ID 9200794
-    rj:"https://pay.hotmart.com/U108873328G?checkoutMode=10",                 // ID 9200872
-    bh:"https://pay.hotmart.com/I108873445S?checkoutMode=10",                 // ID 9200963
-    cwb:"https://pay.hotmart.com/X108873523I?checkoutMode=10",                // ID 9201023
-    bel:"https://pay.hotmart.com/A108873588A?checkoutMode=10",                // ID 9201065
-    poa:"https://pay.hotmart.com/I108873667Q?checkoutMode=10",                // ID 9201119
-    gyn:"https://pay.hotmart.com/C108873761P?checkoutMode=10",                // ID 9201184
-    bsb_plenaria:"https://pay.hotmart.com/K108872953K?checkoutMode=10",       // ID 9200604
-    bsb_esportiva:"https://pay.hotmart.com/P108873835B?checkoutMode=10",      // ID 9201237
-    bsb_universitario:"https://pay.hotmart.com/Y108873900Q?checkoutMode=10"   // ID 9201281
+    bc:"https://pay.hotmart.com/N108873223U?off=8vy975e7",                 // ID 9200794
+    rj:"https://pay.hotmart.com/U108873328G?off=vzl8r1vl",                 // ID 9200872
+    bh:"https://pay.hotmart.com/I108873445S?off=hucpqk1c",                 // ID 9200963
+    cwb:"https://pay.hotmart.com/X108873523I?off=sxpzx27i",                // ID 9201023
+    bel:"https://pay.hotmart.com/A108873588A?off=jdkkfctx",                // ID 9201065
+    poa:"https://pay.hotmart.com/I108873667Q?off=cdgmbemj",                // ID 9201119
+    gyn:"https://pay.hotmart.com/C108873761P?off=tspz87od",                // ID 9201184
+    bsb_plenaria:"https://pay.hotmart.com/K108872953K?off=e6zf3uhz",       // ID 9200604
+    bsb_esportiva:"https://pay.hotmart.com/P108873835B?off=5lnu9k23",      // ID 9201237
+    bsb_universitario:"https://pay.hotmart.com/Y108873900Q?off=i4f1d2ra"   // ID 9201281
   },
-  preco:{imersao:"R$ 497",plenaria:"R$ 397",esportiva:"R$ 277",universitario:"R$ 97"}
+  preco:{imersao:"R$ 497",plenaria:"R$ 397",esportiva:"R$ 277",universitario:"R$ 97"},        // valor à vista
+  parcela:{imersao:"12x de R$ 51,40",plenaria:"12x de R$ 41,06",esportiva:"12x de R$ 28,65",universitario:"12x de R$ 10,03"}   // cartão, como no checkout
 };
 ```
 
-Os 10 links da Hotmart foram cadastrados em 09/12/2026 e conferidos um a um (produto, data, local e lote). Sem nenhum link, a página não entra em modo de venda: o formulário continua no ar.
+Os 10 links da Hotmart foram trocados em 09/12/2026, às 17h40, pelos links com o código da oferta (`off=`), e conferidos um a um: produto, valor à vista, parcela, data, local e lote. Sem nenhum link, a página não entra em modo de venda: o formulário continua no ar.
 
-**Atenção ao valor.** `preco` é o que o site mostra; quem cobra é o lote na Hotmart. Em 09/12, às 15h45, os dez checkouts cobravam R$ 597 (imersões), R$ 497 (Plenária Principal), R$ 347 (Nutrição Esportiva) e R$ 147 (NB Universitário), acima do Lote Zero combinado (R$ 497, 397, 277 e 97). O valor do lote precisa ser acertado na Hotmart antes da abertura; o link não muda.
+**O link precisa ter o `off=`.** O link do produto sem esse código abre a oferta padrão, que em 09/12 cobrava a tabela da pré-venda 2027 (na Plenária Principal, R$ 497 em vez de R$ 397). Qualquer link novo que entrar no site, em e-mail ou em WhatsApp tem que vir com o `off=` do Lote Zero.
+
+**Valores na tela.** `preco` é o valor à vista e `parcela` é o parcelamento em 12x no cartão, do jeito que aparecem no checkout. O site mostra o valor à vista em destaque e a parcela logo abaixo, com a nota "O valor parcelado no cartão tem acréscimo". Se o valor mudar na Hotmart, os dois campos precisam mudar juntos. Todos os valores da página (barra do topo, cards, formatos, perguntas e fechamento) leem desses dois campos.
 
 ## Como a página muda de modo (sozinha, pelo horário de Brasília)
 
@@ -48,7 +51,7 @@ Os 10 links da Hotmart foram cadastrados em 09/12/2026 e conferidos um a um (pro
 |---|---|
 | Até 10/12, 9h59 | Lista de prioridade (formulário) e contagem para a abertura. Sem valor na tela |
 | 10/12, das 10h ao meio-dia | Venda aberta para quem chega pelo link da lista (e-mail ou WhatsApp) ou já entrou na lista neste aparelho. Para os demais: formulário, e quem entra na lista tem a venda liberada na hora, sem sair da página |
-| 10/12, meio-dia, até 21/12, 23h59 | Venda para todo mundo: valor e botão em cada edição, barra com a contagem e os quatro valores |
+| 10/12, meio-dia, até 21/12, 23h59 | Venda para todo mundo: valor à vista, parcela e botão em cada edição, barra com a contagem e os quatro valores |
 | A partir de 22/12, 0h | "O Lote Zero fechou" e lista do próximo lote (conversão `lz27-proximo-lote`) |
 
 Quem é "da lista": link com `utm_source=email` ou `utm_source=whatsapp` (ou `utm_medium=rdstation` / `crm`), link com `?lista=1`, ou quem já enviou o formulário neste aparelho. Os e-mails já agendados (que apontam para `/lotezero` com `utm_source=email`) funcionam sem alteração.
