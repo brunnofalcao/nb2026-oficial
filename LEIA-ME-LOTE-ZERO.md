@@ -22,12 +22,25 @@ var LZ={
   abre_lista:"2026-12-10T10:00:00-03:00",   // lista de prioridade
   abre:"2026-12-10T12:00:00-03:00",         // todo mundo
   fecha:"2026-12-21T23:59:59-03:00",
-  checkout:{bc:"",rj:"",bh:"",cwb:"",bel:"",poa:"",gyn:"",bsb_plenaria:"",bsb_esportiva:"",bsb_universitario:""},
+  checkout:{
+    bc:"https://pay.hotmart.com/N108873223U?checkoutMode=10",                 // ID 9200794
+    rj:"https://pay.hotmart.com/U108873328G?checkoutMode=10",                 // ID 9200872
+    bh:"https://pay.hotmart.com/I108873445S?checkoutMode=10",                 // ID 9200963
+    cwb:"https://pay.hotmart.com/X108873523I?checkoutMode=10",                // ID 9201023
+    bel:"https://pay.hotmart.com/A108873588A?checkoutMode=10",                // ID 9201065
+    poa:"https://pay.hotmart.com/I108873667Q?checkoutMode=10",                // ID 9201119
+    gyn:"https://pay.hotmart.com/C108873761P?checkoutMode=10",                // ID 9201184
+    bsb_plenaria:"https://pay.hotmart.com/K108872953K?checkoutMode=10",       // ID 9200604
+    bsb_esportiva:"https://pay.hotmart.com/P108873835B?checkoutMode=10",      // ID 9201237
+    bsb_universitario:"https://pay.hotmart.com/Y108873900Q?checkoutMode=10"   // ID 9201281
+  },
   preco:{imersao:"R$ 497",plenaria:"R$ 397",esportiva:"R$ 277",universitario:"R$ 97"}
 };
 ```
 
-**Falta preencher `checkout`** com os 10 links da Hotmart (7 imersões e os 3 módulos de Brasília). Sem nenhum link, a página não entra em modo de venda: o formulário continua no ar.
+Os 10 links da Hotmart foram cadastrados em 09/12/2026 e conferidos um a um (produto, data, local e lote). Sem nenhum link, a página não entra em modo de venda: o formulário continua no ar.
+
+**Atenção ao valor.** `preco` é o que o site mostra; quem cobra é o lote na Hotmart. Em 09/12, às 15h45, os dez checkouts cobravam R$ 597 (imersões), R$ 497 (Plenária Principal), R$ 347 (Nutrição Esportiva) e R$ 147 (NB Universitário), acima do Lote Zero combinado (R$ 497, 397, 277 e 97). O valor do lote precisa ser acertado na Hotmart antes da abertura; o link não muda.
 
 ## Como a página muda de modo (sozinha, pelo horário de Brasília)
 
@@ -42,7 +55,7 @@ Quem é "da lista": link com `utm_source=email` ou `utm_source=whatsapp` (ou `ut
 
 Edição sem link de pagamento, com o lote aberto: o botão vira "Quero o link desta edição" e leva ao formulário, com a edição marcada.
 
-Para conferir cada modo antes da hora: `/?modo=breve`, `/?modo=janela`, `/?modo=aberto`, `/?modo=fim`.
+Para conferir cada modo antes da hora, só no endereço de prévia (vercel.app): `/?modo=breve`, `/?modo=janela`, `/?modo=aberto`, `/?modo=fim`. No domínio oficial o parâmetro é ignorado, para ninguém abrir a venda antes da hora nem depois do fechamento.
 Para pré-selecionar a edição no formulário: `/?edicao=bc`, `rj`, `bh`, `cwb`, `bsb`, `bel`, `poa`, `gyn`.
 
 ## Links de compra e origem da venda
