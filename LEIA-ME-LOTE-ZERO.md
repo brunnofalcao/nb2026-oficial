@@ -61,6 +61,22 @@ Edição sem link de pagamento, com o lote aberto: o botão vira "Quero o link d
 Para conferir cada modo antes da hora, só no endereço de prévia (vercel.app): `/?modo=breve`, `/?modo=janela`, `/?modo=aberto`, `/?modo=fim`. No domínio oficial o parâmetro é ignorado, para ninguém abrir a venda antes da hora nem depois do fechamento.
 Para pré-selecionar a edição no formulário: `/?edicao=bc`, `rj`, `bh`, `cwb`, `bsb`, `bel`, `poa`, `gyn`.
 
+## Destaques do pacote, Hall da Fama e marcas (09/12/2026)
+
+Entraram para reforçar o tamanho do evento enquanto a programação de 2027 não é divulgada. Valem em qualquer modo da página.
+
+- **Cards das imersões:** "Sábado · das 9h às 21h" e três selos: +10 palestras, Bag Experience, Coffee break.
+- **Card de Brasília:** números da edição 2026 (42 palestrantes, 42 marcas, 5.805 visitantes).
+- **Seção "Dois formatos":** quatro destaques por formato, as 7 cidades com data, os 3 módulos de Brasília e o mural "Marcas que já participaram" de cada formato.
+- **Hall da Fama:** faixa própria com foto da homenagem de 2026 e os 19 nomes por ano (2023 a 2026), com Dr. e Dra.
+- **Pergunta nova:** "A programação de 2027 já foi divulgada?".
+
+Os números vêm do resumo oficial de dados de 2026 (fechado em 16/11/2026). Os nomes do Hall da Fama vêm da página `/hall-da-fama`.
+
+**Logos das marcas.** Ficam em `assets/lz27/m-<marca>.webp` e `.png`, preparados a partir dos arquivos do Cloudinary (pastas `Logos/Empresas` e `Logos/Empresas BSB 2026`): fundo transparente, margens cortadas. Imersões: Nestlé, Rousselot, Prana, Puravida, Tia Sônia, Belive, +Mu, Nude, Bold, Mamba e Liquidz. Brasília: Nestlé, Rousselot, Prana, Puravida, Tia Sônia, Bold, Caffeine Army, Liquidz, Nutrify, Equaliv, Gatorade, Webdiet e Pacco.
+
+**Faltam três logos de Brasília:** BioBalance, Yosen e Optimum Nutrition não estão no Cloudinary. Quando os arquivos chegarem, entram no mural e sai a nota "42 marcas só na edição 2026", que hoje completa a última linha.
+
 ## Links de compra e origem da venda
 
 Cada botão envia à Hotmart as UTMs com que a pessoa chegou (e-mail, WhatsApp, Instagram), para a venda poder ser lida por origem. Quem chega sem UTM vai como `utm_source=site`, `utm_medium=lotezero`, `utm_campaign=lz27`. A edição clicada segue em `sck=site_<edicao>`.
