@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.nutricaobrasil.com.br/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.nutricaobrasil.com.br/goiania</loc><lastmod>2026-09-23</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.nutricaobrasil.com.br/portoalegre</loc><lastmod>2026-09-23</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.nutricaobrasil.com.br/cidades</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.nutricaobrasil.com.br/o-que-e</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/o-que-e</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.nutricaobrasil.com.br/belem</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.nutricaobrasil.com.br/expositores</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.nutricaobrasil.com.br/hall-da-fama</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/expositores</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/hall-da-fama</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.nutricaobrasil.com.br/manual-belem</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.nutricaobrasil.com.br/privacidade</loc><lastmod>2026-09-23</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.nutricaobrasil.com.br/noticias</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/noticias</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.nutricaobrasil.com.br/noticias/brasilia</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.nutricaobrasil.com.br/noticias/belem</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.nutricaobrasil.com.br/noticias/goiania</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -32,4 +32,13 @@
   <url><loc>https://www.nutricaobrasil.com.br/noticias/brasilia/saude-da-mulher-protocolos-proprios</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.nutricaobrasil.com.br/noticias/brasilia/saude-mental-adesao-emagrecimento</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.nutricaobrasil.com.br/noticias/brasilia/tema-central-o-novo-corpo</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/corrida</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/programacao</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/programacao/plenaria-principal</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/programacao/nutricao-esportiva</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/programacao/nb-universitario</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/ingressos</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/expo</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/visitante</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.nutricaobrasil.com.br/golden</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>

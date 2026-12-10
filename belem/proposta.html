@@ -829,7 +829,7 @@ footer.site a:hover{color:var(--cyan)}
       <a href="/hall-da-fama">Hall da Fama</a>
         <a href="/noticias">Notícias</a>
     </nav>
-    <a href="/ingressos" class="topbar-cta" onclick="track_checkout('topbar')">Garantir vaga</a>
+    <a href="/#edicoes" class="topbar-cta" onclick="track_checkout('topbar')">Garantir vaga</a>
     <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -1261,7 +1261,7 @@ footer.site a:hover{color:var(--cyan)}
       <img src="https://email-editor-production.s3.amazonaws.com/images/222578/Science%20Play%20-%20Negativa.png" alt="Science Play" loading="lazy" decoding="async">
     </div>
     <nav class="footer-nav">
-      <a href="/ingressos">Ingressos</a>
+      <a href="/#edicoes">Ingressos</a>
       <a href="/programacao">Programação</a>
       <a href="/cidades">Cidades</a>
       <a href="/corrida" target="_blank" rel="noopener">Corrida</a>
@@ -1287,7 +1287,7 @@ window.addEventListener('scroll',function(){
   lastY=y;
 },{passive:true});
 var nt=document.getElementById('navToggle');if(nt){nt.addEventListener('click',function(){window.location.href='/ingressos'})}
-function track_checkout(origin){try{fbq('track','InitiateCheckout',{content_name:origin});gtag('event','begin_checkout',{origin:origin})}catch(e){}}
+function track_checkout(origin){try{gtag('event','click_cta',{origem:'arquivo2026_'+origin})}catch(e){}}
 function submitLead(){
   var name=document.getElementById('lead-name').value.trim();
   var email=document.getElementById('lead-email').value.trim();

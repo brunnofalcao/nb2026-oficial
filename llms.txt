@@ -1,6 +1,6 @@
 # Nutrição Brasil
 
-> O maior evento de nutrição do Brasil, realizado desde 2014 pela Science Play. Público: nutricionistas, médicos e estudantes da área da saúde. Em 2026 passou por 6 cidades, com 93 palestras, 58 marcas, 5.805 visitantes em Brasília e inscritos de 25 estados e do DF.
+> O maior evento de nutrição do Brasil, realizado desde 2014. Um evento Science Play. Público: nutricionistas, médicos e estudantes da área da saúde. Em 2026 passou por 6 cidades, com 93 palestras, 58 marcas, 5.805 visitantes em Brasília e inscritos de 25 estados e do DF.
 
 ## Calendário 2027 (8 edições)
 - Balneário Camboriú, SC: sábado, 10 de abril de 2027 (imersão), no Riviera Convention Center
@@ -26,13 +26,30 @@ O corpo que vive mais: hormonal, intestinal e muscular. Uma abordagem integrada 
 - Congresso Nacional: 3 dias, em Brasília, com três módulos (Plenária Principal, Nutrição Esportiva e NB Universitário), exposição e Hall da Fama. Em 2026: 42 palestrantes, 42 marcas e 5.805 visitantes.
 - Imersão: 1 dia, um sábado inteiro, das 9h às 21h, com mais de 10 palestras em plenária única, Bag Experience, coffee break e certificado de participação.
 
+## Hall da Fama
+Homenagem anual do Nutrição Brasil, criada em 2023, no palco do Congresso Nacional em Brasília, na semana do Dia do Nutricionista (31 de agosto). 19 nomes de 2023 a 2026:
+- 2026: Dra. Ana Paula Pujol (Balneário Camboriú), Dra. Andréia Naves (São Paulo), Dra. Denise Carreiro (São Paulo), Dra. Rita Castro (Natal), Dra. Samira Lima (Caruaru)
+- 2025: Dra. Alice Pinho (Salvador), Dr. Daniel Cady (Salvador), Dr. Daniel Coimbra (Fortaleza), Dra. Mariane Fazzi (Santos)
+- 2024: Dra. Alessandra Feltre (São Paulo), Dra. Alessandra Luglio (São Paulo), Dra. Andréia Friques (Vitória), Dr. Henrique Freire (Brasília), Dra. Valéria Pascoal (São Paulo)
+- 2023: Dr. Gabriel de Carvalho (Porto Alegre), Dr. Murilo Pereira (Brasília), Dra. Patrícia Davidson (Rio de Janeiro), Dr. Rodolfo Peres (São Paulo), Dra. Roberta Carbonari (São Paulo)
+Novos nomes em 2027, no Congresso Nacional (26 a 28 de agosto, Brasília).
+
+## NB Run
+Corrida de rua oficial do Nutrição Brasil, aberta ao público, em Brasília, no domingo seguinte ao Congresso Nacional, na semana do Dia do Nutricionista. 4.500 corredores em quatro edições (2023 a 2026), 800 em 2026. Em 2026: domingo, 30 de agosto, largada às 7h no Eixão Sul (102 Sul), provas de 5K e 10K, 70% de mulheres e 38% de nutricionistas. Edição 2027: domingo, 29 de agosto. Inscrição própria, separada do congresso. 22 marcas já estiveram na corrida.
+
+## Para marcas (expositores e patrocinadores)
+Congresso Nacional 2027 em Brasília, de 26 a 28 de agosto, no Centro de Convenções Ulysses Guimarães, com exposição, simpósios de marca, lounges, patrocínio e NB Run. Imersões regionais com Bag Experience, balcão e fala no palco. Brasília 2026: 5.805 visitantes, 42 palestrantes, 42 marcas, 2.286.121 visualizações no Instagram oficial em agosto de 2026. Contato comercial: comercial@scienceplay.com.
+
 ## Páginas principais
 - Home, Lote Zero e calendário 2027: https://www.nutricaobrasil.com.br/
 - O que é o Nutrição Brasil: https://www.nutricaobrasil.com.br/o-que-e
-- Notícias: https://www.nutricaobrasil.com.br/noticias
-- Seja expositor: https://www.nutricaobrasil.com.br/expositores
+- Hall da Fama: https://www.nutricaobrasil.com.br/hall-da-fama
+- NB Run: https://www.nutricaobrasil.com.br/corrida
+- Expositores e patrocínio: https://www.nutricaobrasil.com.br/expositores
+- Central de notícias: https://www.nutricaobrasil.com.br/noticias
 
 ## Contato
 - WhatsApp: +55 61 99831-8817
 - Instagram: @nutricaobrasiloficial
-- Realização: Science Play Cursos Ltda, CNPJ 33.612.911/0001-29
+- Comercial: comercial@scienceplay.com
+- Um evento Science Play

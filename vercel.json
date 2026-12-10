@@ -27,6 +27,15 @@
           "value": "public, max-age=2592000, stale-while-revalidate=86400"
         }
       ]
+    },
+    {
+      "source": "/assets/inst/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
     }
   ],
   "redirects": [
@@ -68,6 +77,31 @@
     {
       "source": "/2027",
       "destination": "/#edicoes",
+      "permanent": true
+    },
+    {
+      "source": "/nb-run",
+      "destination": "/corrida",
+      "permanent": true
+    },
+    {
+      "source": "/nbrun",
+      "destination": "/corrida",
+      "permanent": true
+    },
+    {
+      "source": "/seja-expositor",
+      "destination": "/expositores",
+      "permanent": true
+    },
+    {
+      "source": "/expositor",
+      "destination": "/expositores",
+      "permanent": true
+    },
+    {
+      "source": "/patrocinio",
+      "destination": "/expositores",
       "permanent": true
     }
   ],

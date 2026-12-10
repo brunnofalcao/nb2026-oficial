@@ -180,7 +180,7 @@ return true;};</script>
 <a href="/o-que-e" style="color:#c9bcde;font-size:13.5px;font-weight:600;text-decoration:none">O que é</a>
 <a href="/noticias" style="color:#c9bcde;font-size:13.5px;font-weight:600;text-decoration:none">Notícias</a>
 </nav>
-<a href="/#proximas" style="background:#8b5fbf;color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.6px;text-transform:uppercase;padding:12px 22px;border-radius:12px;white-space:nowrap;text-decoration:none">Escolher cidade</a>
+<a href="/#edicoes" style="background:#8b5fbf;color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.6px;text-transform:uppercase;padding:12px 22px;border-radius:12px;white-space:nowrap;text-decoration:none">Escolher cidade</a>
 </div></header>
 <main>
 <section class="e404">
@@ -190,7 +190,7 @@ return true;};</script>
     <p>O link que você tentou acessar não existe mais ou mudou de lugar. Mas o Nutrição Brasil continua firme, vamos te levar de volta.</p>
     <div class="acts">
       <a href="/" class="btn-primary">Voltar para a home →</a>
-      <a href="/ingressos" class="btn-secondary">Ver ingressos</a>
+      <a href="/#edicoes" class="btn-secondary">Ver ingressos</a>
     </div>
   </div>
 </section>
@@ -219,7 +219,7 @@ window.addEventListener('scroll',function(){
   lastY=y;
 },{passive:true});
 var nt=document.getElementById('navToggle');if(nt){nt.addEventListener('click',function(){window.location.href='/ingressos'})}
-function track_checkout(origin){try{fbq('track','InitiateCheckout',{content_name:origin});gtag('event','begin_checkout',{origin:origin})}catch(e){}}
+function track_checkout(origin){try{gtag('event','click_cta',{origem:'arquivo2026_'+origin})}catch(e){}}
 function submitLead(){
   var name=document.getElementById('lead-name').value.trim();
   var email=document.getElementById('lead-email').value.trim();
