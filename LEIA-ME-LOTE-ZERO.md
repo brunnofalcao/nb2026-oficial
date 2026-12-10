@@ -23,16 +23,16 @@ var LZ={
   abre:"2026-12-10T12:00:00-03:00",         // todo mundo
   fecha:"2026-12-21T23:59:59-03:00",
   checkout:{
-    bc:"https://pay.hotmart.com/N108873223U?off=8vy975e7",                 // ID 9200794
-    rj:"https://pay.hotmart.com/U108873328G?off=vzl8r1vl",                 // ID 9200872
-    bh:"https://pay.hotmart.com/I108873445S?off=hucpqk1c",                 // ID 9200963
-    cwb:"https://pay.hotmart.com/X108873523I?off=sxpzx27i",                // ID 9201023
-    bel:"https://pay.hotmart.com/A108873588A?off=jdkkfctx",                // ID 9201065
-    poa:"https://pay.hotmart.com/I108873667Q?off=cdgmbemj",                // ID 9201119
-    gyn:"https://pay.hotmart.com/C108873761P?off=tspz87od",                // ID 9201184
-    bsb_plenaria:"https://pay.hotmart.com/K108872953K?off=e6zf3uhz",       // ID 9200604
-    bsb_esportiva:"https://pay.hotmart.com/P108873835B?off=5lnu9k23",      // ID 9201237
-    bsb_universitario:"https://pay.hotmart.com/Y108873900Q?off=i4f1d2ra"   // ID 9201281
+    bc:"https://pay.hotmart.com/N108873223U?off=8vy975e7&checkoutMode=10",                 // ID 9200794
+    rj:"https://pay.hotmart.com/U108873328G?off=vzl8r1vl&checkoutMode=10",                 // ID 9200872
+    bh:"https://pay.hotmart.com/I108873445S?off=hucpqk1c&checkoutMode=10",                 // ID 9200963
+    cwb:"https://pay.hotmart.com/X108873523I?off=sxpzx27i&checkoutMode=10",                // ID 9201023
+    bel:"https://pay.hotmart.com/A108873588A?off=jdkkfctx&checkoutMode=10",                // ID 9201065
+    poa:"https://pay.hotmart.com/I108873667Q?off=cdgmbemj&checkoutMode=10",                // ID 9201119
+    gyn:"https://pay.hotmart.com/C108873761P?off=tspz87od&checkoutMode=10",                // ID 9201184
+    bsb_plenaria:"https://pay.hotmart.com/K108872953K?off=e6zf3uhz&checkoutMode=10",       // ID 9200604
+    bsb_esportiva:"https://pay.hotmart.com/P108873835B?off=5lnu9k23&checkoutMode=10",      // ID 9201237
+    bsb_universitario:"https://pay.hotmart.com/Y108873900Q?off=i4f1d2ra&checkoutMode=10"   // ID 9201281
   },
   preco:{imersao:"R$ 497",plenaria:"R$ 397",esportiva:"R$ 277",universitario:"R$ 97"},        // valor à vista
   parcela:{imersao:"12x de R$ 51,40",plenaria:"12x de R$ 41,06",esportiva:"12x de R$ 28,65",universitario:"12x de R$ 10,03"}   // cartão, como no checkout
