@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nutricao Brasil//NB2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nb2027-goiania@nutricaobrasil.com.br
+DTSTAMP:20261210T130000Z
+DTSTART:20271120T120000Z
+DTEND:20271121T000000Z
+SUMMARY:Imersão Nutrição Brasil 2027 · Goiânia
+LOCATION:Castro's Park Hotel\, Goiânia - GO
+DESCRIPTION:Imersão Nutrição Brasil 2027 em Goiânia. Das 9h às 21h\, horário de Brasília. Tema: O corpo que vive mais: hormonal\, intestinal e muscular. Mais em https://www.nutricaobrasil.com.br
+URL:https://www.nutricaobrasil.com.br/
+END:VEVENT
+END:VCALENDAR

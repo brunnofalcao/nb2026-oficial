@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nutricao Brasil//NB2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nb2027-brasilia-nb-universitario@nutricaobrasil.com.br
+DTSTAMP:20261210T130000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270829
+SUMMARY:Nutrição Brasil 2027 · Congresso Nacional · NB Universitário
+LOCATION:Centro de Convenções Ulysses Guimarães\, Brasília - DF
+DESCRIPTION:Congresso Nacional do Nutrição Brasil 2027\, módulo NB Universitário. De 26 a 28 de agosto de 2027\, no Centro de Convenções Ulysses Guimarães. Tema: O corpo que vive mais: hormonal\, intestinal e muscular. Mais em https://www.nutricaobrasil.com.br
+URL:https://www.nutricaobrasil.com.br/
+END:VEVENT
+END:VCALENDAR
