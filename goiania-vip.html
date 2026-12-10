@@ -262,7 +262,7 @@ footer{background:var(--deep);border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
-<div id="lote-bar" role="status" style="background:#170d2a;border-bottom:1px solid #3a2a52;padding:11px 20px;display:flex;align-items:center;justify-content:center;gap:10px 16px;flex-wrap:wrap;color:#f4f0fa;text-align:center;font-size:14px;line-height:1.45"><span>Esta página registra a edição de 2026. O Nutrição Brasil 2027 tem 8 edições, de abril a novembro.</span><a href="/#edicao-gyn" style="background:#5ab78e;color:#07130d;font-weight:800;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;padding:9px 18px;border-radius:100px;white-space:nowrap;text-decoration:none">Ver Goiânia 2027 →</a></div>
+<div id="lote-bar" role="status" style="background:#170d2a;border-bottom:1px solid #3a2a52;padding:11px 20px;display:flex;align-items:center;justify-content:center;gap:10px 16px;flex-wrap:wrap;color:#f4f0fa;text-align:center;font-size:14px;line-height:1.45"><span>Esta página registra a edição de 2026. O Nutrição Brasil 2027 tem 8 edições, de abril a novembro.</span><a href="/2027/goiania" style="background:#5ab78e;color:#07130d;font-weight:800;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;padding:9px 18px;border-radius:100px;white-space:nowrap;text-decoration:none">Ver Goiânia 2027 →</a></div>
 
 <header class="hdr">
 <div class="wrap pad hdr-in">
@@ -502,7 +502,7 @@ footer{background:var(--deep);border-top:1px solid var(--line)}
 
 /* ── CONFIG — edite só aqui ─────────────────────────────── */
 var CFG = {
-  checkoutUrl:   "/#edicao-gyn",                              // URL do checkout (Hotmart/Eduzz/Stripe). Vazio = rola até a oferta.
+  checkoutUrl:   "/2027/goiania",                              // URL do checkout (Hotmart/Eduzz/Stripe). Vazio = rola até a oferta.
   precoLote1:    397,
   precoLote2:    497,
   precoPorta:    697,                              // valor no local, no dia
@@ -737,6 +737,6 @@ pintaSchema();
 </script>
 <style id="arquivo-2026-css">.urg,#oferta,.stick,[data-stick],#alerta-lote,.tick,.lead-b{display:none!important}.hero-g{grid-template-columns:minmax(0,1fr)!important}</style>
 <script>/* Arquivo 2026: pagina publica para busca, sem oferta ativa. Os botoes levam para a edicao de 2027 */
-(function(){var alvo="/#edicao-gyn",rot="Ver Goiânia 2027 →";document.querySelectorAll("[data-checkout]").forEach(function(a){var b=a.cloneNode(false);b.removeAttribute("data-checkout");b.removeAttribute("target");b.removeAttribute("rel");b.removeAttribute("onclick");b.href=alvo;b.textContent=rot;b.setAttribute("data-ev","arquivo2026_para_2027");a.parentNode.replaceChild(b,a);});document.querySelectorAll("details").forEach(function(d){if(/R\$/.test(d.textContent))d.style.display="none";});document.querySelectorAll(".final p").forEach(function(p){if(/R\$|vagas|lote/i.test(p.textContent))p.style.display="none";});})();</script>
+(function(){var alvo="/2027/goiania",rot="Ver Goiânia 2027 →";document.querySelectorAll("[data-checkout]").forEach(function(a){var b=a.cloneNode(false);b.removeAttribute("data-checkout");b.removeAttribute("target");b.removeAttribute("rel");b.removeAttribute("onclick");b.href=alvo;b.textContent=rot;b.setAttribute("data-ev","arquivo2026_para_2027");a.parentNode.replaceChild(b,a);});document.querySelectorAll("details").forEach(function(d){if(/R\$/.test(d.textContent))d.style.display="none";});document.querySelectorAll(".final p").forEach(function(p){if(/R\$|vagas|lote/i.test(p.textContent))p.style.display="none";});})();</script>
 </body>
 </html>
