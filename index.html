@@ -1332,8 +1332,9 @@ function glifo(el,seed,cor,n){
     if(r){var p=Math.max(0,Math.min(1,(ih-r.top)/(ih*.85)));cine.style.setProperty('--p',p.toFixed(3));}}
   window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(rola);}},{passive:true});
   window.addEventListener('resize',function(){if(!tk){tk=true;requestAnimationFrame(rola);}},{passive:true});
-  /* no topo nao ha o que medir; se a pagina abrir rolada (ancora), mede depois do carregamento */
-  if((window.pageYOffset||0)>0)rola();else window.addEventListener('load',function(){if((window.pageYOffset||0)>0&&!tk){tk=true;requestAnimationFrame(rola);}});
+  /* primeira medida so depois do carregamento e do quadro seguinte, com o layout ja pronto (sem reflow forcado);
+     ancora e rolagem disparam o evento de scroll e entram pelo caminho normal */
+  window.addEventListener('load',function(){requestAnimationFrame(function(){setTimeout(rola,0);});});
 
   /* brilho que acompanha o cursor nos cards */
   if(window.matchMedia&&matchMedia('(hover:hover)').matches)$$('.ed').forEach(function(c){c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();
