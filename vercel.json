@@ -75,11 +75,6 @@
       "permanent": false
     },
     {
-      "source": "/2027",
-      "destination": "/#edicoes",
-      "permanent": true
-    },
-    {
       "source": "/nb-run",
       "destination": "/corrida",
       "permanent": true
