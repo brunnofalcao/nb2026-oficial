@@ -99,7 +99,7 @@ function LinhasDeVida(cv,o){
   $$('.mn-p a').forEach(function(a){a.addEventListener('click',function(){var m=d.querySelector('.mn');if(m)m.removeAttribute('open');});});
   /* faixa do Lote Zero: so na janela de venda para todo mundo (10/12 meio-dia a 21/12 23h59, horario de Brasilia) */
   var fx=d.getElementById('fx');
-  if(fx){var n=Date.now();if(n>=+new Date('2026-12-10T12:00:00-03:00')&&n<=+new Date('2026-12-21T23:59:59-03:00'))fx.classList.add('on');}
+  if(fx){var n=Date.now();if(n>=+new Date('2026-12-10T09:40:00-03:00')&&n<=+new Date('2026-12-21T23:59:59-03:00'))fx.classList.add('on');}
   /* entrada ao rolar */
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);});},{rootMargin:'0px 0px -6% 0px'});
