@@ -1240,11 +1240,18 @@ function glifo(el,seed,cor,n){
     if(ofertou||LZ.forcado||!LZ.n)return;ofertou=true;
     var num=function(k){return parseFloat(String(LZ.preco[k]||'').replace(/[^\d,]/g,'').replace(',','.'))||0;};
     var of=function(k,p,nome){var u=LZ.checkout[k];return u?{"@type":"Offer","name":nome,"price":num(p),"priceCurrency":"BRL","availability":"https://schema.org/InStock","validFrom":LZ.abre_lista,"priceValidUntil":LZ.fecha.slice(0,10),"url":u}:null;};
-    var g=[];['bc','rj','bh','cwb','bel','poa','gyn'].forEach(function(k){var o=of(k,'imersao','Lote Zero');if(o)g.push({"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-"+k,"offers":o});});
+    /* junta as ofertas nos eventos que ja estao no LD da pagina (mesmo @id da pagina de cada cidade).
+       Evento novo so com "offers" vira "Item sem nome" no Google. */
+    var tag=document.querySelector('script[type="application/ld+json"]');if(!tag)return;
+    var d;try{d=JSON.parse(tag.textContent);}catch(e){return;}
+    var SLG={bc:'balneario-camboriu',rj:'rio-de-janeiro',bh:'belo-horizonte',cwb:'curitiba',bel:'belem',poa:'porto-alegre',gyn:'goiania',bsb:'brasilia'};
+    var porId={};(d['@graph']||[]).forEach(function(n){if(n&&n['@id'])porId[n['@id']]=n;});
+    var ev=function(k){var n=porId['https://www.nutricaobrasil.com.br/2027/'+SLG[k]+'#evento'];return n&&n['@type']==='Event'?n:null;};
+    var mudou=false;
+    ['bc','rj','bh','cwb','bel','poa','gyn'].forEach(function(k){var o=of(k,'imersao','Lote Zero'),e=ev(k);if(o&&e){e.offers=o;mudou=true;}});
     var b=[of('bsb_plenaria','plenaria','Plenária Principal · Lote Zero'),of('bsb_esportiva','esportiva','Nutrição Esportiva · Lote Zero'),of('bsb_universitario','universitario','NB Universitário · Lote Zero')].filter(Boolean);
-    if(b.length)g.push({"@type":"Event","@id":"https://www.nutricaobrasil.com.br/#evento-bsb","offers":b});
-    if(!g.length)return;
-    var s=document.createElement('script');s.type='application/ld+json';s.text=JSON.stringify({"@context":"https://schema.org","@graph":g});document.head.appendChild(s);
+    var eb=ev('bsb');if(b.length&&eb){eb.offers=b;mudou=true;}
+    if(mudou)tag.textContent=JSON.stringify(d);
   }
 
   /* formulario */
