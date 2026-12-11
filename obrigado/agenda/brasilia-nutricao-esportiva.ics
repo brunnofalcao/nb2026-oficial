@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nb2027-brasilia-nutricao-esportiva@nutricaobrasil.com.br
 DTSTAMP:20261210T130000Z
-DTSTART;VALUE=DATE:20270826
+DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
-SUMMARY:Nutrição Brasil 2027 · Congresso Nacional · Nutrição Esportiva
+SUMMARY:Nutrição Brasil 2027 · Congresso Nacional · plenária Nutrição Esportiva
 LOCATION:Centro de Convenções Ulysses Guimarães\, Brasília - DF
-DESCRIPTION:Congresso Nacional do Nutrição Brasil 2027\, módulo Nutrição Esportiva. De 26 a 28 de agosto de 2027\, no Centro de Convenções Ulysses Guimarães. Tema: O corpo que vive mais: hormonal\, intestinal e muscular. Mais em https://www.nutricaobrasil.com.br
+DESCRIPTION:Congresso Nacional do Nutrição Brasil 2027\, módulo Nutrição Esportiva: plenária no sábado\, 28 de agosto de 2027\, o dia inteiro. O ingresso dá acesso ao evento de 26 a 28 de agosto\, no Centro de Convenções Ulysses Guimarães. Tema: O corpo que vive mais: hormonal\, intestinal e muscular. Mais em https://www.nutricaobrasil.com.br
 URL:https://www.nutricaobrasil.com.br/
 END:VEVENT
 END:VCALENDAR

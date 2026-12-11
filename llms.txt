@@ -7,7 +7,7 @@
 - Rio de Janeiro, RJ: sábado, 17 de abril de 2027 (imersão, estreia, das 9h às 21h), local a anunciar. Página: https://www.nutricaobrasil.com.br/2027/rio-de-janeiro
 - Belo Horizonte, MG: sábado, 15 de maio de 2027 (imersão, das 9h às 21h), local a anunciar. Página: https://www.nutricaobrasil.com.br/2027/belo-horizonte
 - Curitiba, PR: sábado, 19 de junho de 2027 (imersão, estreia, das 9h às 21h), no Museu Oscar Niemeyer. Página: https://www.nutricaobrasil.com.br/2027/curitiba
-- Brasília, DF: 26 a 28 de agosto de 2027, de quinta a sábado (Congresso Nacional, com Plenária Principal, Nutrição Esportiva e NB Universitário), no Centro de Convenções Ulysses Guimarães. NB Run no domingo, 29 de agosto de 2027. Página: https://www.nutricaobrasil.com.br/2027/brasilia
+- Brasília, DF: 26 a 28 de agosto de 2027, de quinta a sábado (Congresso Nacional: Plenária Principal com plenária nos 3 dias, NB Universitário com plenária na sexta, 27/08, e Nutrição Esportiva com plenária no sábado, 28/08; todos os ingressos dão acesso ao evento nos 3 dias), no Centro de Convenções Ulysses Guimarães. NB Run no domingo, 29 de agosto de 2027. Página: https://www.nutricaobrasil.com.br/2027/brasilia
 - Belém, PA: sábado, 18 de setembro de 2027 (imersão, das 9h às 21h), local a anunciar. Página: https://www.nutricaobrasil.com.br/2027/belem
 - Porto Alegre, RS: sábado, 6 de novembro de 2027 (imersão, das 9h às 21h), no Hotel Deville Prime. Página: https://www.nutricaobrasil.com.br/2027/porto-alegre
 - Goiânia, GO: sábado, 20 de novembro de 2027 (imersão, das 9h às 21h), no Castro's Park Hotel. Página: https://www.nutricaobrasil.com.br/2027/goiania
@@ -30,9 +30,10 @@ O corpo que vive mais: hormonal, intestinal e muscular. Uma abordagem integrada 
 - Tem evento de nutrição no Rio de Janeiro em 2027? Sim: Nutrição Brasil Rio de Janeiro, sábado, 17 de abril de 2027. É a estreia do evento no Rio.
 - Os eventos do Nutrição Brasil dão certificado? Sim, toda edição emite certificado de participação.
 - Estudante de nutrição pode participar? Pode. As imersões são abertas a estudantes, e em Brasília o NB Universitário é o módulo para estudantes.
+- Em Brasília, cada ingresso dá acesso a quais dias? Todos os ingressos dão acesso ao evento nos 3 dias, de quinta a sábado, 26 a 28 de agosto de 2027. A plenária vale só no dia do ingresso: a Plenária Principal nos 3 dias, o NB Universitário na sexta-feira, 27/08, e a Nutrição Esportiva no sábado, 28/08, cada uma o dia inteiro.
 
 ## Formatos
-- Congresso Nacional: 3 dias, em Brasília, com três módulos (Plenária Principal, Nutrição Esportiva e NB Universitário), exposição e Hall da Fama. Em 2026: 42 palestrantes, 42 marcas e 5.805 visitantes.
+- Congresso Nacional: 3 dias, de quinta a sábado, em Brasília, com exposição e Hall da Fama e três ingressos: Plenária Principal (plenária nos 3 dias), NB Universitário (plenária na sexta, 27/08, o dia inteiro) e Nutrição Esportiva (plenária no sábado, 28/08, o dia inteiro). Todos os ingressos dão acesso ao evento nos 3 dias; a plenária vale só no dia do ingresso. Em 2026: 42 palestrantes, 42 marcas e 5.805 visitantes.
 - Imersão: 1 dia, um sábado inteiro, das 9h às 21h, com mais de 10 palestras em plenária única, Bag Experience, coffee break e certificado de participação.
 
 ## Hall da Fama
