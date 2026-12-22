@@ -631,7 +631,7 @@ if(d.readyState==='complete')pos();else w.addEventListener('load',pos);
 <p class="claim h" style="--i:2">O maior evento de nutrição do Brasil.</p>
 <p class="lead h so-breve" style="--i:3">Em 2027, o Nutrição Brasil passa por 8 cidades. De 10 a 21 de dezembro, qualquer edição sai pelo valor de 2026. <strong>Quinta, 10/12: às 10h para a lista de prioridade, ao meio-dia para todo mundo.</strong></p>
 <p class="lead h so-aberto" style="--i:3">Em 2027, o Nutrição Brasil passa por 8 cidades, e qualquer edição sai pelo valor de 2026 até segunda, 21/12, às 23h59. <strong>O Lote Zero não vira. Ele fecha e não volta.</strong></p>
-<p class="lead h so-fim" style="--i:3">O Lote Zero fechou em 21/12, como avisamos. <strong>Entre na lista e seja avisada primeiro quando o próximo lote abrir.</strong></p>
+<p class="lead h so-fim" style="--i:3">O Lote Zero fechou em 21/12, como avisamos. <strong>Em janeiro, a pré-venda de 2027 abre para as primeiras edições. Entre na lista de prioridade e seja avisada primeiro.</strong></p>
 <div class="hero-cta h" style="--i:4">
 <a class="btn a so-breve" href="#lista" data-ev="hero_lista">Entrar na lista de prioridade <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
 <a class="btn a so-aberto" href="#edicoes" data-ev="hero_comprar">Garantir meu valor de 2026 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg></a>
@@ -725,7 +725,7 @@ if(d.readyState==='complete')pos();else w.addEventListener('load',pos);
 <li class="rv" style="--i:2"><span class="n">3</span><div><h3>Receba a confirmação</h3><p>Ela chega no seu e-mail, e o seu lugar em 2027 fica garantido.</p></div></li>
 <li class="rv" style="--i:3"><span class="n">4</span><div><h3>O lote fecha</h3><p><span class="pzt">Segunda, 21/12, às 23h59.</span> O Lote Zero não vira. Ele fecha e não volta.</p></div></li>
 </ol>
-<p class="lz-fim so-fim rv">O Lote Zero ficou aberto de 10 a 21 de dezembro de 2026 e fechou no prazo. O próximo lote abre em 2027, com o novo valor. Quem está na lista é avisada primeiro.</p>
+<p class="lz-fim so-fim rv">O Lote Zero ficou aberto de 10 a 21 de dezembro de 2026 e fechou no prazo. Em janeiro, a pré-venda abre para as primeiras edições, já com o valor de 2027. Quem está na lista de prioridade é avisada primeiro.</p>
 </div>
 </div>
 </section>
@@ -1031,7 +1031,7 @@ if(d.readyState==='complete')pos();else w.addEventListener('load',pos);
 <h2 class="rv">Quem decide em dezembro paga 2026.</h2>
 <p class="lead rv so-breve">Quinta, 10/12: às 10h para a lista de prioridade, ao meio-dia para todo mundo.</p>
 <p class="lead rv so-aberto">O valor de 2026 vale até segunda, 21/12, às 23h59. Depois, o lote fecha e não volta.</p>
-<p class="lead rv so-fim">O Lote Zero fechou. A lista do próximo lote está aberta.</p>
+<p class="lead rv so-fim">O Lote Zero fechou. A lista de prioridade de 2027 está aberta.</p>
 <div class="cdc rv so-naofim" data-cdc aria-hidden="true"><div><b data-u="d">00</b><span>dias</span></div><div><b data-u="h">00</b><span>horas</span></div><div><b data-u="m">00</b><span>min</span></div><div><b data-u="s">00</b><span>seg</span></div></div>
 <p class="cdq rv so-naofim"><span data-tx="cdl">Abre em</span> · <span data-tx="cdq">quinta, 10/12, às 10h</span></p>
 <a class="btn rv so-breve" href="#lista" data-ev="fecho">Quero entrar na lista de prioridade</a>
@@ -1081,6 +1081,7 @@ function lzEnviar(d,ident,fim){
   var base=ident==="lz27-proximo-lote"?"lz27_proximo_lote":"lz27_lista_prioridade";
   var tags=[base,LZ_TAG_ESTADO[d.uf]||"lz27_nacional","lz27_uf_"+d.uf.toLowerCase(),"lz27_ed_"+d.edicao];
   if(/^Estudante/.test(d.formacao))tags.push("lz27_perfil_estudante");
+  if(document.documentElement.getAttribute("data-lz")==="fim")tags.push("lz27_espera_pos_lz"); /* so identifica quem entrou depois do Lote Zero; a lista e a mesma */
   var p={conversion_identifier:ident,email:d.email,name:d.nome,mobile_phone:"+55"+d.whats,state:d.uf,country:"Brasil",tags:tags,
     cf_lz27_edicao:LZ_NOME_ED[d.edicao],cf_lz27_formacao:d.formacao,
     traffic_source:d.utm_source,traffic_medium:d.utm_medium,traffic_campaign:d.utm_campaign,traffic_value:d.utm_content,
@@ -1200,8 +1201,8 @@ function glifo(el,seed,cor,n){
       fh:'Receba os avisos do Lote Zero',fs:'Deixe os seus dados e acompanhe o Lote Zero por e-mail e WhatsApp, até o fechamento.',
       fb:'Quero receber os avisos',fm:'Sem custo. Você pode sair da lista quando quiser.'},
     fim:{cdn:'',cdl:'',cdq:'',
-      fh:'Seja avisada do próximo lote',fs:'O valor de 2026 acabou. O próximo lote abre em 2027, e a lista sabe primeiro.',
-      fb:'Quero ser avisada do próximo lote',fm:'Sem custo. O aviso chega por e-mail e WhatsApp.'}
+      fh:'Entre na lista de prioridade',fs:'Quando a pré-venda de 2027 abrir, quem está na lista sabe primeiro.',
+      fb:'Quero entrar na lista de prioridade',fm:'Sem custo. O aviso chega por e-mail e WhatsApp.'}
   };
 
   var card=$('#lista'),f=$('[data-lz-form]'),slotH=$('#slot-hero'),slotL=$('#slot-lista');
@@ -1229,7 +1230,7 @@ function glifo(el,seed,cor,n){
     html.setAttribute('data-lz',e[0]);html.setAttribute('data-jan',e[1]);
     $$('[data-tx]').forEach(function(x){var v=t[x.getAttribute('data-tx')];if(v!=null)x.textContent=v;});
     var dest=e[0]==='aberto'?slotL:slotH;if(card.parentNode!==dest)dest.appendChild(card);
-    f.id=(e[0]==='fim'?'lz27-proximo-lote':'lz27-lista-prioridade');f.setAttribute('name',f.id);
+    f.id='lz27-lista-prioridade';f.setAttribute('name',f.id); /* 22/12/2026: depois do Lote Zero a lista segue com a mesma conversao da lista de prioridade (decisao do Brunno) */
     /* edicao sem link de pagamento, com o lote aberto de verdade: o botao leva ao formulario */
     cks.forEach(function(a){var sem=!LZ.checkout[a.getAttribute('data-ck')]&&!LZ.forcado&&e[0]==='aberto';
       $('span',a).textContent=sem?(a.classList.contains('mini')?'Quero o link':'Quero o link desta edição'):a.getAttribute('data-rot');});
@@ -1267,7 +1268,7 @@ function glifo(el,seed,cor,n){
 
   /* formulario */
   lzForm(f,{origem:'site-lotezero',
-    ident:function(){return html.getAttribute('data-lz')==='fim'?'lz27-proximo-lote':'lz27-lista-prioridade';},
+    ident:function(){return 'lz27-lista-prioridade';},
     sucesso:function(d){
       var era=chave;
       try{localStorage.setItem('lz27_lista','1');}catch(e){}
