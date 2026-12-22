@@ -1,11 +1,8 @@
 User-agent: *
 Allow: /
 
-# Edições encerradas, mantidas como registro
-Disallow: /brasilia-2026
-Disallow: /convidadoblack43t62
-Disallow: /imprensav34b3
-Disallow: /goiania-vip
+# Páginas de edições passadas seguem no ar como registro, com noindex no cabeçalho
+# (não podem ficar bloqueadas aqui, senão o Google não lê o noindex)
 Disallow: /obrigado
 Disallow: /api/
 
