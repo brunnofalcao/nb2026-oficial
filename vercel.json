@@ -166,6 +166,10 @@
     {
       "source": "/lotezero/obrigado",
       "destination": "/obrigado"
+    },
+    {
+      "source": "/ultima/:ed",
+      "destination": "/api/ultima?e=:ed"
     }
   ]
 }
