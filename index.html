@@ -154,7 +154,7 @@ h1 u path{fill:none;stroke:var(--aqua);stroke-width:2;stroke-linecap:round;strok
 .cardf .sb{font-size:14px;line-height:1.5;color:var(--t2);margin-bottom:16px}
 .cardf .mc{margin-top:10px;font-size:12.5px;line-height:1.5;color:var(--t3);text-align:center}
 
-/* barra do Lote Zero aberto: contagem e valores */
+/* barra de valores de campanha */
 .bk{position:relative;z-index:2;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px 30px;align-items:center;margin-bottom:26px;padding:18px 20px 18px 24px;border-radius:22px;border:1px solid var(--bd);background:rgba(20,11,36,.86);box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
 .bk::before{content:"";position:absolute;inset:-1px;border-radius:22px;padding:1px;background:linear-gradient(140deg,rgba(255,176,123,.7),rgba(133,206,209,.15) 34%,rgba(255,79,163,.6) 70%,rgba(133,206,209,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.75}
 .tk-k{display:flex;align-items:center;gap:9px;font:700 11px/1 var(--txt);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
@@ -173,7 +173,7 @@ h1 u path{fill:none;stroke:var(--aqua);stroke-width:2;stroke-linecap:round;strok
 .bk-v span{display:block;font:600 13.5px/1.25 var(--txt);color:#fff;white-space:nowrap}
 .bk-v small{display:block;margin-top:3px;font-size:11.5px;font-weight:400;color:var(--t2)}
 .bk-v b{display:inline-block;margin-top:9px;font:800 23px/1 var(--disp);letter-spacing:-.02em;color:var(--gold);white-space:nowrap}
-/* valor do Lote Zero: a vista em destaque, parcela logo abaixo */
+/* valor: a vista em destaque, parcela logo abaixo */
 .av{margin-left:2px;font:600 12px/1 var(--txt);font-style:normal;letter-spacing:0;text-transform:none;color:var(--luz);white-space:nowrap}
 .pc{display:block;margin-top:5px;font:500 12px/1.25 var(--txt);font-style:normal;letter-spacing:0;text-transform:none;color:var(--t2);white-space:nowrap}
 .pc i{font-style:normal;font-weight:600;color:var(--luz)}
@@ -1011,7 +1011,7 @@ function lzEnviar(d,ident,fim){
   var base=ident==="lz27-proximo-lote"?"lz27_proximo_lote":"lz27_lista_prioridade";
   var tags=[base,LZ_TAG_ESTADO[d.uf]||"lz27_nacional","lz27_uf_"+d.uf.toLowerCase(),"lz27_ed_"+d.edicao];
   if(/^Estudante/.test(d.formacao))tags.push("lz27_perfil_estudante");
-  if(document.documentElement.getAttribute("data-lz")==="fim")tags.push("lz27_espera_pos_lz"); /* so identifica quem entrou depois do Lote Zero; a lista e a mesma */
+  if(document.documentElement.getAttribute("data-lz")==="fim")tags.push("lz27_espera_pos_lz"); /* identifica quem entrou na lista de espera de 2027; a lista e a mesma */
   var p={conversion_identifier:ident,email:d.email,name:d.nome,mobile_phone:"+55"+d.whats,state:d.uf,country:"Brasil",tags:tags,
     cf_lz27_edicao:LZ_NOME_ED[d.edicao],cf_lz27_formacao:d.formacao,
     traffic_source:d.utm_source,traffic_medium:d.utm_medium,traffic_campaign:d.utm_campaign,traffic_value:d.utm_content,
@@ -1148,7 +1148,7 @@ function glifo(el,seed,cor,n){
     html.setAttribute('data-lz',e[0]);html.setAttribute('data-jan',e[1]);
     $$('[data-tx]').forEach(function(x){var v=t[x.getAttribute('data-tx')];if(v!=null)x.textContent=v;});
     var dest=e[0]==='aberto'?slotL:slotH;if(card.parentNode!==dest)dest.appendChild(card);
-    f.id='lz27-lista-prioridade';f.setAttribute('name',f.id); /* 22/12/2026: depois do Lote Zero a lista segue com a mesma conversao da lista de prioridade (decisao do Brunno) */
+    f.id='lz27-lista-prioridade';f.setAttribute('name',f.id); /* 22/12/2026: a lista de espera segue com a mesma conversao da lista de prioridade (decisao do Brunno) */
     /* edicao sem link de pagamento, com o lote aberto de verdade: o botao leva ao formulario */
     cks.forEach(function(a){var sem=!LZ.checkout[a.getAttribute('data-ck')]&&!LZ.forcado&&e[0]==='aberto';
       $('span',a).textContent=sem?(a.classList.contains('mini')?'Quero o link':'Quero o link desta edição'):a.getAttribute('data-rot');});
@@ -1178,8 +1178,8 @@ function glifo(el,seed,cor,n){
     var porId={};(d['@graph']||[]).forEach(function(n){if(n&&n['@id'])porId[n['@id']]=n;});
     var ev=function(k){var n=porId['https://www.nutricaobrasil.com.br/2027/'+SLG[k]+'#evento'];return n&&n['@type']==='Event'?n:null;};
     var mudou=false;
-    ['bc','rj','bh','cwb','bel','poa','gyn'].forEach(function(k){var o=of(k,'imersao','Lote Zero'),e=ev(k);if(o&&e){e.offers=o;mudou=true;}});
-    var b=[of('bsb_plenaria','plenaria','Plenária Principal · Lote Zero'),of('bsb_esportiva','esportiva','Nutrição Esportiva · Lote Zero'),of('bsb_universitario','universitario','NB Universitário · Lote Zero')].filter(Boolean);
+    ['bc','rj','bh','cwb','bel','poa','gyn'].forEach(function(k){var o=of(k,'imersao','Pré-venda'),e=ev(k);if(o&&e){e.offers=o;mudou=true;}});
+    var b=[of('bsb_plenaria','plenaria','Plenária Principal'),of('bsb_esportiva','esportiva','Nutrição Esportiva'),of('bsb_universitario','universitario','NB Universitário')].filter(Boolean);
     var eb=ev('bsb');if(b.length&&eb){eb.offers=b;mudou=true;}
     if(mudou)tag.textContent=JSON.stringify(d);
   }
